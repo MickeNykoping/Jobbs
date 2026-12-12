@@ -1,6 +1,310 @@
 [
   {
     "relevance": 1,
+    "id": "31845290",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31845290",
+    "logo_url": null,
+    "headline": "Inventory Planner",
+    "application_deadline": "2027-01-11T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Vi söker en analytisk Inventory Planner som vill optimera lager, säkra materialtillgänglighet och utveckla försörjningskedjan i en internationell industrimiljö.\nVi söker en analytisk och proaktiv Inventory Planner till en internationell aktör inom industri och tillverkning. Du får en central roll i att säkra materialtillgänglighet, balansera lagernivåer och driva förbättringar i försörjningskedjan.\nOm rollen\nArbeta nära ett regionalt distributionscenter med lager- och försörjningsplanering.\nBalansera kapitalbindning i lager mot hög leverans- och servicenivå.\nSamarbeta med fabriker, leverantörer och interna intressenter i en internationell miljö.\nBidra till stabila, effektiva och datadrivna supply chain-processer.\n\nDet här kommer du göra\nOptimera lagernivåer och följa upp bland annat Days Inventory on Hand.\nHantera påfyllnad, inköpsorder, leverantörsbekräftelser och leveransuppföljning.\nAnalysera materialbrister, leveransavvikelser och grundorsaker till ineffektivitet.\nFölja upp nyckeltal för tillgänglighet, leveransprecision, leverantörsresultat och prognosprecision.\nGenomföra hållbara förbättringar i planerings- och lagerprocesser.\n\nVi söker dig som har\n2–5 års erfarenhet av supply chain-planering, lagerstyrning, inköp eller fulfillment.\nGod kunskap om lageroptimering, påfyllnadsprocesser och hantering av inköpsorder.\nErfarenhet av att självständigt lösa planeringsrelaterade problem och driva arbetet framåt.\nRelevant högskoleutbildning inom supply chain, logistik eller ekonomi, eller motsvarande arbetslivserfarenhet.\nFörmåga att kommunicera och samarbeta effektivt med flera intressenter.\n\nTeknik & Verktyg\nSAP ERP\nSAP APO\nAnaplan\nPower BI\nAvancerad Excel\n\nPraktisk information\nOrt: Nyköping.\nArbetssätt: Hybrid, med möjlighet att arbeta på distans cirka 50 procent.\nSpråk: Flytande svenska och engelska i tal och skrift.",
+      "text_formatted": "<p>Vi söker en analytisk Inventory Planner som vill optimera lager, säkra materialtillgänglighet och utveckla försörjningskedjan i en internationell industrimiljö.</p><p>Vi söker en analytisk och proaktiv Inventory Planner till en internationell aktör inom industri och tillverkning. Du får en central roll i att säkra materialtillgänglighet, balansera lagernivåer och driva förbättringar i försörjningskedjan.</p><p>Om rollen<p><ul><li>Arbeta nära ett regionalt distributionscenter med lager- och försörjningsplanering.</li><li>Balansera kapitalbindning i lager mot hög leverans- och servicenivå.</li><li>Samarbeta med fabriker, leverantörer och interna intressenter i en internationell miljö.</li><li>Bidra till stabila, effektiva och datadrivna supply chain-processer.</li></ul><p>Det här kommer du göra<p><ul><li>Optimera lagernivåer och följa upp bland annat Days Inventory on Hand.</li><li>Hantera påfyllnad, inköpsorder, leverantörsbekräftelser och leveransuppföljning.</li><li>Analysera materialbrister, leveransavvikelser och grundorsaker till ineffektivitet.</li><li>Följa upp nyckeltal för tillgänglighet, leveransprecision, leverantörsresultat och prognosprecision.</li><li>Genomföra hållbara förbättringar i planerings- och lagerprocesser.</li></ul><p>Vi söker dig som har<p><ul><li>2–5 års erfarenhet av supply chain-planering, lagerstyrning, inköp eller fulfillment.</li><li>God kunskap om lageroptimering, påfyllnadsprocesser och hantering av inköpsorder.</li><li>Erfarenhet av att självständigt lösa planeringsrelaterade problem och driva arbetet framåt.</li><li>Relevant högskoleutbildning inom supply chain, logistik eller ekonomi, eller motsvarande arbetslivserfarenhet.</li><li>Förmåga att kommunicera och samarbeta effektivt med flera intressenter.</li></ul><p>Teknik &amp; Verktyg<p><ul><li>SAP ERP</li><li>SAP APO</li><li>Anaplan</li><li>Power BI</li><li>Avancerad Excel</li></ul><p>Praktisk information<p><ul><li>Ort: Nyköping.</li><li>Arbetssätt: Hybrid, med möjlighet att arbeta på distans cirka 50 procent.</li><li>Språk: Flytande svenska och engelska i tal och skrift.</li></ul>",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "5593595258",
+      "name": "Agile Resources AB",
+      "workplace": "Agile Resources AB"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "REQ-JHE4XPSH",
+      "email": null,
+      "via_af": false,
+      "url": "https://recruit.agile.nu/apply/jp-8fa4fcf91a8e31a7?source=platsbanken",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "rQds_YGd_quU",
+      "label": "Mjukvaruutvecklare",
+      "legacy_ams_taxonomy_id": "80"
+    },
+    "occupation_group": {
+      "concept_id": "DJh5_yyF_hEM",
+      "label": "Mjukvaru- och systemutvecklare m.fl.",
+      "legacy_ams_taxonomy_id": "2512"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Nyköping",
+      "municipality_code": "0480",
+      "municipality_concept_id": "KzvD_ePV_DKQ",
+      "region": "Södermanlands län",
+      "region_code": "04",
+      "region_concept_id": "s93u_BEb_sx2",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "61183",
+      "city": "Nyköping",
+      "coordinates": [
+        16.9905073,
+        58.7499752
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Nyköping",
+        "municipality_code": "0480",
+        "municipality_concept_id": "KzvD_ePV_DKQ",
+        "region": "Södermanlands län",
+        "region_code": "04",
+        "region_concept_id": "s93u_BEb_sx2",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "61183",
+        "city": "Nyköping",
+        "coordinates": [
+          16.9905073,
+          58.7499752
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [
+      {
+        "name": "Neethi Gopinadh",
+        "description": null,
+        "email": "neethi.gopinadh@agile.nu",
+        "telephone": "0760203611",
+        "contact_type": "Rekryterare"
+      }
+    ],
+    "publication_date": "2026-12-12T14:11:16",
+    "last_publication_date": "2027-01-11T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1797081076805
+  },
+  {
+    "relevance": 1,
+    "id": "31845244",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31845244",
+    "logo_url": null,
+    "headline": "Senior PLM Solution Engineer – Windchill & CAD",
+    "application_deadline": "2027-01-11T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Vi söker en senior PLM-specialist som vill stärka användarstöd, vidareutveckling och förvaltning av Windchill och integrerade CAD-lösningar.\nDu blir en viktig del av en digital verksamhet inom tillverkningsindustrin där moderna PLM- och CAD-lösningar stödjer både produktutveckling och produktion. Rollen kombinerar nära användarstöd med förbättringsarbete, test och samarbete i en global förvaltningsmiljö.\nOm rollen\nArbeta som senior lösningsexpert för Windchill och integrerade CAD-system.\nGe förstalinjesupport till lokala och distansbaserade användare.\nBidra till stabil förvaltning och kontinuerlig utveckling av digitala verktyg.\nSamarbeta med verksamhet, IT och globala förvaltningsteam.\n\nDet här kommer du göra\nStötta användare i Windchill, Creo, CATIA och integrerade CAD-applikationer.\nHantera stöd kring MPMLink och gränssnitt mot produktionsprocesser.\nTa fram och utveckla arbetssätt och riktlinjer som effektiviserar användarnas arbete.\nTesta ny funktionalitet och uppgraderingar inför produktionssättning.\nIdentifiera förbättringar och bidra till utbildningsinsatser för slutanvändare.\n\nVi söker dig som har\nMinst fem års relevant erfarenhet inom PLM, CAD eller närliggande systemstöd.\nGod förståelse för användarnas dagliga processer och behov i en tillverkningsmiljö.\nGod kunskap om PLM-applikationer, integrationer och systemförvaltning.\nDjup kunskap om monteringsberedning och produktion, inklusive mBOM, Process Plan och ODC.\nMeriterande: erfarenhet av MPMLink, CAD-integrationer och förbättringsarbete i globala miljöer.\n\nTeknik & Verktyg\nWindchill PLM\nCreo\nCATIA\nMPMLink\nATB Conversion\n\nPraktisk information\nOrt: Eskilstuna\nArbetssätt: Ej specificerat\nSpråk: Engelska och svenska, i tal och skrift",
+      "text_formatted": "<p>Vi söker en senior PLM-specialist som vill stärka användarstöd, vidareutveckling och förvaltning av Windchill och integrerade CAD-lösningar.</p><p>Du blir en viktig del av en digital verksamhet inom tillverkningsindustrin där moderna PLM- och CAD-lösningar stödjer både produktutveckling och produktion. Rollen kombinerar nära användarstöd med förbättringsarbete, test och samarbete i en global förvaltningsmiljö.</p><p>Om rollen<p><ul><li>Arbeta som senior lösningsexpert för Windchill och integrerade CAD-system.</li><li>Ge förstalinjesupport till lokala och distansbaserade användare.</li><li>Bidra till stabil förvaltning och kontinuerlig utveckling av digitala verktyg.</li><li>Samarbeta med verksamhet, IT och globala förvaltningsteam.</li></ul><p>Det här kommer du göra<p><ul><li>Stötta användare i Windchill, Creo, CATIA och integrerade CAD-applikationer.</li><li>Hantera stöd kring MPMLink och gränssnitt mot produktionsprocesser.</li><li>Ta fram och utveckla arbetssätt och riktlinjer som effektiviserar användarnas arbete.</li><li>Testa ny funktionalitet och uppgraderingar inför produktionssättning.</li><li>Identifiera förbättringar och bidra till utbildningsinsatser för slutanvändare.</li></ul><p>Vi söker dig som har<p><ul><li>Minst fem års relevant erfarenhet inom PLM, CAD eller närliggande systemstöd.</li><li>God förståelse för användarnas dagliga processer och behov i en tillverkningsmiljö.</li><li>God kunskap om PLM-applikationer, integrationer och systemförvaltning.</li><li>Djup kunskap om monteringsberedning och produktion, inklusive mBOM, Process Plan och ODC.</li><li>Meriterande: erfarenhet av MPMLink, CAD-integrationer och förbättringsarbete i globala miljöer.</li></ul><p>Teknik &amp; Verktyg<p><ul><li>Windchill PLM</li><li>Creo</li><li>CATIA</li><li>MPMLink</li><li>ATB Conversion</li></ul><p>Praktisk information<p><ul><li><strong>Ort:</strong> Eskilstuna</li><li><strong>Arbetssätt:</strong> Ej specificerat</li><li><strong>Språk:</strong> Engelska och svenska, i tal och skrift</li></ul>",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "5593595258",
+      "name": "Agile Resources AB",
+      "workplace": "Agile Resources AB"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "REQ-YQPFTN6Y",
+      "email": null,
+      "via_af": false,
+      "url": "https://recruit.agile.nu/apply/jp-9b906d57d95c4a28?source=platsbanken",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "rQds_YGd_quU",
+      "label": "Mjukvaruutvecklare",
+      "legacy_ams_taxonomy_id": "80"
+    },
+    "occupation_group": {
+      "concept_id": "DJh5_yyF_hEM",
+      "label": "Mjukvaru- och systemutvecklare m.fl.",
+      "legacy_ams_taxonomy_id": "2512"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Eskilstuna",
+      "municipality_code": "0484",
+      "municipality_concept_id": "kMxr_NiX_YrU",
+      "region": "Södermanlands län",
+      "region_code": "04",
+      "region_concept_id": "s93u_BEb_sx2",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "63186",
+      "city": "Eskilstuna",
+      "coordinates": [
+        16.5004091,
+        59.3782387
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Eskilstuna",
+        "municipality_code": "0484",
+        "municipality_concept_id": "kMxr_NiX_YrU",
+        "region": "Södermanlands län",
+        "region_code": "04",
+        "region_concept_id": "s93u_BEb_sx2",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "63186",
+        "city": "Eskilstuna",
+        "coordinates": [
+          16.5004091,
+          59.3782387
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [
+      {
+        "name": "Neethi Gopinadh",
+        "description": null,
+        "email": "neethi.gopinadh@agile.nu",
+        "telephone": "0760203611",
+        "contact_type": "Rekryterare"
+      }
+    ],
+    "publication_date": "2026-12-12T13:40:47",
+    "last_publication_date": "2027-01-11T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1797079247667
+  },
+  {
+    "relevance": 1,
     "id": "31841666",
     "external_id": null,
     "original_id": null,
@@ -137,18 +441,18 @@
     },
     "application_contacts": [
       {
-        "name": "Fredrik Andersson",
-        "description": null,
-        "email": "fredrik.andersson@kfast.se",
-        "telephone": null,
-        "contact_type": "Digitaliseringschef"
-      },
-      {
         "name": "Phoebe Kennedy",
         "description": null,
         "email": "phoebe.kennedy@eskilstuna.se",
         "telephone": null,
         "contact_type": "Rekryteringskonsult"
+      },
+      {
+        "name": "Fredrik Andersson",
+        "description": null,
+        "email": "fredrik.andersson@kfast.se",
+        "telephone": null,
+        "contact_type": "Digitaliseringschef"
       }
     ],
     "publication_date": "2026-12-11T12:08:36",
@@ -296,18 +600,18 @@
     },
     "application_contacts": [
       {
-        "name": "Phoebe Kennedy",
-        "description": null,
-        "email": "phoebe.kennedy@eskilstuna.se",
-        "telephone": null,
-        "contact_type": "Rekryteringskonsult"
-      },
-      {
         "name": "Fredrik Andersson",
         "description": null,
         "email": "fredrik.andersson@kfast.se",
         "telephone": null,
         "contact_type": "Digitaliseringschef"
+      },
+      {
+        "name": "Phoebe Kennedy",
+        "description": null,
+        "email": "phoebe.kennedy@eskilstuna.se",
+        "telephone": null,
+        "contact_type": "Rekryteringskonsult"
       }
     ],
     "publication_date": "2026-12-11T12:01:45",
@@ -2122,150 +2426,6 @@
   },
   {
     "relevance": 1,
-    "id": "31796283",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31796283",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
-    "headline": "Förvaltningsproduktledare",
-    "application_deadline": "2027-01-03T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nSom förvaltningsproduktledare i objektet vård och hälsa är du ansvarig på taktisk/operativ nivå för verksamhetsdelen i förvaltningen. Objektet omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter. Initialt kommer uppdraget att vara inom området ”graviditet och förlossning” men kommer på sikt att breddas och omfatta ytterligare områden. Arbetet omfattar såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nI rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Arbeta nära kärnverksamheten och säkerställa gott samarbete och dialog, där bland annat verksamheternas krav och behov kan fångas upp\r\n• Representera verksamheten i såväl regionala som externa forum\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. \r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor. Som förvaltningsproduktledare behöver du ha förståelse för verksamheternas mål och processer samt förändringars påverkan i verksamheten och hos slutanvändarna.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse. \r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nSom förvaltningsproduktledare i objektet vård och hälsa är du ansvarig på taktisk/operativ nivå för verksamhetsdelen i förvaltningen. Objektet omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter. Initialt kommer uppdraget att vara inom området ”graviditet och förlossning” men kommer på sikt att breddas och omfatta ytterligare områden. Arbetet omfattar såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nI rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Arbeta nära kärnverksamheten och säkerställa gott samarbete och dialog, där bland annat verksamheternas krav och behov kan fångas upp\r\n• Representera verksamheten i såväl regionala som externa forum\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. \r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor. Som förvaltningsproduktledare behöver du ha förståelse för verksamheternas mål och processer samt förändringars påverkan i verksamheten och hos slutanvändarna.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse. \r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "2321000032",
-      "name": "REGION SÖRMLAND",
-      "workplace": "Region Sörmland"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "RDD-26-024",
-      "email": null,
-      "via_af": false,
-      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27839&RefNo=RDD-26-024",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "nFJR_WkF_ir7",
-      "label": "Systemförvaltare",
-      "legacy_ams_taxonomy_id": "2919"
-    },
-    "occupation_group": {
-      "concept_id": "cBBa_ngH_fCx",
-      "label": "Systemförvaltare m.fl.",
-      "legacy_ams_taxonomy_id": "2515"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Eskilstuna",
-      "municipality_code": "0484",
-      "municipality_concept_id": "kMxr_NiX_YrU",
-      "region": "Södermanlands län",
-      "region_code": "04",
-      "region_concept_id": "s93u_BEb_sx2",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "61188",
-      "city": "Nyköping",
-      "coordinates": [
-        16.509804,
-        59.37125
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Eskilstuna",
-        "municipality_code": "0484",
-        "municipality_concept_id": "kMxr_NiX_YrU",
-        "region": "Södermanlands län",
-        "region_code": "04",
-        "region_concept_id": "s93u_BEb_sx2",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "61188",
-        "city": "Nyköping",
-        "coordinates": [
-          16.509804,
-          59.37125
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-11-30T16:38:46",
-    "last_publication_date": "2027-01-03T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796053126679
-  },
-  {
-    "relevance": 1,
     "id": "31796281",
     "external_id": null,
     "original_id": null,
@@ -2407,6 +2567,150 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1796053126050
+  },
+  {
+    "relevance": 1,
+    "id": "31796283",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31796283",
+    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
+    "headline": "Förvaltningsproduktledare",
+    "application_deadline": "2027-01-03T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nSom förvaltningsproduktledare i objektet vård och hälsa är du ansvarig på taktisk/operativ nivå för verksamhetsdelen i förvaltningen. Objektet omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter. Initialt kommer uppdraget att vara inom området ”graviditet och förlossning” men kommer på sikt att breddas och omfatta ytterligare områden. Arbetet omfattar såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nI rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Arbeta nära kärnverksamheten och säkerställa gott samarbete och dialog, där bland annat verksamheternas krav och behov kan fångas upp\r\n• Representera verksamheten i såväl regionala som externa forum\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. \r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor. Som förvaltningsproduktledare behöver du ha förståelse för verksamheternas mål och processer samt förändringars påverkan i verksamheten och hos slutanvändarna.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse. \r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nSom förvaltningsproduktledare i objektet vård och hälsa är du ansvarig på taktisk/operativ nivå för verksamhetsdelen i förvaltningen. Objektet omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter. Initialt kommer uppdraget att vara inom området ”graviditet och förlossning” men kommer på sikt att breddas och omfatta ytterligare områden. Arbetet omfattar såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nI rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Arbeta nära kärnverksamheten och säkerställa gott samarbete och dialog, där bland annat verksamheternas krav och behov kan fångas upp\r\n• Representera verksamheten i såväl regionala som externa forum\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. \r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor. Som förvaltningsproduktledare behöver du ha förståelse för verksamheternas mål och processer samt förändringars påverkan i verksamheten och hos slutanvändarna.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse. \r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "2321000032",
+      "name": "REGION SÖRMLAND",
+      "workplace": "Region Sörmland"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "RDD-26-024",
+      "email": null,
+      "via_af": false,
+      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27839&RefNo=RDD-26-024",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "nFJR_WkF_ir7",
+      "label": "Systemförvaltare",
+      "legacy_ams_taxonomy_id": "2919"
+    },
+    "occupation_group": {
+      "concept_id": "cBBa_ngH_fCx",
+      "label": "Systemförvaltare m.fl.",
+      "legacy_ams_taxonomy_id": "2515"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Eskilstuna",
+      "municipality_code": "0484",
+      "municipality_concept_id": "kMxr_NiX_YrU",
+      "region": "Södermanlands län",
+      "region_code": "04",
+      "region_concept_id": "s93u_BEb_sx2",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "61188",
+      "city": "Nyköping",
+      "coordinates": [
+        16.509804,
+        59.37125
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Eskilstuna",
+        "municipality_code": "0484",
+        "municipality_concept_id": "kMxr_NiX_YrU",
+        "region": "Södermanlands län",
+        "region_code": "04",
+        "region_concept_id": "s93u_BEb_sx2",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "61188",
+        "city": "Nyköping",
+        "coordinates": [
+          16.509804,
+          59.37125
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [],
+    "publication_date": "2026-11-30T16:38:46",
+    "last_publication_date": "2027-01-03T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1796053126679
   },
   {
     "relevance": 1,
@@ -9084,16 +9388,9 @@
     },
     "application_contacts": [
       {
-        "name": "Ida Franzén",
+        "name": "Angelica Oxenby (SACO-S)",
         "description": null,
-        "email": "ida.franzen@kriminalvarden.se",
-        "telephone": "011-4741272",
-        "contact_type": "Gruppchef"
-      },
-      {
-        "name": "Olof Carlstein (SEKO)",
-        "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
+        "email": "angelica.oxenby@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -9105,11 +9402,18 @@
         "contact_type": null
       },
       {
-        "name": "Angelica Oxenby (SACO-S)",
+        "name": "Olof Carlstein (SEKO)",
         "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
+        "email": "Olof.Carlstein@Kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
+      },
+      {
+        "name": "Ida Franzén",
+        "description": null,
+        "email": "ida.franzen@kriminalvarden.se",
+        "telephone": "011-4741272",
+        "contact_type": "Gruppchef"
       }
     ],
     "publication_date": "2026-12-10T00:00:17",
@@ -9585,18 +9889,18 @@
     },
     "application_contacts": [
       {
-        "name": "Paulina   Stenvall",
-        "description": null,
-        "email": "paulina.stenvall@motala.se",
-        "telephone": "+46141225116",
-        "contact_type": "Enhetschef VA-verk"
-      },
-      {
         "name": "Kristina   Magnås",
         "description": null,
         "email": "kristina.magnas@motala.se",
         "telephone": "+46702920520",
         "contact_type": "Vision"
+      },
+      {
+        "name": "Paulina   Stenvall",
+        "description": null,
+        "email": "paulina.stenvall@motala.se",
+        "telephone": "+46141225116",
+        "contact_type": "Enhetschef VA-verk"
       }
     ],
     "publication_date": "2026-12-09T14:05:09",
@@ -9605,150 +9909,6 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1796897110670
-  },
-  {
-    "relevance": 1,
-    "id": "31832779",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31832779",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5591302780/logotyper/logo.png",
-    "headline": "Systemutvecklare  HSA-katalog och integrationer (Linköping)",
-    "application_deadline": "2026-12-11T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Soros Consulting AB söker för kunds räkning en konsult till rollen Systemutvecklare – HSA-katalog och integrationer.\nOm uppdraget\nUppdraget avser förvaltning, felsökning och vidareutveckling av en kunds interna HSA-katalog, inklusive utveckling och konfiguration i DirX, Objct Flow (CIP) och Objct Form (CDA). Rollen innefattar även integrationsutveckling mellan katalogtjänster och andra verksamhetssystem, samt analys, konfigurering, implementation och test i en komplex integrationsmiljö med stor självständighet. Omfattningen kan variera utifrån verksamhetens behov.\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nKompetensnivå 5 enligt ramavtalet, med flerårig erfarenhet (normalt 9–12 år) och mycket hög självständighet i rollen\n Minst 5 års dokumenterad erfarenhet av katalogtjänster baserade på LDAP\n Dokumenterad erfarenhet av HSA-kataloger och HSA:s nationella regelverk\n Dokumenterad erfarenhet av utveckling och konfiguration i DirX, Objct Flow (CIP) och Objct Form (CDA)\n Erfarenhet av integrationsutveckling mellan katalogtjänster och andra verksamhetssystem\n Erfarenhet av HSA-kataloger inom svensk region- eller sjukvårdsverksamhet samt integrationer mot nationella katalogtjänsten HSA\n Möjlighet att arbeta på plats i Linköping vid behov\n Svenska i tal och skrift på lägst C1-nivå (CEFR)\n\nMeriterande\nErfarenhet av arbete i större offentliga verksamheter med komplexa integrationsmiljöer\n Erfarenhet av tekniskt arbete i integrations- eller katalogtjänstmiljöer\n Erfarenhet av analys och design av integrationsarkitektur\n\nUppdragsinformation\nRoll: Systemutvecklare – HSA-katalog och integrationer\n Placering: Linköping (hybrid, ca 50%)\n Omfattning: 25%\n Start: 2027-01-01\n Period: 2027-01-01 – 2030-12-31\n Sista ansökningsdag: 2026-12-11\n\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nfölj oss på Linkedin för fler jobbmöjligheter:\nHemsida – https://sorosconsulting.se/\nInstagram – https://www.instagram.com/sorosconsulting",
-      "text_formatted": "<p>Soros Consulting AB söker för kunds räkning en konsult till rollen Systemutvecklare – HSA-katalog och integrationer.</p><p>Om uppdraget</p><p>Uppdraget avser förvaltning, felsökning och vidareutveckling av en kunds interna HSA-katalog, inklusive utveckling och konfiguration i DirX, Objct Flow (CIP) och Objct Form (CDA). Rollen innefattar även integrationsutveckling mellan katalogtjänster och andra verksamhetssystem, samt analys, konfigurering, implementation och test i en komplex integrationsmiljö med stor självständighet. Omfattningen kan variera utifrån verksamhetens behov.</p><p>Obligatoriska krav</p><p>Samtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.</p><ul><li>Kompetensnivå 5 enligt ramavtalet, med flerårig erfarenhet (normalt 9–12 år) och mycket hög självständighet i rollen</li><li> Minst 5 års dokumenterad erfarenhet av katalogtjänster baserade på LDAP</li><li> Dokumenterad erfarenhet av HSA-kataloger och HSA:s nationella regelverk</li><li> Dokumenterad erfarenhet av utveckling och konfiguration i DirX, Objct Flow (CIP) och Objct Form (CDA)</li><li> Erfarenhet av integrationsutveckling mellan katalogtjänster och andra verksamhetssystem</li><li> Erfarenhet av HSA-kataloger inom svensk region- eller sjukvårdsverksamhet samt integrationer mot nationella katalogtjänsten HSA</li><li> Möjlighet att arbeta på plats i Linköping vid behov</li><li> Svenska i tal och skrift på lägst C1-nivå (CEFR)</li></ul><p>Meriterande</p><ul><li>Erfarenhet av arbete i större offentliga verksamheter med komplexa integrationsmiljöer</li><li> Erfarenhet av tekniskt arbete i integrations- eller katalogtjänstmiljöer</li><li> Erfarenhet av analys och design av integrationsarkitektur</li></ul><p>Uppdragsinformation</p><ul><li>Roll: Systemutvecklare – HSA-katalog och integrationer</li><li> Placering: Linköping (hybrid, ca 50%)</li><li> Omfattning: 25%</li><li> Start: 2027-01-01</li><li> Period: 2027-01-01 – 2030-12-31</li><li> Sista ansökningsdag: 2026-12-11</li></ul><p>Har du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se</p><p>Om Soros Consulting</p><p>Soros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.</p><p><strong>Tveka inte på att skicka in din ansökan redan idag!</strong></p><p><strong>följ oss på Linkedin för fler jobbmöjligheter:</strong></p><p>Hemsida – https://sorosconsulting.se/</p><p>Instagram – https://www.instagram.com/sorosconsulting</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "kpPX_CNN_gDU",
-      "label": "Tillsvidareanställning (inkl. eventuell provanställning)",
-      "legacy_ams_taxonomy_id": null
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "5591302780",
-      "name": "Soros Consulting AB",
-      "workplace": "Soros Consulting AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://sorosconsulting.se/2026/12/09/systemutvecklare-hsa-katalog-och-integrationer-linkoping/",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "fg7B_yov_smw",
-      "label": "Systemutvecklare/Programmerare",
-      "legacy_ams_taxonomy_id": "2419"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": null,
-      "city": null,
-      "coordinates": [
-        null,
-        null
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": null,
-        "city": null,
-        "coordinates": [
-          null,
-          null
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-12-09T13:58:35",
-    "last_publication_date": "2026-12-11T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_ANNONSERA",
-    "timestamp": 1796821115676
   },
   {
     "relevance": 1,
@@ -13157,24 +13317,17 @@
     },
     "application_contacts": [
       {
-        "name": "Sebastian Thorarensen",
-        "description": null,
-        "email": "sebastian.thorarensen@liu.se",
-        "telephone": "+4613284787",
-        "contact_type": "Systemexpert"
-      },
-      {
-        "name": "Andreas Johansson",
-        "description": null,
-        "email": "andreas.a.johansson@liu.se",
-        "telephone": "+4613285778",
-        "contact_type": "Teknisk chef"
-      },
-      {
         "name": "Jon Dybeck",
         "description": null,
         "email": "jon.dybeck@liu.se",
         "telephone": "+4613281194",
+        "contact_type": "Systemexpert"
+      },
+      {
+        "name": "Sebastian Thorarensen",
+        "description": null,
+        "email": "sebastian.thorarensen@liu.se",
+        "telephone": "+4613284787",
         "contact_type": "Systemexpert"
       },
       {
@@ -13183,6 +13336,13 @@
         "email": "anna.janis@liu.se",
         "telephone": "+4613285710",
         "contact_type": "Avdelningschef"
+      },
+      {
+        "name": "Andreas Johansson",
+        "description": null,
+        "email": "andreas.a.johansson@liu.se",
+        "telephone": "+4613285778",
+        "contact_type": "Teknisk chef"
       }
     ],
     "publication_date": "2026-12-07T14:27:33",
@@ -14215,6 +14375,13 @@
     },
     "application_contacts": [
       {
+        "name": "Joel Hedlund",
+        "description": null,
+        "email": "joel.hedlund@liu.se",
+        "telephone": "+4613282423",
+        "contact_type": "NAISS Data Science director"
+      },
+      {
         "name": "Rosssen Apostolov",
         "description": null,
         "email": "rossen@naiss.se",
@@ -14227,13 +14394,6 @@
         "email": "nina.genneback@liu.se",
         "telephone": null,
         "contact_type": "Koordinator"
-      },
-      {
-        "name": "Joel Hedlund",
-        "description": null,
-        "email": "joel.hedlund@liu.se",
-        "telephone": "+4613282423",
-        "contact_type": "NAISS Data Science director"
       }
     ],
     "publication_date": "2026-12-07T08:45:42",
@@ -16471,18 +16631,18 @@
     },
     "application_contacts": [
       {
-        "name": "Marcus   Karlsson",
-        "description": null,
-        "email": "marcus.karlsson@mjolby.se",
-        "telephone": null,
-        "contact_type": "IT-driftchef"
-      },
-      {
         "name": "Vision,   Peder Lund",
         "description": null,
         "email": "peder.lund@mjolby.se",
         "telephone": "+46102346890",
         "contact_type": null
+      },
+      {
+        "name": "Marcus   Karlsson",
+        "description": null,
+        "email": "marcus.karlsson@mjolby.se",
+        "telephone": null,
+        "contact_type": "IT-driftchef"
       }
     ],
     "publication_date": "2026-12-04T01:35:14",
@@ -17250,20 +17410,6 @@
     },
     "application_contacts": [
       {
-        "name": "Angelica Oxenby (SACO-S)",
-        "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Christoffer Helin",
         "description": null,
         "email": "christoffer.helin@kriminalvarden.se",
@@ -17271,9 +17417,23 @@
         "contact_type": "Gruppchef"
       },
       {
+        "name": "Angelica Oxenby (SACO-S)",
+        "description": null,
+        "email": "angelica.oxenby@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
         "name": "Olof Carlstein (SEKO)",
         "description": null,
         "email": "Olof.Carlstein@Kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Nilla Mölk (OFR/ST)",
+        "description": null,
+        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       }
@@ -20333,6 +20493,13 @@
         "contact_type": "sektionschef"
       },
       {
+        "name": "Nilla Mölk (OFR/ST)",
+        "description": null,
+        "email": "Nilla.Molk@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
         "name": "Olof Carlstein (SEKO)",
         "description": null,
         "email": "Olof.Carlstein@Kriminalvarden.se",
@@ -20343,13 +20510,6 @@
         "name": "Angelica Oxenby (SACO-S)",
         "description": null,
         "email": "angelica.oxenby@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       }
@@ -21832,158 +21992,6 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1796050006394
-  },
-  {
-    "relevance": 1,
-    "id": "31795672",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31795672",
-    "logo_url": null,
-    "headline": "IFS-konsult – migrering till IFS Cloud",
-    "application_deadline": "2026-12-11T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Bidra till en omfattande övergång till IFS Cloud och utveckla verksamhetsnära ERP-processer i ett erfaret team.\nStärk ett team som går från IFS till IFS Cloud. Arbetet omfattar migrering och uppgradering, förbättring av processer och system, kravarbete, test och användarstöd.\nRoller och kompetens\n\nDu har relevant erfarenhet av IFS eller liknande ERP-system och kan bidra inom ett eller flera områden. Erfarenhet av dokumentation, utbildning, migrering eller systemtest är meriterande. Ange vilken kompetens du erbjuder och vilken placeringsort som passar.\nUppdragets period och omfattning\n\nUppdrag på cirka 6–7 månader under februari–september 2027. Närvaro 2–3 dagar per vecka i Linköping, Östersund, Halmstad, Växjö eller Boden enligt överenskommelse.\nAnsök senast 2026-12-11.",
-      "text_formatted": "<p>Bidra till en omfattande övergång till IFS Cloud och utveckla verksamhetsnära ERP-processer i ett erfaret team.</p><p>Stärk ett team som går från IFS till IFS Cloud. Arbetet omfattar migrering och uppgradering, förbättring av processer och system, kravarbete, test och användarstöd.</p><p>Roller och kompetens<p><p>Du har relevant erfarenhet av IFS eller liknande ERP-system och kan bidra inom ett eller flera områden. Erfarenhet av dokumentation, utbildning, migrering eller systemtest är meriterande. Ange vilken kompetens du erbjuder och vilken placeringsort som passar.</p><p>Uppdragets period och omfattning<p><p>Uppdrag på cirka 6–7 månader under februari–september 2027. Närvaro 2–3 dagar per vecka i Linköping, Östersund, Halmstad, Växjö eller Boden enligt överenskommelse.</p><p>Ansök senast 2026-12-11.</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "qQUd_4qe_NDT",
-      "label": "6 månader eller längre",
-      "legacy_ams_taxonomy_id": "2"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "5593595258",
-      "name": "Agile Resources AB",
-      "workplace": "Agile Resources AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "REQ-PN5GZHFE",
-      "email": null,
-      "via_af": false,
-      "url": "https://recruit.agile.nu/apply/jp-049e978f7acc7ffb?source=platsbanken",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "urWs_F5u_msS",
-      "label": "Applikationskonsult",
-      "legacy_ams_taxonomy_id": "7577"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "58222",
-      "city": "Linköping",
-      "coordinates": [
-        15.623086952934903,
-        58.41293759612985
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "58222",
-        "city": "Linköping",
-        "coordinates": [
-          15.623086952934903,
-          58.41293759612985
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Neethi Gopinadh",
-        "description": null,
-        "email": "neethi.gopinadh@agile.nu",
-        "telephone": "0760203611",
-        "contact_type": "Rekryterare"
-      }
-    ],
-    "publication_date": "2026-11-30T15:41:59",
-    "last_publication_date": "2026-12-11T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796049719814
   },
   {
     "relevance": 1,
@@ -23754,17 +23762,17 @@
     },
     "application_contacts": [
       {
-        "name": "Charlott Olsson",
-        "description": null,
-        "email": "charlott.margareta.olsson@migrationsverket.se",
-        "telephone": "010-4859186",
-        "contact_type": null
-      },
-      {
         "name": "Jonas Törnberg",
         "description": null,
         "email": "jonas.tornberg@migrationsverket.se",
         "telephone": "0104852010",
+        "contact_type": null
+      },
+      {
+        "name": "Charlott Olsson",
+        "description": null,
+        "email": "charlott.margareta.olsson@migrationsverket.se",
+        "telephone": "010-4859186",
         "contact_type": null
       }
     ],
@@ -24222,11 +24230,11 @@
     },
     "application_contacts": [
       {
-        "name": "Jenny Andersson",
+        "name": "Nicklas Carlsson",
         "description": null,
-        "email": "jenny.andersson@trafikverket.se",
-        "telephone": "0101243276",
-        "contact_type": "SACO"
+        "email": "nicklas.carlsson@trafikverket.se",
+        "telephone": "0101257190",
+        "contact_type": "ST"
       },
       {
         "name": "Tony Ridderstedt",
@@ -24243,11 +24251,11 @@
         "contact_type": "Rekryterande chef"
       },
       {
-        "name": "Nicklas Carlsson",
+        "name": "Jenny Andersson",
         "description": null,
-        "email": "nicklas.carlsson@trafikverket.se",
-        "telephone": "0101257190",
-        "contact_type": "ST"
+        "email": "jenny.andersson@trafikverket.se",
+        "telephone": "0101243276",
+        "contact_type": "SACO"
       }
     ],
     "publication_date": "2026-11-27T15:30:11",
@@ -24395,13 +24403,6 @@
     },
     "application_contacts": [
       {
-        "name": "Jenny Andersson",
-        "description": null,
-        "email": "jenny.andersson@trafikverket.se",
-        "telephone": "0101243276",
-        "contact_type": "SACO"
-      },
-      {
         "name": "Tony Ridderstedt",
         "description": null,
         "email": "tony.ridderstedt@trafikverket.se",
@@ -24409,11 +24410,11 @@
         "contact_type": "SEKO"
       },
       {
-        "name": "Nicklas Carlsson",
+        "name": "Jenny Andersson",
         "description": null,
-        "email": "nicklas.carlsson@trafikverket.se",
-        "telephone": "0101257190",
-        "contact_type": "ST"
+        "email": "jenny.andersson@trafikverket.se",
+        "telephone": "0101243276",
+        "contact_type": "SACO"
       },
       {
         "name": "Jerry Onmalm",
@@ -24421,6 +24422,13 @@
         "email": "jerry.onmalm@trafikverket.se",
         "telephone": "0101231784",
         "contact_type": "Rekryterande chef"
+      },
+      {
+        "name": "Nicklas Carlsson",
+        "description": null,
+        "email": "nicklas.carlsson@trafikverket.se",
+        "telephone": "0101257190",
+        "contact_type": "ST"
       }
     ],
     "publication_date": "2026-11-27T15:10:42",
@@ -25646,18 +25654,18 @@
     },
     "application_contacts": [
       {
-        "name": "Madeleine Agvall",
-        "description": null,
-        "email": "madeleine.agvall@regionostergotland.se",
-        "telephone": "010-1037661",
-        "contact_type": "enhetschef"
-      },
-      {
         "name": "Lotta Dabro, Vision",
         "description": null,
         "email": "lotta.dabro@regionostergotland.se",
         "telephone": "010-1030508",
         "contact_type": null
+      },
+      {
+        "name": "Madeleine Agvall",
+        "description": null,
+        "email": "madeleine.agvall@regionostergotland.se",
+        "telephone": "010-1037661",
+        "contact_type": "enhetschef"
       }
     ],
     "publication_date": "2026-11-26T16:37:12",
@@ -30868,18 +30876,18 @@
     },
     "application_contacts": [
       {
-        "name": "Robert Gideland",
-        "description": null,
-        "email": "robert.gideland@lfv.se",
-        "telephone": null,
-        "contact_type": "Gruppchef"
-      },
-      {
         "name": "Pernilla Melkersson",
         "description": null,
         "email": "pernilla.melkersson@lfv.se",
         "telephone": null,
         "contact_type": "HRBP Rekrytering"
+      },
+      {
+        "name": "Robert Gideland",
+        "description": null,
+        "email": "robert.gideland@lfv.se",
+        "telephone": null,
+        "contact_type": "Gruppchef"
       }
     ],
     "publication_date": "2026-11-20T10:20:37",
@@ -35256,165 +35264,6 @@
   },
   {
     "relevance": 1,
-    "id": "31724895",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31724895",
-    "logo_url": null,
-    "headline": "Senior Fullstackutvecklare till NIBE Group Web Team",
-    "application_deadline": "2026-12-11T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Vill du vara med och utveckla digitala lösningar som gör verklig skillnad för ett mer hållbart samhälle? Nu söker vi en erfaren Senior Fullstackutvecklare till Markaryd som vill vara med och vidareutveckla våra digitala tjänster för bolagen inom NIBE Group. \nPlaceringsort:\nLinköping på vår techhubb eller i Markaryd\nOm NIBE Group Web Team \nNIBE Group Web Team fungerar som en intern digital partner till koncernens bolag och består idag av 13 medarbetare med kompetens inom webbutveckling och integrationer, e-handel, UX/UI-design, SEO, webbanalys och webbdrift. \nHär arbetar du nära utvecklare, UX-designers, stakeholders och verksamheten för att skapa moderna, användarvänliga och skalbara digitala lösningar som stärker våra varumärken och stödjer koncernens fortsatta tillväxt. \nOm rollen \nSom Senior Fullstackutvecklare blir du en viktig del av vårt team och arbetar med att utveckla och underhålla moderna webblösningar såsom webbapplikationer, kundportaler, komponentbibliotek, designsystem och webbplatser. \nDu arbetar brett över hela utvecklingskedjan, från systemdesign och backendutveckling till användargränssnitt och integrationer. Rollen innebär ett nära samarbete med utvecklare, UX-designers och verksamheten där du bidrar med teknisk expertis, deltar i arkitekturbeslut och hjälper till att forma framtidens digitala lösningar inom NIBE Group. \nEtt särskilt fokus ligger på Adobes nya webbplattform, där erfarenhet av Adobe Edge Delivery Services (EDS) är meriterande. Arbetet omfattar bland annat utveckling av administrativa gränssnitt, backend-API:er och integrationer inom Adobes ekosystem. \nTillsammans med dina kollegor arbetar du i agila team för att skapa säkra, användarvänliga och långsiktigt hållbara digitala tjänster. \nDin profil \nVi söker dig som är nyfiken, engagerad och kommunikativ. Du är kvalitetsmedveten, tycker om att lösa tekniska utmaningar tillsammans med andra och drivs av att ständigt utveckla både dig själv och de lösningar du arbetar med. \nVi ser gärna att du har: \nFlera års erfarenhet av fullstackutveckling \nErfarenhet av utveckling i Adobe EDS \nMycket goda kunskaper i JavaScript, HTML, CSS och moderna ramverk, exempelvis React \nErfarenhet av API-utveckling och databaser (SQL/NoSQL) \nErfarenhet av designsystem och utveckling av komponentbibliotek \nErfarenhet av att utveckla enligt tillgänglighetsriktlinjer (WCAG) \nErfarenhet av att arbeta agilt \nFörmåga att dokumentera lösningar och tekniska vägval \n\nDet är meriterande om du även har erfarenhet av: \nBackendutveckling i .NET och C# \nAzure eller andra molnplattformar \nCloudflare Workers \nArkitekturarbete och tekniska plattformsval \nAI-utveckling och agentic coding \n\nVi tror också att du har ett intresse för att utveckla arbetssätt, processer och arkitektur samt att du gärna delar med dig av din kunskap till andra i teamet. \nDu behärskar svenska och engelska väl i både tal och skrift. \nVi erbjuder \nHos NIBE blir du en del av ett internationellt och långsiktigt företag där hållbarhet, innovation och entreprenörskap genomsyrar verksamheten. Här får du möjlighet att arbeta med modern teknik, påverka framtida digitala lösningar och utvecklas tillsammans med engagerade och kompetenta kollegor. \nVi erbjuder en arbetsmiljö där samarbete, kunskapsutbyte och ständig utveckling är en naturlig del av vardagen. \nMer om oss \nVi finns för att ge världen bättre energilösningar. Ända sedan 1952 har vi arbetat passionerat och målinriktat med att utveckla nya metoder för bättre energieffektivitet. På så sätt spelar vi en viktig roll i den globala omställningen till ett mer hållbart samhälle. Våra produkter förlitar sig på den finaste svenska ingenjörskonsten. Vi har en stark marknadsposition och gör stora satsningar för framtiden. Vår företagskultur är familjär och entreprenörsdriven. Den bygger på lång tradition och en rik historia där ledorden är enkelhet, ödmjukhet och pålitlighet. Vi ser långsiktigt på din anställning och erbjuder dig en arbetsplats med goda karriärmöjligheter. Tillsammans ser vi till att du får utlopp för din talang, kreativitet och kunskap. \nNIBE i siffror \nNIBE AB är en modern och framgångsrik industri med drygt 1250 anställda i Markaryd. NIBE tillhör de marknadsledande i Europa med ett produktsortiment som består av marknadens bredaste program av värmepumpar, varmvattenberedare, solpaneler, biobränsleprodukter, ventilationsprodukter, fjärrvärmeutrustning, braskaminer m.m.  \nNIBE AB ingår i det börsnoterade NIBE Industrier som har en omsättning på cirka 40 miljarder kr och mer än 21 000 anställda i över 30 länder.  \nVälkommen att söka tjänsten \nLåter det som något för dig?  \nAnsök via vår hemsida http://www.nibe.se/ under ”Lediga tjänster”. Vi rekryterar löpande, så skicka gärna in din ansökan så snart som möjligt. Sista ansökningsdag är 11 december, men urval och intervjuer sker kontinuerligt så vänta inte med att skicka in.  \nHar du frågor eller vill veta mer? Kontakta gärna någon av våra kontaktpersoner nedan.",
-      "text_formatted": "<p>Vill du vara med och utveckla digitala lösningar som gör verklig skillnad för ett mer hållbart samhälle? Nu söker vi en erfaren Senior Fullstackutvecklare till Markaryd som vill vara med och vidareutveckla våra digitala tjänster för bolagen inom NIBE Group.&nbsp;</p><p><strong>Placeringsort:</strong></p><p>Linköping på vår techhubb eller i Markaryd</p><p><strong>Om NIBE Group Web Team&nbsp;</strong></p><p>NIBE Group Web Team fungerar som en intern digital partner till koncernens bolag och består idag av 13 medarbetare med kompetens inom webbutveckling och integrationer, e-handel, UX/UI-design, SEO, webbanalys och webbdrift.&nbsp;</p><p>Här arbetar du nära utvecklare, UX-designers, stakeholders och verksamheten för att skapa moderna, användarvänliga och skalbara digitala lösningar som stärker våra varumärken och stödjer koncernens fortsatta tillväxt.&nbsp;</p><p><strong>Om rollen&nbsp;</strong></p><p>Som Senior Fullstackutvecklare blir du en viktig del av vårt team och arbetar med att utveckla och underhålla moderna webblösningar såsom webbapplikationer, kundportaler, komponentbibliotek, designsystem och webbplatser.&nbsp;</p><p>Du arbetar brett över hela utvecklingskedjan, från systemdesign och backendutveckling till användargränssnitt och integrationer. Rollen innebär ett nära samarbete med utvecklare, UX-designers och verksamheten där du bidrar med teknisk expertis, deltar i arkitekturbeslut och hjälper till att forma framtidens digitala lösningar inom NIBE Group.&nbsp;</p><p>Ett särskilt fokus ligger på Adobes nya webbplattform, där erfarenhet av Adobe Edge Delivery Services (EDS) är meriterande. Arbetet omfattar bland annat utveckling av administrativa gränssnitt, backend-API:er och integrationer inom Adobes ekosystem.&nbsp;</p><p>Tillsammans med dina kollegor arbetar du i agila team för att skapa säkra, användarvänliga och långsiktigt hållbara digitala tjänster.&nbsp;</p><p><strong>Din profil&nbsp;</strong></p><p>Vi söker dig som är nyfiken, engagerad och kommunikativ. Du är kvalitetsmedveten, tycker om att lösa tekniska utmaningar tillsammans med andra och drivs av att ständigt utveckla både dig själv och de lösningar du arbetar med.&nbsp;</p><p><strong>Vi ser gärna att du har:&nbsp;</strong></p><ul><li>Flera års erfarenhet av fullstackutveckling&nbsp;</li><li>Erfarenhet av utveckling i Adobe EDS&nbsp;</li><li>Mycket goda kunskaper i JavaScript, HTML, CSS och moderna ramverk, exempelvis React&nbsp;</li><li>Erfarenhet av API-utveckling och databaser (SQL/NoSQL)&nbsp;</li><li>Erfarenhet av designsystem och utveckling av komponentbibliotek&nbsp;</li><li>Erfarenhet av att utveckla enligt tillgänglighetsriktlinjer (WCAG)&nbsp;</li><li>Erfarenhet av att arbeta agilt&nbsp;</li><li>Förmåga att dokumentera lösningar och tekniska vägval&nbsp;</li></ul><p><strong>Det är meriterande om du även har erfarenhet av:&nbsp;</strong></p><ul><li>Backendutveckling i .NET och C#&nbsp;</li><li>Azure eller andra molnplattformar&nbsp;</li><li>Cloudflare Workers&nbsp;</li><li>Arkitekturarbete och tekniska plattformsval&nbsp;</li><li>AI-utveckling och agentic coding&nbsp;</li></ul><p>Vi tror också att du har ett intresse för att utveckla arbetssätt, processer och arkitektur samt att du gärna delar med dig av din kunskap till andra i teamet.&nbsp;</p><p>Du behärskar svenska och engelska väl i både tal och skrift.&nbsp;</p><p><strong>Vi erbjuder&nbsp;</strong></p><p>Hos NIBE blir du en del av ett internationellt och långsiktigt företag där hållbarhet, innovation och entreprenörskap genomsyrar verksamheten. Här får du möjlighet att arbeta med modern teknik, påverka framtida digitala lösningar och utvecklas tillsammans med engagerade och kompetenta kollegor.&nbsp;</p><p>Vi erbjuder en arbetsmiljö där samarbete, kunskapsutbyte och ständig utveckling är en naturlig del av vardagen.&nbsp;</p><p><strong>Mer om oss&nbsp;</strong></p><p>Vi finns för att ge världen bättre energilösningar. Ända sedan 1952 har vi arbetat passionerat och målinriktat med att utveckla nya metoder för bättre energieffektivitet. På så sätt spelar vi en viktig roll i den globala omställningen till ett mer hållbart samhälle. Våra produkter förlitar sig på den finaste svenska ingenjörskonsten. Vi har en stark marknadsposition och gör stora satsningar för framtiden. Vår företagskultur är familjär och entreprenörsdriven. Den bygger på lång tradition och en rik historia där ledorden är enkelhet, ödmjukhet och pålitlighet. Vi ser långsiktigt på din anställning och erbjuder dig en arbetsplats med goda karriärmöjligheter. Tillsammans ser vi till att du får utlopp för din talang, kreativitet och kunskap.&nbsp;</p><p><strong>NIBE i siffror&nbsp;</strong></p><p>NIBE AB är en modern och framgångsrik industri med drygt 1250 anställda i Markaryd. NIBE tillhör de marknadsledande i Europa med ett produktsortiment som består av marknadens bredaste program av värmepumpar, varmvattenberedare, solpaneler, biobränsleprodukter, ventilationsprodukter, fjärrvärmeutrustning, braskaminer m.m.&nbsp;&nbsp;</p><p>NIBE AB ingår i det börsnoterade NIBE Industrier som har en omsättning på cirka 40 miljarder kr och mer än 21 000 anställda i över 30 länder.&nbsp;&nbsp;</p><p><strong>Välkommen att söka tjänsten&nbsp;</strong></p><p>Låter det som något för dig?&nbsp;&nbsp;</p><p>Ansök via vår hemsida http://www.nibe.se/ under ”Lediga tjänster”. Vi rekryterar löpande, så skicka gärna in din ansökan så snart som möjligt. Sista ansökningsdag är 11 december, men urval och intervjuer sker kontinuerligt så vänta inte med att skicka in.&nbsp;&nbsp;</p><p>Har du frågor eller vill veta mer? Kontakta gärna någon av våra kontaktpersoner nedan.&nbsp;</p><p>&nbsp;</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "vVtj_qm6_GQu",
-      "label": "Rörlig ackords- eller provisionslön",
-      "legacy_ams_taxonomy_id": "8"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "5560564485",
-      "name": "NIBE Aktiebolag",
-      "workplace": "Nibe AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://www.nibe.eu/sv-se/om-nibe/jobba-hos-oss/ansok?rmpage=job&rmjob=780&utm_medium=talentech_publishing&utm_source=jobtip",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "71Ji_irM_rSJ",
-      "label": "Fullstack-utvecklare",
-      "legacy_ams_taxonomy_id": "7829"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "58330",
-      "city": "Linköping",
-      "coordinates": [
-        15.572729209759821,
-        58.396711535264544
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "58330",
-        "city": "Linköping",
-        "coordinates": [
-          15.572729209759821,
-          58.396711535264544
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Moa Almarsson",
-        "description": null,
-        "email": "moa.almarsson@nibe.se",
-        "telephone": "+46433273000",
-        "contact_type": "NIBE Group Webteam Manager"
-      },
-      {
-        "name": "Madeleine Johannesson",
-        "description": null,
-        "email": "madeleine.johannesson@nibe.se",
-        "telephone": "+46433273000",
-        "contact_type": "HR-Specialist"
-      }
-    ],
-    "publication_date": "2026-11-13T07:11:12",
-    "last_publication_date": "2026-12-11T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1794550272891
-  },
-  {
-    "relevance": 1,
     "id": "31723575",
     "external_id": null,
     "original_id": null,
@@ -36042,310 +35891,6 @@
   },
   {
     "relevance": 1,
-    "id": "31718770",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31718770",
-    "logo_url": null,
-    "headline": "IFS-utvecklare – Linköping",
-    "application_deadline": "2026-12-11T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "För kunds räkning söker NXT Interim en erfaren IFS-utvecklare till ett konsultuppdrag i Linköping.\nOm uppdraget\nSom IFS-utvecklare kommer du att arbeta med utveckling i kundens befintliga IFS-miljö. Verksamheten är på väg mot IFS Cloud, samtidigt som det fortfarande finns behov av utveckling i äldre versioner av IFS.\nDin profil\nVi söker dig som har minst 3 års erfarenhet som IFS-utvecklare och god teknisk förståelse för systemets utvecklingsmiljö.\nVi ser gärna att du har erfarenhet av SQL+ och PL/SQL samt viss kunskap inom .NET (C#).\nHar du dessutom erfarenhet av Java eller Crystal Reports är det ett plus.\nMeriterande\nDet är särskilt meriterande om du har erfarenhet av utveckling mot IFS-gränssnittet Aurena.\nAnsökan\nVälkommen med din ansökan till NXT Interim.\nBifoga ditt CV och besvara frågorna i ansökningsformuläret. Vi gör en samlad bedömning av din kompetens och erfarenhet.\nOm NXT\nNXT Interim och NXT Rekrytering är ett nischat och innovativt företag inom konsult- och rekryteringsbranschen. Med över 20 års erfarenhet i branschen arbetar vi inom HR, IT, ekonomi, sälj och marknad. Vi erbjuder våra konsulter bl.a. sjukförsäkring, remote-arbetsplatser och flera andra förmåner som förgyller deras vardag. Vid anställning tillämpar vi kollektivavtal.",
-      "text_formatted": "<p><strong>För kunds räkning söker NXT Interim en erfaren IFS-utvecklare till ett konsultuppdrag i Linköping.</strong></p><p><strong>Om uppdraget</strong></p><p>Som IFS-utvecklare kommer du att arbeta med utveckling i kundens befintliga IFS-miljö. Verksamheten är på väg mot IFS Cloud, samtidigt som det fortfarande finns behov av utveckling i äldre versioner av IFS.</p><p><strong>Din profil</strong></p><p>Vi söker dig som har <strong>minst 3 års erfarenhet som IFS-utvecklare</strong> och god teknisk förståelse för systemets utvecklingsmiljö.</p><p>Vi ser gärna att du har erfarenhet av SQL+ och PL/SQL samt viss kunskap inom .NET (C#).</p><p>Har du dessutom erfarenhet av Java eller Crystal Reports är det ett plus.</p><p><strong>Meriterande</strong></p><p>Det är särskilt meriterande om du har erfarenhet av utveckling mot IFS-gränssnittet Aurena.</p><p><strong>Ansökan</strong></p><p>Välkommen med din ansökan till NXT Interim.</p><p>Bifoga ditt CV och besvara frågorna i ansökningsformuläret. Vi gör en samlad bedömning av din kompetens och erfarenhet.</p><p><strong>Om NXT</strong></p><p>NXT Interim och NXT Rekrytering är ett nischat och innovativt företag inom konsult- och rekryteringsbranschen. Med över 20 års erfarenhet i branschen arbetar vi inom HR, IT, ekonomi, sälj och marknad. Vi erbjuder våra konsulter bl.a. sjukförsäkring, remote-arbetsplatser och flera andra förmåner som förgyller deras vardag. Vid anställning tillämpar vi kollektivavtal.</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "http://nxtinterim.se/",
-      "organization_number": "5592774078",
-      "name": "NXT Interim Stockholm AB",
-      "workplace": "NXT Interim Stockholm AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://apply.recman.page/job_post.php?id=492909&apply_only&sub_id=406&path=ams",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "fg7B_yov_smw",
-      "label": "Systemutvecklare/Programmerare",
-      "legacy_ams_taxonomy_id": "2419"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "58277",
-      "city": "Linköping",
-      "coordinates": [
-        15.606574803643966,
-        58.420543792913826
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "58277",
-        "city": "Linköping",
-        "coordinates": [
-          15.606574803643966,
-          58.420543792913826
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Björn Gonzalez",
-        "description": null,
-        "email": "bjorn.gonzalez@nxtinterim.se",
-        "telephone": "+46736696495",
-        "contact_type": "Gig Manager - Recruiter - Partner"
-      }
-    ],
-    "publication_date": "2026-11-11T18:00:21",
-    "last_publication_date": "2026-12-11T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1794416421064
-  },
-  {
-    "relevance": 1,
-    "id": "31718443",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31718443",
-    "logo_url": null,
-    "headline": "DevOps Engineer – Linköping",
-    "application_deadline": "2026-12-11T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "För kunds räkning söker NXT Interim en erfaren DevOps Engineer med kompetens inom CI/CD, automatisering och infrastruktur som kod.\nOm uppdraget\nDina huvudsakliga arbetsuppgifter är att:\nDesigna, implementera och förvalta CI/CD-pipelines för effektiva och tillförlitliga leveransflöden.\nUtveckla och hantera infrastruktur som kod (IaC) och konfiguration som kod (CaC) med verktyg som Terraform och Ansible.\nAutomatisera bygg-, test- och driftsättningsprocesser för att öka effektiviteten och minska manuellt arbete.\nSamarbeta med utvecklings- och IT-miljöteam för att optimera utvecklings-, integrations- och leveransprocesser.\nImplementera och förvalta lösningar för övervakning och loggning.\nIntegrera säkerhet och regelefterlevnad (SecOps) genom hela utvecklings- och leveranslivscykeln.\n\nDriva kontinuerliga förbättringar av systemens prestanda, tillgänglighet, skalbarhet och driftsäkerhet.\n\n\nDin profil\nDu har djup kompetens inom DevOps och relevant erfarenhet från flera av arbetsområdena ovan. Uppdraget motsvarar kompetensnivå 3, med cirka 4–8 års relevant erfarenhet som riktmärke. Du arbetar självständigt, tar ansvar för delområden och har förmåga att leda mindre grupper. Uppdraget är huvudsakligen kontorsbaserat i Linköping.\nAnsökan\nVälkommen med din ansökan till NXT Interim.\nBifoga ditt CV och besvara de korta frågorna i ansökningsformuläret. Ange ungefärligt antal års erfarenhet inom respektive område samt i vilka anställningar eller uppdrag du har använt tekniken eller arbetat med området.\nKorta svar räcker – du behöver inte skriva långa projektbeskrivningar. Vi gör en samlad bedömning av din kompetens och erfarenhet.\nOm NXT\nNXT Interim och NXT Rekrytering är ett nischat och innovativt företag inom konsult- och rekryteringsbranschen. Med över 20 års erfarenhet i branschen arbetar vi inom HR, IT, ekonomi, sälj och marknad. Vi erbjuder våra konsulter bl.a. sjukförsäkring, remote-arbetsplatser och flera andra förmåner som förgyller deras vardag. Vid anställning tillämpar vi kollektivavtal.",
-      "text_formatted": "<p><strong>För kunds räkning söker NXT Interim en erfaren DevOps Engineer med kompetens inom CI/CD, automatisering och infrastruktur som kod.</strong></p><p><strong>Om uppdraget</strong></p><p>Dina huvudsakliga arbetsuppgifter är att:</p><ul><li>Designa, implementera och förvalta CI/CD-pipelines för effektiva och tillförlitliga leveransflöden.</li><li>Utveckla och hantera infrastruktur som kod (IaC) och konfiguration som kod (CaC) med verktyg som Terraform och Ansible.</li><li>Automatisera bygg-, test- och driftsättningsprocesser för att öka effektiviteten och minska manuellt arbete.</li><li>Samarbeta med utvecklings- och IT-miljöteam för att optimera utvecklings-, integrations- och leveransprocesser.</li><li>Implementera och förvalta lösningar för övervakning och loggning.</li><li>Integrera säkerhet och regelefterlevnad (SecOps) genom hela utvecklings- och leveranslivscykeln.</li><li><p>Driva kontinuerliga förbättringar av systemens prestanda, tillgänglighet, skalbarhet och driftsäkerhet.</p></li></ul><p><strong>Din profil</strong></p><p>Du har djup kompetens inom DevOps och relevant erfarenhet från flera av arbetsområdena ovan. Uppdraget motsvarar kompetensnivå 3, med cirka 4–8 års relevant erfarenhet som riktmärke. Du arbetar självständigt, tar ansvar för delområden och har förmåga att leda mindre grupper. Uppdraget är huvudsakligen kontorsbaserat i Linköping.</p><p><strong>Ansökan</strong></p><p>Välkommen med din ansökan till NXT Interim.</p><p>Bifoga ditt CV och besvara de korta frågorna i ansökningsformuläret. Ange ungefärligt antal års erfarenhet inom respektive område samt i vilka anställningar eller uppdrag du har använt tekniken eller arbetat med området.</p><p>Korta svar räcker – du behöver inte skriva långa projektbeskrivningar. Vi gör en samlad bedömning av din kompetens och erfarenhet.</p><p><strong>Om NXT</strong></p><p>NXT Interim och NXT Rekrytering är ett nischat och innovativt företag inom konsult- och rekryteringsbranschen. Med över 20 års erfarenhet i branschen arbetar vi inom HR, IT, ekonomi, sälj och marknad. Vi erbjuder våra konsulter bl.a. sjukförsäkring, remote-arbetsplatser och flera andra förmåner som förgyller deras vardag. Vid anställning tillämpar vi kollektivavtal.</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "http://nxtinterim.se/",
-      "organization_number": "5592774078",
-      "name": "NXT Interim Stockholm AB",
-      "workplace": "NXT Interim Stockholm AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://apply.recman.page/job_post.php?id=492901&apply_only&sub_id=406&path=ams",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "fg7B_yov_smw",
-      "label": "Systemutvecklare/Programmerare",
-      "legacy_ams_taxonomy_id": "2419"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "58277",
-      "city": "Linköping",
-      "coordinates": [
-        15.606574803643966,
-        58.420543792913826
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "58277",
-        "city": "Linköping",
-        "coordinates": [
-          15.606574803643966,
-          58.420543792913826
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Björn Gonzalez",
-        "description": null,
-        "email": "bjorn.gonzalez@nxtinterim.se",
-        "telephone": "+46736696495",
-        "contact_type": "Gig Manager - Recruiter - Partner"
-      }
-    ],
-    "publication_date": "2026-11-11T16:42:44",
-    "last_publication_date": "2026-12-11T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1794411764760
-  },
-  {
-    "relevance": 1,
     "id": "31718387",
     "external_id": null,
     "original_id": null,
@@ -36647,164 +36192,6 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1794406486486
-  },
-  {
-    "relevance": 1,
-    "id": "31717020",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31717020",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5592500705/logotyper/logo.png",
-    "headline": "Project Manager  Business Excellence & Process Development - 20788",
-    "application_deadline": "2026-12-11T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Veritaz is a leading IT staffing solutions provider in Sweden, committed to advancing individual careers and aiding employers in ensuring the perfect talent fit. With a proven track record of successful partnerships with top companies, we have rapidly grown our presence in the USA, Europe, and Sweden as a dependable and trusted resource within the IT industry.\nJob Overview\nAssignment Description\nWe are looking for an experienced Project Manager to lead cross-functional business development initiatives involving IT development, process improvement, digitalisation, and change management.\nYou will work within a Business Excellence team focused on operational development, Lean methodologies, process management, digital projects, and business system improvements.\nThe role requires strong project management skills and the ability to drive initiatives across complex, global organisations while ensuring successful implementation and adoption.\nWhat You Will Work On\nLead business development projects focused on digitalisation and process improvement.\nManage cross-functional projects involving business and IT stakeholders.\nReport project progress to sponsors, steering committees, PMO, and management teams.\nLead feasibility studies with relevant business stakeholders.\nDevelop project plans and coordinate project execution.\nPrepare requirements specifications for IT tool development.\nDrive change management throughout the project lifecycle.\nSupport implementation and adoption in the organisation together with project sponsors.\nContribute to sharing best practices and improving working methods.\n\nWhat You Bring\nAt least 5 years of relevant project management experience.\nExperience leading projects within large, global organisations.\nStrong experience in IT projects and process development initiatives.\nExperience driving change management in complex organisations.\nExcellent workshop facilitation skills and the ability to consolidate and present findings clearly.\nExcellent presentation and communication skills in both Swedish and English.\nAbility to engage and coordinate cross-functional stakeholders.\n\nMeritorious\nKnowledge of business systems such as Teamcenter, SAP, and Salesforce (SFDC).\nExperience with Lean methodologies and business excellence initiatives.\nExperience with digital transformation and organisational development.",
-      "text_formatted": "<p>Veritaz is a leading IT staffing solutions provider in Sweden, committed to advancing individual careers and aiding employers in ensuring the perfect talent fit. With a proven track record of successful partnerships with top companies, we have rapidly grown our presence in the USA, Europe, and Sweden as a dependable and trusted resource within the IT industry.</p><p><strong>Job Overview</strong></p><p><strong>Assignment Description</strong></p><p>We are looking for an experienced Project Manager to lead cross-functional business development initiatives involving IT development, process improvement, digitalisation, and change management.</p><p>You will work within a Business Excellence team focused on operational development, Lean methodologies, process management, digital projects, and business system improvements.</p><p>The role requires strong project management skills and the ability to drive initiatives across complex, global organisations while ensuring successful implementation and adoption.</p><p><strong>What You Will Work On</strong></p><ul><li>Lead business development projects focused on digitalisation and process improvement.</li><li>Manage cross-functional projects involving business and IT stakeholders.</li><li>Report project progress to sponsors, steering committees, PMO, and management teams.</li><li>Lead feasibility studies with relevant business stakeholders.</li><li>Develop project plans and coordinate project execution.</li><li>Prepare requirements specifications for IT tool development.</li><li>Drive change management throughout the project lifecycle.</li><li>Support implementation and adoption in the organisation together with project sponsors.</li><li>Contribute to sharing best practices and improving working methods.</li></ul><p><strong>What You Bring</strong></p><ul><li>At least 5 years of relevant project management experience.</li><li>Experience leading projects within large, global organisations.</li><li>Strong experience in IT projects and process development initiatives.</li><li>Experience driving change management in complex organisations.</li><li>Excellent workshop facilitation skills and the ability to consolidate and present findings clearly.</li><li>Excellent presentation and communication skills in both Swedish and English.</li><li>Ability to engage and coordinate cross-functional stakeholders.</li></ul><p><strong>Meritorious</strong></p><ul><li>Knowledge of business systems such as Teamcenter, SAP, and Salesforce (SFDC).</li><li>Experience with Lean methodologies and business excellence initiatives.</li><li>Experience with digital transformation and organisational development.</li></ul><p><br></p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "sTu5_NBQ_udq",
-      "label": "Tidsbegränsad anställning",
-      "legacy_ams_taxonomy_id": null
-    },
-    "salary_type": {
-      "concept_id": "asrX_9Df_ukn",
-      "label": "Fast och rörlig lön",
-      "legacy_ams_taxonomy_id": "7"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "gJRb_akA_95y",
-      "label": "6 månader – upp till 12 månader",
-      "legacy_ams_taxonomy_id": "0"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "https://veritaz.se",
-      "organization_number": "5592500705",
-      "name": "Veritaz AB",
-      "workplace": "Finspang"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://veritaz.se/jobs/project-manager-business-excellence-process-development-20788-finspng-1479",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "z5AM_ayf_WcL",
-      "label": "Projektledare, IT",
-      "legacy_ams_taxonomy_id": "5388"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Finspång",
-      "municipality_code": "0562",
-      "municipality_concept_id": "dMFe_J6W_iJv",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": null,
-      "city": null,
-      "coordinates": [
-        null,
-        null
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Finspång",
-        "municipality_code": "0562",
-        "municipality_concept_id": "dMFe_J6W_iJv",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": null,
-        "city": null,
-        "coordinates": [
-          null,
-          null
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [
-        {
-          "weight": 10,
-          "concept_id": "zSLA_vw2_FXN",
-          "label": "Svenska",
-          "legacy_ams_taxonomy_id": "502"
-        }
-      ],
-      "work_experiences": [
-        {
-          "weight": 10,
-          "concept_id": "z5AM_ayf_WcL",
-          "label": "Projektledare, IT",
-          "legacy_ams_taxonomy_id": "5388"
-        }
-      ],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-11-11T14:01:20",
-    "last_publication_date": "2026-12-11T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_ANNONSERA",
-    "timestamp": 1794402080662
   },
   {
     "relevance": 1,
