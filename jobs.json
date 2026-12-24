@@ -779,150 +779,6 @@
   },
   {
     "relevance": 1,
-    "id": "31887417",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31887417",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
-    "headline": "BI-utvecklare – datalager och SSAS Tabular till Sussa Data och Analys",
-    "application_deadline": "2027-06-20T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nVill du utveckla den tekniska grunden för informationsdriven vård i nio regioner?\r\n\r\nOm oss\r\nSussa Data och Analys (SDA) är en del av Sussa samverkan, ett samarbete mellan nio regioner som tillsammans utvecklar och förvaltar ett gemensamt datalager för hälso- och sjukvården. Vi skapar förutsättningar för bättre beslutsstöd, analys, forskning och utveckling av vården.\r\n\r\nVår vision: Tillsammans gör vi data till kunskap för en vård som förstår mer, agerar tidigare och gör skillnad för varje människa.\r\n\r\nVi arbetar i ett gemensamt utvecklingsteam, SDA Core, och i regionala utvecklingsteam. Vår ambition är att utveckla SDA Core till ett gemensamt kompetenscentrum (Center of Excellence) som stärker alla nio regioners förmåga att skapa värde tillsammans. Här delar vi kunskap, utmanar varandras perspektiv och lär oss tillsammans, oavsett roll.\r\n\r\nDina arbetsuppgifter\r\nSom BI-utvecklare i SDA Core utvecklar och förvaltar du vårt gemensamma datalager och dess semantiska modeller, med särskilt fokus på SSAS Tabular. Tyngdpunkten är teknisk utveckling av den gemensamma plattform som regionernas analytiker och rapportutvecklare bygger vidare på. Ett mindre antal gemensamma rapporter ingår också i uppdraget.\r\nVi verkar i en komplex miljö där nio självständiga regioner har olika behov och förutsättningar. Merparten av samarbetet sker digitalt. Utöver din egen utveckling får du en viktig roll i att stötta regionala utvecklingsteam och stärka deras självständighet.\r\n\r\nHuvudsakliga arbetsuppgifter\r\r\n• Utveckla och optimera tabulärmodeller i SSAS, inklusive modellstruktur, relationer och beräkningar.\r\n• Utveckla och förvalta datalager, SQL och dataintegration samt bidra till hållbar arkitektur och hög datakvalitet.\r\n• Bidra till testning, felsökning, prestandaoptimering, dokumentation och god hantering av källkod i nära samarbete med teamet.\r\n• Stärka federerade team genom pedagogisk vägledning, gemensam problemlösning, kodgranskning och kunskapsdelning.\r\n\r\n\r\nI dialog med användare, behovsägare och arkitekter omsätter du behov och krav till hållbara, återanvändbara lösningar. Du får också utveckla våra tekniska arbetssätt och utforska möjligheterna med AI.\r\n\r\nVi söker dig som\r\nDu är självgående, tar initiativ och driver arbetet framåt. Du söker dialog när det behövs, gör komplex teknik begriplig och hjälper andra utvecklare att bli mer självständiga. Du är nyfiken på användarna och vill förstå varför en lösning behövs, inte bara hur den ska byggas.\r\n\r\nVi värdesätter din spetskompetens och din vilja att utveckla en bredare, T-formad kompetens. Du är prestigelös, lär gärna av andra, delar med dig av det du kan och hjälper till över roll- och teamgränser, även på distans. Vi tar gemensamt ansvar för resultat och kvalitet.\r\n\r\nKvalifikationer\r\nVi söker dig med gedigen praktisk erfarenhet av teknisk BI- och datalagerutveckling.\r\n\r\nDu har:\r\r\n• Relevant eftergymnasial utbildning eller motsvarande dokumenterad arbetslivserfarenhet.\r\n• Erfarenhet av utveckling och förvaltning av produktionssatta datalager, dimensionell modellering och goda kunskaper i SQL.\r\n• Gedigen praktisk erfarenhet av att utveckla och förvalta tabulärmodeller i SQL Server Analysis Services (SSAS), inklusive semantisk modellering.\r\n• Erfarenhet av agilt teamarbete och teknisk kunskapsdelning.\r\n• Goda kunskaper i svenska och engelska i tal och skrift.\r\n\r\n\r\nMeriterande erfarenheter och kunskaper:\r\r\n• Fördjupad kompetens inom DAX samt erfarenhet av Power BI.\r\n• Prestandaoptimering och felsökning av tabulärmodeller och SQL.\r\n• ETL, metadatahantering och automatisering inom datalagerutveckling.\r\n• Azure DevOps, Git, CI/CD och automatiserad testning i BI-miljöer.\r\n• AI-stödd utveckling med hänsyn till informationssäkerhet.\r\n• Teknisk handledning och stöd till distribuerade eller federerade utvecklingsteam.\r\n• Vårddata, hälso- och sjukvårdens organisation eller offentlig verksamhet.\r\n\r\n\r\nVi lägger stor vikt vid din tekniska förmåga, pedagogik, samarbetsförmåga och vilja att lära. Du behöver inte ha erfarenhet av alla meriterande områden.\r\n\r\nAnställningsform\r\nVi erbjuder dig en tillsvidareanställning / vikariatsanställning / tidsbegränsad anställning / om deltid skriv in procent / eller enligt överenskommelse. Tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nMikael Waldenmark\r\nMobil: 073 447 10 26\r\nTelefon: 0455-736 236\r\nmikael.waldenmark@regionblekinge.se\r\n\r\nUrban Petrén\r\nMobil: 0766-98 27 43\r\nTelefon: 0155-24 54 30\r\nurban.petren@regionsormland.se\r\n\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\nPå grund av den gemensamma rekryteringen mellan flera regioner kan rekryteringsprocessen ta längre tid, då varje ansökan noggrant granskas och beaktas. Du är alltid välkommen att kontakta de angivna kontaktpersonerna om du har några frågor eller funderingar.  \r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2026-06-20.\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nVill du utveckla den tekniska grunden för informationsdriven vård i nio regioner?\r\n\r\nOm oss\r\nSussa Data och Analys (SDA) är en del av Sussa samverkan, ett samarbete mellan nio regioner som tillsammans utvecklar och förvaltar ett gemensamt datalager för hälso- och sjukvården. Vi skapar förutsättningar för bättre beslutsstöd, analys, forskning och utveckling av vården.\r\n\r\nVår vision: Tillsammans gör vi data till kunskap för en vård som förstår mer, agerar tidigare och gör skillnad för varje människa.\r\n\r\nVi arbetar i ett gemensamt utvecklingsteam, SDA Core, och i regionala utvecklingsteam. Vår ambition är att utveckla SDA Core till ett gemensamt kompetenscentrum (Center of Excellence) som stärker alla nio regioners förmåga att skapa värde tillsammans. Här delar vi kunskap, utmanar varandras perspektiv och lär oss tillsammans, oavsett roll.\r\n\r\nDina arbetsuppgifter\r\nSom BI-utvecklare i SDA Core utvecklar och förvaltar du vårt gemensamma datalager och dess semantiska modeller, med särskilt fokus på SSAS Tabular. Tyngdpunkten är teknisk utveckling av den gemensamma plattform som regionernas analytiker och rapportutvecklare bygger vidare på. Ett mindre antal gemensamma rapporter ingår också i uppdraget.\r\nVi verkar i en komplex miljö där nio självständiga regioner har olika behov och förutsättningar. Merparten av samarbetet sker digitalt. Utöver din egen utveckling får du en viktig roll i att stötta regionala utvecklingsteam och stärka deras självständighet.\r\n\r\nHuvudsakliga arbetsuppgifter\r\r\n• Utveckla och optimera tabulärmodeller i SSAS, inklusive modellstruktur, relationer och beräkningar.\r\n• Utveckla och förvalta datalager, SQL och dataintegration samt bidra till hållbar arkitektur och hög datakvalitet.\r\n• Bidra till testning, felsökning, prestandaoptimering, dokumentation och god hantering av källkod i nära samarbete med teamet.\r\n• Stärka federerade team genom pedagogisk vägledning, gemensam problemlösning, kodgranskning och kunskapsdelning.\r\n\r\n\r\nI dialog med användare, behovsägare och arkitekter omsätter du behov och krav till hållbara, återanvändbara lösningar. Du får också utveckla våra tekniska arbetssätt och utforska möjligheterna med AI.\r\n\r\nVi söker dig som\r\nDu är självgående, tar initiativ och driver arbetet framåt. Du söker dialog när det behövs, gör komplex teknik begriplig och hjälper andra utvecklare att bli mer självständiga. Du är nyfiken på användarna och vill förstå varför en lösning behövs, inte bara hur den ska byggas.\r\n\r\nVi värdesätter din spetskompetens och din vilja att utveckla en bredare, T-formad kompetens. Du är prestigelös, lär gärna av andra, delar med dig av det du kan och hjälper till över roll- och teamgränser, även på distans. Vi tar gemensamt ansvar för resultat och kvalitet.\r\n\r\nKvalifikationer\r\nVi söker dig med gedigen praktisk erfarenhet av teknisk BI- och datalagerutveckling.\r\n\r\nDu har:\r\r\n• Relevant eftergymnasial utbildning eller motsvarande dokumenterad arbetslivserfarenhet.\r\n• Erfarenhet av utveckling och förvaltning av produktionssatta datalager, dimensionell modellering och goda kunskaper i SQL.\r\n• Gedigen praktisk erfarenhet av att utveckla och förvalta tabulärmodeller i SQL Server Analysis Services (SSAS), inklusive semantisk modellering.\r\n• Erfarenhet av agilt teamarbete och teknisk kunskapsdelning.\r\n• Goda kunskaper i svenska och engelska i tal och skrift.\r\n\r\n\r\nMeriterande erfarenheter och kunskaper:\r\r\n• Fördjupad kompetens inom DAX samt erfarenhet av Power BI.\r\n• Prestandaoptimering och felsökning av tabulärmodeller och SQL.\r\n• ETL, metadatahantering och automatisering inom datalagerutveckling.\r\n• Azure DevOps, Git, CI/CD och automatiserad testning i BI-miljöer.\r\n• AI-stödd utveckling med hänsyn till informationssäkerhet.\r\n• Teknisk handledning och stöd till distribuerade eller federerade utvecklingsteam.\r\n• Vårddata, hälso- och sjukvårdens organisation eller offentlig verksamhet.\r\n\r\n\r\nVi lägger stor vikt vid din tekniska förmåga, pedagogik, samarbetsförmåga och vilja att lära. Du behöver inte ha erfarenhet av alla meriterande områden.\r\n\r\nAnställningsform\r\nVi erbjuder dig en tillsvidareanställning / vikariatsanställning / tidsbegränsad anställning / om deltid skriv in procent / eller enligt överenskommelse. Tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nMikael Waldenmark\r\nMobil: 073 447 10 26\r\nTelefon: 0455-736 236\r\nmikael.waldenmark@regionblekinge.se\r\n\r\nUrban Petrén\r\nMobil: 0766-98 27 43\r\nTelefon: 0155-24 54 30\r\nurban.petren@regionsormland.se\r\n\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\nPå grund av den gemensamma rekryteringen mellan flera regioner kan rekryteringsprocessen ta längre tid, då varje ansökan noggrant granskas och beaktas. Du är alltid välkommen att kontakta de angivna kontaktpersonerna om du har några frågor eller funderingar.  \r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2026-06-20.\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "2321000032",
-      "name": "REGION SÖRMLAND",
-      "workplace": "Region Sörmland"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "RDD-26-031",
-      "email": null,
-      "via_af": false,
-      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27925&RefNo=RDD-26-031",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "rQds_YGd_quU",
-      "label": "Mjukvaruutvecklare",
-      "legacy_ams_taxonomy_id": "80"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Katrineholm",
-      "municipality_code": "0483",
-      "municipality_concept_id": "snx9_qVD_Dr1",
-      "region": "Södermanlands län",
-      "region_code": "04",
-      "region_concept_id": "s93u_BEb_sx2",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "64122",
-      "city": "Katrineholm",
-      "coordinates": [
-        16.2344569,
-        58.9917395
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Katrineholm",
-        "municipality_code": "0483",
-        "municipality_concept_id": "snx9_qVD_Dr1",
-        "region": "Södermanlands län",
-        "region_code": "04",
-        "region_concept_id": "s93u_BEb_sx2",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "64122",
-        "city": "Katrineholm",
-        "coordinates": [
-          16.2344569,
-          58.9917395
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-12-22T09:31:24",
-    "last_publication_date": "2027-06-20T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1797928284377
-  },
-  {
-    "relevance": 1,
     "id": "31887419",
     "external_id": null,
     "original_id": null,
@@ -1064,6 +920,150 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1797928284737
+  },
+  {
+    "relevance": 1,
+    "id": "31887417",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31887417",
+    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
+    "headline": "BI-utvecklare – datalager och SSAS Tabular till Sussa Data och Analys",
+    "application_deadline": "2027-06-20T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nVill du utveckla den tekniska grunden för informationsdriven vård i nio regioner?\r\n\r\nOm oss\r\nSussa Data och Analys (SDA) är en del av Sussa samverkan, ett samarbete mellan nio regioner som tillsammans utvecklar och förvaltar ett gemensamt datalager för hälso- och sjukvården. Vi skapar förutsättningar för bättre beslutsstöd, analys, forskning och utveckling av vården.\r\n\r\nVår vision: Tillsammans gör vi data till kunskap för en vård som förstår mer, agerar tidigare och gör skillnad för varje människa.\r\n\r\nVi arbetar i ett gemensamt utvecklingsteam, SDA Core, och i regionala utvecklingsteam. Vår ambition är att utveckla SDA Core till ett gemensamt kompetenscentrum (Center of Excellence) som stärker alla nio regioners förmåga att skapa värde tillsammans. Här delar vi kunskap, utmanar varandras perspektiv och lär oss tillsammans, oavsett roll.\r\n\r\nDina arbetsuppgifter\r\nSom BI-utvecklare i SDA Core utvecklar och förvaltar du vårt gemensamma datalager och dess semantiska modeller, med särskilt fokus på SSAS Tabular. Tyngdpunkten är teknisk utveckling av den gemensamma plattform som regionernas analytiker och rapportutvecklare bygger vidare på. Ett mindre antal gemensamma rapporter ingår också i uppdraget.\r\nVi verkar i en komplex miljö där nio självständiga regioner har olika behov och förutsättningar. Merparten av samarbetet sker digitalt. Utöver din egen utveckling får du en viktig roll i att stötta regionala utvecklingsteam och stärka deras självständighet.\r\n\r\nHuvudsakliga arbetsuppgifter\r\r\n• Utveckla och optimera tabulärmodeller i SSAS, inklusive modellstruktur, relationer och beräkningar.\r\n• Utveckla och förvalta datalager, SQL och dataintegration samt bidra till hållbar arkitektur och hög datakvalitet.\r\n• Bidra till testning, felsökning, prestandaoptimering, dokumentation och god hantering av källkod i nära samarbete med teamet.\r\n• Stärka federerade team genom pedagogisk vägledning, gemensam problemlösning, kodgranskning och kunskapsdelning.\r\n\r\n\r\nI dialog med användare, behovsägare och arkitekter omsätter du behov och krav till hållbara, återanvändbara lösningar. Du får också utveckla våra tekniska arbetssätt och utforska möjligheterna med AI.\r\n\r\nVi söker dig som\r\nDu är självgående, tar initiativ och driver arbetet framåt. Du söker dialog när det behövs, gör komplex teknik begriplig och hjälper andra utvecklare att bli mer självständiga. Du är nyfiken på användarna och vill förstå varför en lösning behövs, inte bara hur den ska byggas.\r\n\r\nVi värdesätter din spetskompetens och din vilja att utveckla en bredare, T-formad kompetens. Du är prestigelös, lär gärna av andra, delar med dig av det du kan och hjälper till över roll- och teamgränser, även på distans. Vi tar gemensamt ansvar för resultat och kvalitet.\r\n\r\nKvalifikationer\r\nVi söker dig med gedigen praktisk erfarenhet av teknisk BI- och datalagerutveckling.\r\n\r\nDu har:\r\r\n• Relevant eftergymnasial utbildning eller motsvarande dokumenterad arbetslivserfarenhet.\r\n• Erfarenhet av utveckling och förvaltning av produktionssatta datalager, dimensionell modellering och goda kunskaper i SQL.\r\n• Gedigen praktisk erfarenhet av att utveckla och förvalta tabulärmodeller i SQL Server Analysis Services (SSAS), inklusive semantisk modellering.\r\n• Erfarenhet av agilt teamarbete och teknisk kunskapsdelning.\r\n• Goda kunskaper i svenska och engelska i tal och skrift.\r\n\r\n\r\nMeriterande erfarenheter och kunskaper:\r\r\n• Fördjupad kompetens inom DAX samt erfarenhet av Power BI.\r\n• Prestandaoptimering och felsökning av tabulärmodeller och SQL.\r\n• ETL, metadatahantering och automatisering inom datalagerutveckling.\r\n• Azure DevOps, Git, CI/CD och automatiserad testning i BI-miljöer.\r\n• AI-stödd utveckling med hänsyn till informationssäkerhet.\r\n• Teknisk handledning och stöd till distribuerade eller federerade utvecklingsteam.\r\n• Vårddata, hälso- och sjukvårdens organisation eller offentlig verksamhet.\r\n\r\n\r\nVi lägger stor vikt vid din tekniska förmåga, pedagogik, samarbetsförmåga och vilja att lära. Du behöver inte ha erfarenhet av alla meriterande områden.\r\n\r\nAnställningsform\r\nVi erbjuder dig en tillsvidareanställning / vikariatsanställning / tidsbegränsad anställning / om deltid skriv in procent / eller enligt överenskommelse. Tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nMikael Waldenmark\r\nMobil: 073 447 10 26\r\nTelefon: 0455-736 236\r\nmikael.waldenmark@regionblekinge.se\r\n\r\nUrban Petrén\r\nMobil: 0766-98 27 43\r\nTelefon: 0155-24 54 30\r\nurban.petren@regionsormland.se\r\n\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\nPå grund av den gemensamma rekryteringen mellan flera regioner kan rekryteringsprocessen ta längre tid, då varje ansökan noggrant granskas och beaktas. Du är alltid välkommen att kontakta de angivna kontaktpersonerna om du har några frågor eller funderingar.  \r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2026-06-20.\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nVill du utveckla den tekniska grunden för informationsdriven vård i nio regioner?\r\n\r\nOm oss\r\nSussa Data och Analys (SDA) är en del av Sussa samverkan, ett samarbete mellan nio regioner som tillsammans utvecklar och förvaltar ett gemensamt datalager för hälso- och sjukvården. Vi skapar förutsättningar för bättre beslutsstöd, analys, forskning och utveckling av vården.\r\n\r\nVår vision: Tillsammans gör vi data till kunskap för en vård som förstår mer, agerar tidigare och gör skillnad för varje människa.\r\n\r\nVi arbetar i ett gemensamt utvecklingsteam, SDA Core, och i regionala utvecklingsteam. Vår ambition är att utveckla SDA Core till ett gemensamt kompetenscentrum (Center of Excellence) som stärker alla nio regioners förmåga att skapa värde tillsammans. Här delar vi kunskap, utmanar varandras perspektiv och lär oss tillsammans, oavsett roll.\r\n\r\nDina arbetsuppgifter\r\nSom BI-utvecklare i SDA Core utvecklar och förvaltar du vårt gemensamma datalager och dess semantiska modeller, med särskilt fokus på SSAS Tabular. Tyngdpunkten är teknisk utveckling av den gemensamma plattform som regionernas analytiker och rapportutvecklare bygger vidare på. Ett mindre antal gemensamma rapporter ingår också i uppdraget.\r\nVi verkar i en komplex miljö där nio självständiga regioner har olika behov och förutsättningar. Merparten av samarbetet sker digitalt. Utöver din egen utveckling får du en viktig roll i att stötta regionala utvecklingsteam och stärka deras självständighet.\r\n\r\nHuvudsakliga arbetsuppgifter\r\r\n• Utveckla och optimera tabulärmodeller i SSAS, inklusive modellstruktur, relationer och beräkningar.\r\n• Utveckla och förvalta datalager, SQL och dataintegration samt bidra till hållbar arkitektur och hög datakvalitet.\r\n• Bidra till testning, felsökning, prestandaoptimering, dokumentation och god hantering av källkod i nära samarbete med teamet.\r\n• Stärka federerade team genom pedagogisk vägledning, gemensam problemlösning, kodgranskning och kunskapsdelning.\r\n\r\n\r\nI dialog med användare, behovsägare och arkitekter omsätter du behov och krav till hållbara, återanvändbara lösningar. Du får också utveckla våra tekniska arbetssätt och utforska möjligheterna med AI.\r\n\r\nVi söker dig som\r\nDu är självgående, tar initiativ och driver arbetet framåt. Du söker dialog när det behövs, gör komplex teknik begriplig och hjälper andra utvecklare att bli mer självständiga. Du är nyfiken på användarna och vill förstå varför en lösning behövs, inte bara hur den ska byggas.\r\n\r\nVi värdesätter din spetskompetens och din vilja att utveckla en bredare, T-formad kompetens. Du är prestigelös, lär gärna av andra, delar med dig av det du kan och hjälper till över roll- och teamgränser, även på distans. Vi tar gemensamt ansvar för resultat och kvalitet.\r\n\r\nKvalifikationer\r\nVi söker dig med gedigen praktisk erfarenhet av teknisk BI- och datalagerutveckling.\r\n\r\nDu har:\r\r\n• Relevant eftergymnasial utbildning eller motsvarande dokumenterad arbetslivserfarenhet.\r\n• Erfarenhet av utveckling och förvaltning av produktionssatta datalager, dimensionell modellering och goda kunskaper i SQL.\r\n• Gedigen praktisk erfarenhet av att utveckla och förvalta tabulärmodeller i SQL Server Analysis Services (SSAS), inklusive semantisk modellering.\r\n• Erfarenhet av agilt teamarbete och teknisk kunskapsdelning.\r\n• Goda kunskaper i svenska och engelska i tal och skrift.\r\n\r\n\r\nMeriterande erfarenheter och kunskaper:\r\r\n• Fördjupad kompetens inom DAX samt erfarenhet av Power BI.\r\n• Prestandaoptimering och felsökning av tabulärmodeller och SQL.\r\n• ETL, metadatahantering och automatisering inom datalagerutveckling.\r\n• Azure DevOps, Git, CI/CD och automatiserad testning i BI-miljöer.\r\n• AI-stödd utveckling med hänsyn till informationssäkerhet.\r\n• Teknisk handledning och stöd till distribuerade eller federerade utvecklingsteam.\r\n• Vårddata, hälso- och sjukvårdens organisation eller offentlig verksamhet.\r\n\r\n\r\nVi lägger stor vikt vid din tekniska förmåga, pedagogik, samarbetsförmåga och vilja att lära. Du behöver inte ha erfarenhet av alla meriterande områden.\r\n\r\nAnställningsform\r\nVi erbjuder dig en tillsvidareanställning / vikariatsanställning / tidsbegränsad anställning / om deltid skriv in procent / eller enligt överenskommelse. Tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nMikael Waldenmark\r\nMobil: 073 447 10 26\r\nTelefon: 0455-736 236\r\nmikael.waldenmark@regionblekinge.se\r\n\r\nUrban Petrén\r\nMobil: 0766-98 27 43\r\nTelefon: 0155-24 54 30\r\nurban.petren@regionsormland.se\r\n\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\nPå grund av den gemensamma rekryteringen mellan flera regioner kan rekryteringsprocessen ta längre tid, då varje ansökan noggrant granskas och beaktas. Du är alltid välkommen att kontakta de angivna kontaktpersonerna om du har några frågor eller funderingar.  \r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2026-06-20.\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "2321000032",
+      "name": "REGION SÖRMLAND",
+      "workplace": "Region Sörmland"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "RDD-26-031",
+      "email": null,
+      "via_af": false,
+      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27925&RefNo=RDD-26-031",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "rQds_YGd_quU",
+      "label": "Mjukvaruutvecklare",
+      "legacy_ams_taxonomy_id": "80"
+    },
+    "occupation_group": {
+      "concept_id": "DJh5_yyF_hEM",
+      "label": "Mjukvaru- och systemutvecklare m.fl.",
+      "legacy_ams_taxonomy_id": "2512"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Katrineholm",
+      "municipality_code": "0483",
+      "municipality_concept_id": "snx9_qVD_Dr1",
+      "region": "Södermanlands län",
+      "region_code": "04",
+      "region_concept_id": "s93u_BEb_sx2",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "64122",
+      "city": "Katrineholm",
+      "coordinates": [
+        16.2344569,
+        58.9917395
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Katrineholm",
+        "municipality_code": "0483",
+        "municipality_concept_id": "snx9_qVD_Dr1",
+        "region": "Södermanlands län",
+        "region_code": "04",
+        "region_concept_id": "s93u_BEb_sx2",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "64122",
+        "city": "Katrineholm",
+        "coordinates": [
+          16.2344569,
+          58.9917395
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [],
+    "publication_date": "2026-12-22T09:31:24",
+    "last_publication_date": "2027-06-20T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1797928284377
   },
   {
     "relevance": 1,
@@ -1671,18 +1671,18 @@
     },
     "application_contacts": [
       {
-        "name": "Johanna   Kullman Böö",
-        "description": null,
-        "email": "vision@nykoping.se",
-        "telephone": "+46155248665",
-        "contact_type": "Vision"
-      },
-      {
         "name": "Anders   Blom",
         "description": null,
         "email": "anders.blom@nykoping.se",
         "telephone": null,
         "contact_type": "Stabschef"
+      },
+      {
+        "name": "Johanna   Kullman Böö",
+        "description": null,
+        "email": "vision@nykoping.se",
+        "telephone": "+46155248665",
+        "contact_type": "Vision"
       }
     ],
     "publication_date": "2026-12-18T10:25:06",
@@ -4033,18 +4033,18 @@
     },
     "application_contacts": [
       {
-        "name": "Phoebe Kennedy",
-        "description": null,
-        "email": "phoebe.kennedy@eskilstuna.se",
-        "telephone": null,
-        "contact_type": "Rekryteringskonsult"
-      },
-      {
         "name": "Fredrik Andersson",
         "description": null,
         "email": "fredrik.andersson@kfast.se",
         "telephone": null,
         "contact_type": "Digitaliseringschef"
+      },
+      {
+        "name": "Phoebe Kennedy",
+        "description": null,
+        "email": "phoebe.kennedy@eskilstuna.se",
+        "telephone": null,
+        "contact_type": "Rekryteringskonsult"
       }
     ],
     "publication_date": "2026-12-11T12:08:36",
@@ -6018,150 +6018,6 @@
   },
   {
     "relevance": 1,
-    "id": "31795606",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31795606",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
-    "headline": "Förvaltningsproduktledare IT till Region Sörmland IT",
-    "application_deadline": "2027-01-03T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "2321000032",
-      "name": "REGION SÖRMLAND",
-      "workplace": "Region Sörmland"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "RDD-26-023",
-      "email": null,
-      "via_af": false,
-      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27835&RefNo=RDD-26-023",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "nFJR_WkF_ir7",
-      "label": "Systemförvaltare",
-      "legacy_ams_taxonomy_id": "2919"
-    },
-    "occupation_group": {
-      "concept_id": "cBBa_ngH_fCx",
-      "label": "Systemförvaltare m.fl.",
-      "legacy_ams_taxonomy_id": "2515"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Katrineholm",
-      "municipality_code": "0483",
-      "municipality_concept_id": "snx9_qVD_Dr1",
-      "region": "Södermanlands län",
-      "region_code": "04",
-      "region_concept_id": "s93u_BEb_sx2",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "61188",
-      "city": "Nyköping",
-      "coordinates": [
-        16.205475,
-        58.995552
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Katrineholm",
-        "municipality_code": "0483",
-        "municipality_concept_id": "snx9_qVD_Dr1",
-        "region": "Södermanlands län",
-        "region_code": "04",
-        "region_concept_id": "s93u_BEb_sx2",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "61188",
-        "city": "Nyköping",
-        "coordinates": [
-          16.205475,
-          58.995552
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-11-30T15:38:46",
-    "last_publication_date": "2027-01-03T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796049526336
-  },
-  {
-    "relevance": 1,
     "id": "31795629",
     "external_id": null,
     "original_id": null,
@@ -6303,6 +6159,150 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1796049526745
+  },
+  {
+    "relevance": 1,
+    "id": "31795606",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31795606",
+    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
+    "headline": "Förvaltningsproduktledare IT till Region Sörmland IT",
+    "application_deadline": "2027-01-03T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "2321000032",
+      "name": "REGION SÖRMLAND",
+      "workplace": "Region Sörmland"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "RDD-26-023",
+      "email": null,
+      "via_af": false,
+      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27835&RefNo=RDD-26-023",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "nFJR_WkF_ir7",
+      "label": "Systemförvaltare",
+      "legacy_ams_taxonomy_id": "2919"
+    },
+    "occupation_group": {
+      "concept_id": "cBBa_ngH_fCx",
+      "label": "Systemförvaltare m.fl.",
+      "legacy_ams_taxonomy_id": "2515"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Katrineholm",
+      "municipality_code": "0483",
+      "municipality_concept_id": "snx9_qVD_Dr1",
+      "region": "Södermanlands län",
+      "region_code": "04",
+      "region_concept_id": "s93u_BEb_sx2",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "61188",
+      "city": "Nyköping",
+      "coordinates": [
+        16.205475,
+        58.995552
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Katrineholm",
+        "municipality_code": "0483",
+        "municipality_concept_id": "snx9_qVD_Dr1",
+        "region": "Södermanlands län",
+        "region_code": "04",
+        "region_concept_id": "s93u_BEb_sx2",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "61188",
+        "city": "Nyköping",
+        "coordinates": [
+          16.205475,
+          58.995552
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [],
+    "publication_date": "2026-11-30T15:38:46",
+    "last_publication_date": "2027-01-03T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1796049526336
   },
   {
     "relevance": 1,
@@ -7347,6 +7347,315 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1791574125703
+  },
+  {
+    "relevance": 1,
+    "id": "31899755",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31899755",
+    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5592500705/logotyper/logo.png",
+    "headline": "Engineer – Functional Safety & Instrumentation",
+    "application_deadline": "2027-01-31T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Job Description\nWe are looking for an Engineer to work on functional safety and instrumentation in industrial delivery projects for an energy technology company. The role is based on-site in Finspang.\nYou will take responsibility for technical matters within your discipline across one or more projects, from requirements and design through workshop testing, commissioning and field support.\nYou will work closely with systems, control, electrical and mechanical engineers, as well as project managers, procurement specialists, suppliers and site personnel.\nWhat You Will Work On\nSpecify and select sensors, transmitters, switches, valves and other field instruments.\nPrepare and review technical specifications, data sheets and project documentation.\nEnsure that instrumentation and safety functions meet project requirements, customer requirements and applicable standards.\nParticipate in risk assessments and identify and classify safety functions.\nContribute to risk graph matrices, safety requirements specifications and safety integrity level (SIL) verification.\nMaintain traceability between requirements, design, implementation and verification.\nReview supplier documentation and verify the functionality and hardware of supplied equipment.\nClarify technical requirements with customers and suppliers.\nParticipate in design reviews and technical investigations.\nManage technical changes and assess their impact on instrumentation and functional safety.\nSupport workshop testing, commissioning and troubleshooting at customer facilities.\nImprove standard engineering solutions, working methods and design processes across disciplines.\n\nWhat You Bring\nFluent Swedish required.\nA bachelor's or master's degree in automation, electrical engineering, mechatronics, control engineering, instrumentation or an equivalent field.\nExperience in instrumentation, industrial automation, control systems or process engineering.\nExperience in industrial delivery projects, the process industry, energy, power generation or a similar technical environment.\nUnderstanding of functional safety and the use of instrumented systems to protect industrial processes.\nAbility to interpret P&IDs, instrument lists, data sheets, cause and effect diagrams and functional descriptions.\nAbility to take responsibility for your technical discipline and maintain accurate, traceable documentation.\nA structured approach to practical problem-solving and the ability to challenge technical decisions when safety requires it.\nGood communication skills in Swedish and English.\n\nMeritorious\nKnowledge of IEC 61508 or IEC 61511, or both, is particularly valuable.\nExperience with risk assessment methods such as HAZOP, HAZID, layer of protection analysis or risk graphs.\nExperience preparing safety requirements specifications or performing SIL verification, validation or proof testing.\nExperience with gas turbines, power plants or other process industry installations.\n\nEligibility: We are currently considering applications from candidates who are eligible to work in Sweden. Thank you for your understanding.",
+      "text_formatted": "<p><strong>Job Description</strong></p><p>We are looking for an Engineer to work on functional safety and instrumentation in industrial delivery projects for an energy technology company. The role is based on-site in Finspang.</p><p>You will take responsibility for technical matters within your discipline across one or more projects, from requirements and design through workshop testing, commissioning and field support.</p><p>You will work closely with systems, control, electrical and mechanical engineers, as well as project managers, procurement specialists, suppliers and site personnel.</p><p><strong>What You Will Work On</strong></p><ul><li>Specify and select sensors, transmitters, switches, valves and other field instruments.</li><li>Prepare and review technical specifications, data sheets and project documentation.</li><li>Ensure that instrumentation and safety functions meet project requirements, customer requirements and applicable standards.</li><li>Participate in risk assessments and identify and classify safety functions.</li><li>Contribute to risk graph matrices, safety requirements specifications and safety integrity level (SIL) verification.</li><li>Maintain traceability between requirements, design, implementation and verification.</li><li>Review supplier documentation and verify the functionality and hardware of supplied equipment.</li><li>Clarify technical requirements with customers and suppliers.</li><li>Participate in design reviews and technical investigations.</li><li>Manage technical changes and assess their impact on instrumentation and functional safety.</li><li>Support workshop testing, commissioning and troubleshooting at customer facilities.</li><li>Improve standard engineering solutions, working methods and design processes across disciplines.</li></ul><p><strong>What You Bring</strong></p><ul><li>Fluent Swedish required.</li><li>A bachelor's or master's degree in automation, electrical engineering, mechatronics, control engineering, instrumentation or an equivalent field.</li><li>Experience in instrumentation, industrial automation, control systems or process engineering.</li><li>Experience in industrial delivery projects, the process industry, energy, power generation or a similar technical environment.</li><li>Understanding of functional safety and the use of instrumented systems to protect industrial processes.</li><li>Ability to interpret P&amp;IDs, instrument lists, data sheets, cause and effect diagrams and functional descriptions.</li><li>Ability to take responsibility for your technical discipline and maintain accurate, traceable documentation.</li><li>A structured approach to practical problem-solving and the ability to challenge technical decisions when safety requires it.</li><li>Good communication skills in Swedish and English.</li></ul><p><strong>Meritorious</strong></p><ul><li>Knowledge of IEC 61508 or IEC 61511, or both, is particularly valuable.</li><li>Experience with risk assessment methods such as HAZOP, HAZID, layer of protection analysis or risk graphs.</li><li>Experience preparing safety requirements specifications or performing SIL verification, validation or proof testing.</li><li>Experience with gas turbines, power plants or other process industry installations.</li></ul><p><strong>Eligibility:</strong> We are currently considering applications from candidates who are eligible to work in Sweden. Thank you for your understanding.</p>",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "qQUd_4qe_NDT",
+      "label": "6 månader eller längre",
+      "legacy_ams_taxonomy_id": "2"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": "https://veritaz.se",
+      "organization_number": "5592500705",
+      "name": "Veritaz AB",
+      "workplace": "Veritaz AB"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "JOB-EML-8F38B07E28",
+      "email": null,
+      "via_af": false,
+      "url": "https://veritaz.se/jobs/engineer-functional-safety-instrumentation-2028?utm_source=arbetsformedlingen",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "GYXR_NwX_T3U",
+      "label": "Säkerhetsingenjör",
+      "legacy_ams_taxonomy_id": "568"
+    },
+    "occupation_group": {
+      "concept_id": "nuXg_Wjc_JPd",
+      "label": "Säkerhetsinspektörer m.fl.",
+      "legacy_ams_taxonomy_id": "3354"
+    },
+    "occupation_field": {
+      "concept_id": "E7hm_BLq_fqZ",
+      "label": "Säkerhet och bevakning",
+      "legacy_ams_taxonomy_id": "17"
+    },
+    "workplace_model": {
+      "concept_id": "ZxwM_gtz_n61",
+      "label": "Arbete på plats"
+    },
+    "workplace_address": {
+      "municipality": "Finspång",
+      "municipality_code": "0562",
+      "municipality_concept_id": "dMFe_J6W_iJv",
+      "region": "Östergötlands län",
+      "region_code": "05",
+      "region_concept_id": "oLT3_Q9p_3nn",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "61201",
+      "city": "Finspång",
+      "coordinates": [
+        16.1971381,
+        58.5981079
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Finspång",
+        "municipality_code": "0562",
+        "municipality_concept_id": "dMFe_J6W_iJv",
+        "region": "Östergötlands län",
+        "region_code": "05",
+        "region_concept_id": "oLT3_Q9p_3nn",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "61201",
+        "city": "Finspång",
+        "coordinates": [
+          16.1971381,
+          58.5981079
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [
+        {
+          "weight": 10,
+          "concept_id": "NVxJ_hLg_TYS",
+          "label": "Engelska",
+          "legacy_ams_taxonomy_id": "283"
+        },
+        {
+          "weight": 10,
+          "concept_id": "zSLA_vw2_FXN",
+          "label": "Svenska",
+          "legacy_ams_taxonomy_id": "502"
+        }
+      ],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [
+      {
+        "name": "Veritaz Rekrytering",
+        "description": null,
+        "email": "cv@veritaz.se",
+        "telephone": null,
+        "contact_type": "Rekryterare"
+      }
+    ],
+    "publication_date": "2026-12-24T07:19:36",
+    "last_publication_date": "2027-01-31T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1798095693901
+  },
+  {
+    "relevance": 1,
+    "id": "31899611",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31899611",
+    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2021000654/logotyper/logo.png",
+    "headline": "Webbansvarig till Kommunikation",
+    "application_deadline": "2027-01-22T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Sveriges vackraste arbetsplats söker en\nWebbansvarig\nmed placering i Norrköping\nVill du vara med och forma framtidens digitala arbetsplatser och webbplatser i en organisation med ett viktigt samhällsuppdrag? \nSjöfartsverket står inför en spännande digital utvecklingsresa: ett nytt intranät ska lanseras under 2027 och arbetet att ta fram en helt ny externwebb har precis startat. Som webbansvarig får du en central roll i båda satsningarna – med stort utrymme att påverka såväl innehåll och användarupplevelse som struktur, arbetssätt och långsiktig utveckling.\nArbetsuppgifter\nI rollen som webbansvarig har du ett övergripande ansvar för att våra webbplatser är aktuella, användarvänliga och ändamålsenliga. Du kombinerar strategiskt utvecklingsarbete med operativt innehållsarbete och leder arbetet tillsammans med varierade roller i verksamheten. Det innebär att du samordnar, vägleder och skapar förutsättningar för andra – utan att ha personalansvar. Du blir en viktig länk mellan verksamhetens behov, tekniska förutsättningar och användarnas perspektiv.\nNytt intranät – från lansering till levande arbetsverktyg\nVårt nya intranät byggs i Sitevision och planeras att lanseras under 2027. Du får en nyckelroll i att förbereda, kvalitetssäkra och utveckla innehållet inför lanseringen. Du ansvarar för den redaktionella helheten och ger stöd till de redaktörer i verksamheten som ska skapa och hålla innehållet uppdaterat. Tillsammans med projektledare inom IT ser du till att intranätet fungerar som det ska och erbjuder rätt information, på ett sätt som hjälper medarbetarna i deras vardag.\nExternwebb – förvalta dagens webb och bygg morgondagens\nParallellt ansvarar du för att vår nuvarande externwebb, som är byggd i EpiServer (Optimizely), hålls aktuell och relevant. Du samordnar innehållet tillsammans med andra redaktörer och ansvariga- där du bidrar till att skapa en tydlighet och närvaro. Samtidigt har arbetet med att utveckla en helt ny externwebb startat. Projektet sträcker sig över cirka tre år och du blir en central person i arbetet med att forma den nya webbplatsen – från behov och struktur till innehåll, kvalitet och lansering.\nProjektledning och samordning – skapa riktning och framdriftEn viktig del av uppdraget är att driva utvecklingsarbetet framåt och hålla ihop de redaktionella perspektiven i webbprojekten. När externwebbsprojektet är genomfört väntar nästa utvecklingssteg för intranätet. Rollen innebär därför att du över tid kommer att leda och samordna intranäts- och externwebbsprojekt, samtidigt som du ansvarar för innehållet på båda plattformarna. \nVem är du?\nVi söker dig som uppfyller följande krav:\nEftergymnasial utbildning inom digitala medier eller webb alternativt kompetens förvärvad genom arbetslivserfarenhet som vi bedömer som likvärdig.\nHar minst ett par års erfarenhet av kvalificerat arbete inom områdena; system, kommunikation eller projektledning\nErfarenhet av arbete med större webbsidor/webbplattformar\nKunskap om webbtillgänglighet, sökmotoroptimering (SEO), webbanalys, synlighet i AI-baserade söktjänster och användardriven utveckling\nErfarenhet av att projektledning\nErfarenhet av att arbeta både operativt och strategiskt med digitala kanaler såsom webbpublicering, webbkommunikation eller webbförvaltning.\nKommunicerar mycket väl på svenska både i tal och skrift\nMycket god digital förmåga\n\nDet är meriterande om du har:\nErfarenhet av Sitevision och/eller EpiServer (Optimizely)\nErfarenhet av arbete inom statlig myndighet\nErfarenhet av att leda webb- eller digitaliseringsprojekt, samordna redaktörer eller utveckla redaktionella arbetssätt\n\nVi kommer att lägga stor vikt vid dina personliga egenskaper. Du är strukturerad och har förmåga att skapa överblick, prioritera och driva flera parallella arbetsområden framåt. Du trivs med att projektleda och har en styrka i att samordna, skapa engagemang och få människor att arbeta mot gemensamma mål. Du är kommunikativ, lyhörd och prestigelös, och har lätt för att bygga förtroendefulla relationer med personer från olika delar av organisationen. Samtidigt är du initiativtagande och trygg i att fatta beslut och driva arbetet framåt. Du växlar obehindrat mellan helhetsperspektiv och detaljer och motiveras av att skapa lösningar som fungerar för användarna och gör nytta för verksamheten.\nVarför ska du välja Sjöfartsverket?\nSjöfartsverket är ett tjänsteproducerande affärsverk inom transportsektorn. Vår arbetsmiljö är unik och vårt uppdrag är unikt – Sveriges vackraste arbetsplats. Vårt uppdrag är att utveckla transport och sjöfart i linje med riksdagens och regeringens beslut. Vår affärsidé är att erbjuda effektiva sjövägar, moderna tjänster och maritimt partnerskap för tillväxt, konkurrenskraft och hållbar utveckling.\n \nSjöfartsverket erbjuder en trivsam arbetsmiljö med goda möjligheter att förena arbetsliv och privatliv, det kan till exempel finnas möjlighet till enskild överenskommelse om distansarbete några dagar i veckan. Vi har en tydlig identitet och ett starkt varumärke. Vi är en utvecklingsinriktad organisation och arbetar ständigt för att utveckla våra medarbetare samt för att upprätthålla våra nöjda kunder. Är vi rätt organisation för dig är det en självklarhet för dig att agera på ett professionellt, öppet och engagerat sätt. Vårt arbete utgår från den statliga värdegrunden, vi arbetar också aktivt för jämställdhet, mångfald och inkludering och ser det som en självklarhet att du delar vår uppfattning.\n \nHur och när?\nDen här rekryteringen gäller en tillsvidareanställning med tillträde enligt överenskommelse så snart som möjligt. \nUrval kommer att ske med start v.4 \nBefattningen kan innebära krigsplacering vid Sjöfartsverket.\nFör den här befattningen tillämpas individuell lönesättning.Tjänsten kan komma att kräva svenskt medborgarskap. Säkerhetsprövning med registerkontroll kan komma att genomföras innan erbjudande om anställning.\nUpplysningar:\nKommunikationschef Stefan Lang, 010-4785471 eller stefan.lang@sjofartsverket.se\nFackliga företrädare:\nSaco-S Patrik Wikand, OFR/ST Carl Cremonese, Seko Ib Bergström, samtliga kan nås via vår växel 0771–630000.\nAnsökan:\nRegistrera din ansökan senast 24 januari 2027. \nEftersom arbetsspråket på Sjöfartsverket huvudsakligen är svenska, tar vi gärna emot din ansökan på svenska.\nDiarienummer: 26-08154\nSjöfartsverket gör kontinuerliga och aktiva val kring exponering och rekryteringsstöd i varje rekrytering. Vi undanber oss därför direktkontakt av annonsförsäljare, bemannings- och rekryteringsföretag.",
+      "text_formatted": "<p>Sveriges vackraste arbetsplats söker en</p><p><strong>Webbansvarig</strong></p><p>med placering i Norrköping</p><p><strong>Vill du vara med och forma framtidens digitala arbetsplatser och webbplatser i en organisation med ett viktigt samhällsuppdrag?&nbsp;</strong></p><p>Sjöfartsverket står inför en spännande digital utvecklingsresa: ett nytt intranät ska lanseras under 2027 och arbetet att ta fram en helt ny externwebb har precis startat. Som webbansvarig får du en central roll i båda satsningarna – med stort utrymme att påverka såväl innehåll och användarupplevelse som struktur, arbetssätt och långsiktig utveckling.</p><p><strong>Arbetsuppgifter</strong></p><p>I rollen som webbansvarig har du ett övergripande ansvar för att våra webbplatser är aktuella, användarvänliga och ändamålsenliga. Du kombinerar strategiskt utvecklingsarbete med operativt innehållsarbete och leder arbetet tillsammans med varierade roller i verksamheten. Det innebär att du samordnar, vägleder och skapar förutsättningar för andra – utan att ha personalansvar. Du blir en viktig länk mellan verksamhetens behov, tekniska förutsättningar och användarnas perspektiv.</p><p><strong>Nytt intranät – från lansering till levande arbetsverktyg</strong></p><p>Vårt nya intranät byggs i Sitevision och planeras att lanseras under 2027. Du får en nyckelroll i att förbereda, kvalitetssäkra och utveckla innehållet inför lanseringen. Du ansvarar för den redaktionella helheten och ger stöd till de redaktörer i verksamheten som ska skapa och hålla innehållet uppdaterat. Tillsammans med projektledare inom IT ser du till att intranätet fungerar som det ska och erbjuder rätt information, på ett sätt som hjälper medarbetarna i deras vardag.</p><p><strong>Externwebb – förvalta dagens webb och bygg morgondagens</strong></p><p>Parallellt ansvarar du för att vår nuvarande externwebb, som är byggd i EpiServer (Optimizely), hålls aktuell och relevant. Du samordnar innehållet tillsammans med andra redaktörer och ansvariga- där du bidrar till att skapa en tydlighet och närvaro. Samtidigt har arbetet med att utveckla en helt ny externwebb startat. Projektet sträcker sig över cirka tre år och du blir en central person i arbetet med att forma den nya webbplatsen – från behov och struktur till innehåll, kvalitet och lansering.</p><p><strong>Projektledning och samordning – skapa riktning och framdrift</strong>En viktig del av uppdraget är att driva utvecklingsarbetet framåt och hålla ihop de redaktionella perspektiven i webbprojekten. När externwebbsprojektet är genomfört väntar nästa utvecklingssteg för intranätet. Rollen innebär därför att du över tid kommer att leda och samordna intranäts- och externwebbsprojekt, samtidigt som du ansvarar för innehållet på båda plattformarna.&nbsp;</p><p><strong>Vem är du?</strong></p><p>Vi söker dig som uppfyller följande krav:</p><ul><li>Eftergymnasial utbildning inom digitala medier eller webb alternativt kompetens förvärvad genom arbetslivserfarenhet som vi bedömer som likvärdig.</li><li>Har minst ett par års erfarenhet av kvalificerat arbete inom områdena; system, kommunikation eller projektledning</li><li>Erfarenhet av arbete med större webbsidor/webbplattformar</li><li>Kunskap om webbtillgänglighet, sökmotoroptimering (SEO), webbanalys, synlighet i AI-baserade söktjänster och användardriven utveckling</li><li>Erfarenhet av att projektledning</li><li>Erfarenhet av att arbeta både operativt och strategiskt med digitala kanaler såsom webbpublicering, webbkommunikation eller webbförvaltning.</li><li>Kommunicerar mycket väl på svenska både i tal och skrift</li><li>Mycket god digital förmåga</li></ul><p>Det är meriterande om du har:</p><ul><li>Erfarenhet av Sitevision och/eller EpiServer (Optimizely)</li><li>Erfarenhet av arbete inom statlig myndighet</li><li>Erfarenhet av att leda webb- eller digitaliseringsprojekt, samordna redaktörer eller utveckla redaktionella arbetssätt</li></ul><p>Vi kommer att lägga stor vikt vid dina personliga egenskaper. Du är strukturerad och har förmåga att skapa överblick, prioritera och driva flera parallella arbetsområden framåt. Du trivs med att projektleda och har en styrka i att samordna, skapa engagemang och få människor att arbeta mot gemensamma mål. Du är kommunikativ, lyhörd och prestigelös, och har lätt för att bygga förtroendefulla relationer med personer från olika delar av organisationen. Samtidigt är du initiativtagande och trygg i att fatta beslut och driva arbetet framåt. Du växlar obehindrat mellan helhetsperspektiv och detaljer och motiveras av att skapa lösningar som fungerar för användarna och gör nytta för verksamheten.</p><p><strong>Varför ska du välja Sjöfartsverket?</strong></p><p>Sjöfartsverket är ett tjänsteproducerande affärsverk inom transportsektorn. Vår arbetsmiljö är unik och vårt uppdrag är unikt – Sveriges vackraste arbetsplats. Vårt uppdrag är att utveckla transport och sjöfart i linje med riksdagens och regeringens beslut. Vår affärsidé är att erbjuda effektiva sjövägar, moderna tjänster och maritimt partnerskap för tillväxt, konkurrenskraft och hållbar utveckling.</p><p>&nbsp;</p><p>Sjöfartsverket erbjuder en trivsam arbetsmiljö med goda möjligheter att förena arbetsliv och privatliv, det kan till exempel finnas möjlighet till enskild överenskommelse om distansarbete några dagar i veckan. Vi har en tydlig identitet och ett starkt varumärke. Vi är en utvecklingsinriktad organisation och arbetar ständigt för att utveckla våra medarbetare samt för att upprätthålla våra nöjda kunder. Är vi rätt organisation för dig är det en självklarhet för dig att agera på ett professionellt, öppet och engagerat sätt. Vårt arbete utgår från den statliga värdegrunden, vi arbetar också aktivt för jämställdhet, mångfald och inkludering och ser det som en självklarhet att du delar vår uppfattning.</p><p>&nbsp;</p><p><strong>Hur och när?</strong></p><p>Den här rekryteringen gäller en tillsvidareanställning med tillträde enligt överenskommelse så snart som möjligt.&nbsp;</p><p>Urval kommer att ske med start v.4&nbsp;</p><p>Befattningen kan innebära krigsplacering vid Sjöfartsverket.</p><p>För den här befattningen tillämpas individuell lönesättning.Tjänsten kan komma att kräva svenskt medborgarskap. Säkerhetsprövning med registerkontroll kan komma att genomföras innan erbjudande om anställning.</p><p><strong>Upplysningar:</strong></p><p>Kommunikationschef Stefan Lang, 010-4785471 eller stefan.lang@sjofartsverket.se</p><p><strong>Fackliga företrädare:</strong></p><p>Saco-S Patrik Wikand, OFR/ST Carl Cremonese, Seko Ib Bergström, samtliga kan nås via vår växel 0771–630000.</p><p><strong>Ansökan:</strong></p><p>Registrera din ansökan senast 24 januari 2027.&nbsp;</p><p>Eftersom arbetsspråket på Sjöfartsverket huvudsakligen är svenska, tar vi gärna emot din ansökan på svenska.</p><p>Diarienummer: 26-08154</p><p>Sjöfartsverket gör kontinuerliga och aktiva val kring exponering och rekryteringsstöd i varje rekrytering. Vi undanber oss därför direktkontakt av annonsförsäljare, bemannings- och rekryteringsföretag.</p>",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "2021000654",
+      "name": "Sjöfartsverket",
+      "workplace": "Sjöfartsverket"
+    },
+    "application_details": {
+      "information": null,
+      "reference": null,
+      "email": null,
+      "via_af": false,
+      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=217&ProjectId=192799&DepartmentId=11046&MediaId=5559&utm_medium=talentech_publishing&utm_source=jobtip",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "UEee_Vz8_EN6",
+      "label": "Webbansvarig/Webbstrateg",
+      "legacy_ams_taxonomy_id": "2523"
+    },
+    "occupation_group": {
+      "concept_id": "Fv7d_YhP_YmS",
+      "label": "Webbmaster och webbadministratörer",
+      "legacy_ams_taxonomy_id": "3515"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Norrköping",
+      "municipality_code": "0581",
+      "municipality_concept_id": "SYty_Yho_JAF",
+      "region": "Östergötlands län",
+      "region_code": "05",
+      "region_concept_id": "oLT3_Q9p_3nn",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "60228",
+      "city": "Norrköping",
+      "coordinates": [
+        16.225836698582075,
+        58.592685867117765
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Norrköping",
+        "municipality_code": "0581",
+        "municipality_concept_id": "SYty_Yho_JAF",
+        "region": "Östergötlands län",
+        "region_code": "05",
+        "region_concept_id": "oLT3_Q9p_3nn",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "60228",
+        "city": "Norrköping",
+        "coordinates": [
+          16.225836698582075,
+          58.592685867117765
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [],
+    "publication_date": "2026-12-23T23:46:58",
+    "last_publication_date": "2027-01-22T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1798066018875
   },
   {
     "relevance": 1,
@@ -9556,18 +9865,18 @@
     },
     "application_contacts": [
       {
-        "name": "Karin Jarheden",
-        "description": null,
-        "email": "karin.jarheden@liu.se",
-        "telephone": "+4613281856",
-        "contact_type": "HR-partner"
-      },
-      {
         "name": "Martin Eneling",
         "description": null,
         "email": "martin.eneling@liu.se",
         "telephone": "+4613286735",
         "contact_type": "Enhetschef"
+      },
+      {
+        "name": "Karin Jarheden",
+        "description": null,
+        "email": "karin.jarheden@liu.se",
+        "telephone": "+4613281856",
+        "contact_type": "HR-partner"
       }
     ],
     "publication_date": "2026-12-22T15:41:53",
@@ -10485,9 +10794,9 @@
     },
     "application_contacts": [
       {
-        "name": "Angelica Oxenby (SACO-S)",
+        "name": "Nilla Mölk (OFR/ST)",
         "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
+        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -10499,18 +10808,18 @@
         "contact_type": null
       },
       {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Dennis Mark Hammar",
         "description": null,
         "email": "dennis.markhammar@kriminalvarden.se",
         "telephone": "0114741309",
         "contact_type": "Gruppchef"
+      },
+      {
+        "name": "Angelica Oxenby (SACO-S)",
+        "description": null,
+        "email": "angelica.oxenby@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
       }
     ],
     "publication_date": "2026-12-22T13:37:44",
@@ -17061,18 +17370,18 @@
     },
     "application_contacts": [
       {
-        "name": "Johan Lembke",
-        "description": null,
-        "email": "Johan.Lembke@kriminalvarden.se",
-        "telephone": "0765290855",
-        "contact_type": "Sektionschef"
-      },
-      {
         "name": "Angelica Oxenby (SACO-S)",
         "description": null,
         "email": "angelica.oxenby@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
+      },
+      {
+        "name": "Johan Lembke",
+        "description": null,
+        "email": "Johan.Lembke@kriminalvarden.se",
+        "telephone": "0765290855",
+        "contact_type": "Sektionschef"
       },
       {
         "name": "Olof Carlstein (SEKO)",
@@ -17241,16 +17550,16 @@
         "contact_type": "Gruppchef"
       },
       {
-        "name": "Nilla Mölk (OFR/ST)",
+        "name": "Angelica Oxenby (SACO-S)",
         "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
+        "email": "angelica.oxenby@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
       {
-        "name": "Angelica Oxenby (SACO-S)",
+        "name": "Nilla Mölk (OFR/ST)",
         "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
+        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -21776,18 +22085,18 @@
     },
     "application_contacts": [
       {
-        "name": "Malin Thunström",
-        "description": null,
-        "email": "malin.thunstrom@liu.se",
-        "telephone": "+4613282583",
-        "contact_type": "HR-partner"
-      },
-      {
         "name": "Patrik Thollander",
         "description": null,
         "email": "patrik.thollander@liu.se",
         "telephone": "+4613285745",
         "contact_type": "Avdelningschef, Professor"
+      },
+      {
+        "name": "Malin Thunström",
+        "description": null,
+        "email": "malin.thunstrom@liu.se",
+        "telephone": "+4613282583",
+        "contact_type": "HR-partner"
       }
     ],
     "publication_date": "2026-12-17T14:28:09",
@@ -22079,18 +22388,18 @@
     },
     "application_contacts": [
       {
-        "name": "Richard Blagus",
-        "description": null,
-        "email": "richard.blagus@linkoping.se",
-        "telephone": "+4613205695",
-        "contact_type": "Enhetschef IT"
-      },
-      {
         "name": "Elin Rehn",
         "description": null,
         "email": "Elin.Rehn@linkoping.se",
         "telephone": null,
         "contact_type": "HR-konsult"
+      },
+      {
+        "name": "Richard Blagus",
+        "description": null,
+        "email": "richard.blagus@linkoping.se",
+        "telephone": "+4613205695",
+        "contact_type": "Enhetschef IT"
       }
     ],
     "publication_date": "2026-12-17T14:04:45",
@@ -22382,18 +22691,18 @@
     },
     "application_contacts": [
       {
-        "name": "Per Magnusson",
-        "description": null,
-        "email": "per.o.magnusson@linkoping.se",
-        "telephone": "+4613205332",
-        "contact_type": "Facklig företrädare SSR"
-      },
-      {
         "name": "Linn Johansson",
         "description": null,
         "email": "linn.johansson@linkoping.se",
         "telephone": "+4613262562",
         "contact_type": "Enhetschef"
+      },
+      {
+        "name": "Per Magnusson",
+        "description": null,
+        "email": "per.o.magnusson@linkoping.se",
+        "telephone": "+4613205332",
+        "contact_type": "Facklig företrädare SSR"
       }
     ],
     "publication_date": "2026-12-17T11:41:17",
@@ -24818,18 +25127,18 @@
     },
     "application_contacts": [
       {
-        "name": "Pernilla Melkersson",
-        "description": null,
-        "email": "pernilla.melkersson@lfv.se",
-        "telephone": null,
-        "contact_type": "HRBP Rekrytering"
-      },
-      {
         "name": "Christina Johansson",
         "description": null,
         "email": "christina.johansson@lfv.se",
         "telephone": "+46708268377",
         "contact_type": "Gruppchef COM NÄT"
+      },
+      {
+        "name": "Pernilla Melkersson",
+        "description": null,
+        "email": "pernilla.melkersson@lfv.se",
+        "telephone": null,
+        "contact_type": "HRBP Rekrytering"
       }
     ],
     "publication_date": "2026-12-16T10:55:10",
@@ -27516,18 +27825,18 @@
     },
     "application_contacts": [
       {
-        "name": "Rikard Bartolic",
-        "description": null,
-        "email": "rikard.bartolic@holmen.com",
-        "telephone": "+4611236577",
-        "contact_type": "Unionen"
-      },
-      {
         "name": "Julia Ehrnberg",
         "description": null,
         "email": "julia.ehrnberg@holmen.com",
         "telephone": "+46703128947",
         "contact_type": "Sektionschef Underhåll Utveckling"
+      },
+      {
+        "name": "Robert Widell",
+        "description": null,
+        "email": "robert.widell@holmen.com",
+        "telephone": null,
+        "contact_type": "HR-Business Partner"
       },
       {
         "name": "Mathias Bohman",
@@ -27537,11 +27846,11 @@
         "contact_type": "Ordförande Sveriges Ingenjörer"
       },
       {
-        "name": "Robert Widell",
+        "name": "Rikard Bartolic",
         "description": null,
-        "email": "robert.widell@holmen.com",
-        "telephone": null,
-        "contact_type": "HR-Business Partner"
+        "email": "rikard.bartolic@holmen.com",
+        "telephone": "+4611236577",
+        "contact_type": "Unionen"
       }
     ],
     "publication_date": "2026-12-14T11:00:45",
@@ -31254,171 +31563,6 @@
   },
   {
     "relevance": 1,
-    "id": "31839191",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31839191",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5592500705/logotyper/logo.png",
-    "headline": "Engineer – Functional Safety and Instrumentation",
-    "application_deadline": "2027-01-29T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Job Description\nWe are looking for an Engineer to work on functional safety and instrumentation for industrial delivery projects. The role is based on-site in Finspang.\nYou will take responsibility for technical matters in one or more projects, from requirements and design through workshop testing, commissioning and site support. You will work with systems, controls, electrical and mechanical engineers, as well as project managers, procurement, suppliers and site teams.\nWhat You Will Work On\nSpecify and select sensors, transmitters, switches, valves and other field equipment.\nPrepare and review technical specifications, instrument data sheets and project documentation.\nCheck that instrumentation and protective functions meet project requirements, customer requirements and applicable standards.\nParticipate in risk assessments and help identify and classify protective functions.\nContribute to risk graph assessments, safety requirements specifications and safety integrity level verification.\nMaintain traceability across requirements, design, implementation and verification.\nReview supplier documentation and verify the function and hardware of supplied equipment.\nResolve technical questions with customers and suppliers, and contribute to design reviews and technical investigations.\nManage technical changes and assess their impact on instrumentation and functional safety.\nSupport workshop testing, commissioning and troubleshooting at customer sites.\nWork across engineering disciplines to improve standard designs and engineering processes.\n\nWhat You Bring\nFluent Swedish required.\nAn engineering degree in automation, electrical engineering, mechatronics, control engineering, instrumentation or an equivalent field.\nExperience in industrial instrumentation, industrial automation, control systems or process engineering.\nExperience in industrial delivery projects, the process industry, energy, power generation or a similar technical environment.\nAn understanding of functional safety and how sensors, controllers and final elements work together to reduce process risk.\nAbility to interpret P&ID drawings, instrument lists, data sheets, cause-and-effect documentation and functional descriptions.\nGood communication skills in Swedish and English.\nAbility to take responsibility for your technical scope, maintain traceability and raise safety concerns during design reviews.\n\nMeritorious\nKnowledge of IEC 61508 or IEC 61511 is strongly preferred.\nExperience with risk analysis methods such as HAZOP, structured hazard identification, protection layer analysis or risk graphs.\nExperience writing safety requirements specifications or performing safety integrity level verification, validation or proof testing.\nExperience with gas turbines, power plants or other process industry facilities.\n\nEligibility: We are currently considering applications from candidates who are eligible to work in Sweden. Thank you for your understanding.",
-      "text_formatted": "<p><strong>Job Description</strong></p><p>We are looking for an Engineer to work on functional safety and instrumentation for industrial delivery projects. The role is based on-site in Finspang.</p><p>You will take responsibility for technical matters in one or more projects, from requirements and design through workshop testing, commissioning and site support. You will work with systems, controls, electrical and mechanical engineers, as well as project managers, procurement, suppliers and site teams.</p><p><strong>What You Will Work On</strong></p><ul><li>Specify and select sensors, transmitters, switches, valves and other field equipment.</li><li>Prepare and review technical specifications, instrument data sheets and project documentation.</li><li>Check that instrumentation and protective functions meet project requirements, customer requirements and applicable standards.</li><li>Participate in risk assessments and help identify and classify protective functions.</li><li>Contribute to risk graph assessments, safety requirements specifications and safety integrity level verification.</li><li>Maintain traceability across requirements, design, implementation and verification.</li><li>Review supplier documentation and verify the function and hardware of supplied equipment.</li><li>Resolve technical questions with customers and suppliers, and contribute to design reviews and technical investigations.</li><li>Manage technical changes and assess their impact on instrumentation and functional safety.</li><li>Support workshop testing, commissioning and troubleshooting at customer sites.</li><li>Work across engineering disciplines to improve standard designs and engineering processes.</li></ul><p><strong>What You Bring</strong></p><ul><li>Fluent Swedish required.</li><li>An engineering degree in automation, electrical engineering, mechatronics, control engineering, instrumentation or an equivalent field.</li><li>Experience in industrial instrumentation, industrial automation, control systems or process engineering.</li><li>Experience in industrial delivery projects, the process industry, energy, power generation or a similar technical environment.</li><li>An understanding of functional safety and how sensors, controllers and final elements work together to reduce process risk.</li><li>Ability to interpret P&amp;ID drawings, instrument lists, data sheets, cause-and-effect documentation and functional descriptions.</li><li>Good communication skills in Swedish and English.</li><li>Ability to take responsibility for your technical scope, maintain traceability and raise safety concerns during design reviews.</li></ul><p><strong>Meritorious</strong></p><ul><li>Knowledge of IEC 61508 or IEC 61511 is strongly preferred.</li><li>Experience with risk analysis methods such as HAZOP, structured hazard identification, protection layer analysis or risk graphs.</li><li>Experience writing safety requirements specifications or performing safety integrity level verification, validation or proof testing.</li><li>Experience with gas turbines, power plants or other process industry facilities.</li></ul><p><strong>Eligibility:</strong> We are currently considering applications from candidates who are eligible to work in Sweden. Thank you for your understanding.</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "qQUd_4qe_NDT",
-      "label": "6 månader eller längre",
-      "legacy_ams_taxonomy_id": "2"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "https://veritaz.se",
-      "organization_number": "5592500705",
-      "name": "Veritaz AB",
-      "workplace": "Veritaz AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "JOB-EML-9FF1343B61",
-      "email": null,
-      "via_af": false,
-      "url": "https://veritaz.se/jobs/engineer-functional-safety-and-instrumentation-1884?utm_source=arbetsformedlingen",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "GYXR_NwX_T3U",
-      "label": "Säkerhetsingenjör",
-      "legacy_ams_taxonomy_id": "568"
-    },
-    "occupation_group": {
-      "concept_id": "nuXg_Wjc_JPd",
-      "label": "Säkerhetsinspektörer m.fl.",
-      "legacy_ams_taxonomy_id": "3354"
-    },
-    "occupation_field": {
-      "concept_id": "E7hm_BLq_fqZ",
-      "label": "Säkerhet och bevakning",
-      "legacy_ams_taxonomy_id": "17"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Finspång",
-      "municipality_code": "0562",
-      "municipality_concept_id": "dMFe_J6W_iJv",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "61201",
-      "city": "Finspång",
-      "coordinates": [
-        16.1971381,
-        58.5981079
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Finspång",
-        "municipality_code": "0562",
-        "municipality_concept_id": "dMFe_J6W_iJv",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "61201",
-        "city": "Finspång",
-        "coordinates": [
-          16.1971381,
-          58.5981079
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [
-        {
-          "weight": 10,
-          "concept_id": "NVxJ_hLg_TYS",
-          "label": "Engelska",
-          "legacy_ams_taxonomy_id": "283"
-        },
-        {
-          "weight": 10,
-          "concept_id": "zSLA_vw2_FXN",
-          "label": "Svenska",
-          "legacy_ams_taxonomy_id": "502"
-        }
-      ],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Veritaz Rekrytering",
-        "description": null,
-        "email": "cv@veritaz.se",
-        "telephone": null,
-        "contact_type": "Rekryterare"
-      }
-    ],
-    "publication_date": "2026-12-10T23:15:33",
-    "last_publication_date": "2027-01-29T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1797463559709
-  },
-  {
-    "relevance": 1,
     "id": "31839043",
     "external_id": null,
     "original_id": null,
@@ -32457,9 +32601,9 @@
     },
     "application_contacts": [
       {
-        "name": "Nilla Mölk (OFR/ST)",
+        "name": "Olof Carlstein (SEKO)",
         "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
+        "email": "Olof.Carlstein@Kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -32478,9 +32622,9 @@
         "contact_type": null
       },
       {
-        "name": "Olof Carlstein (SEKO)",
+        "name": "Nilla Mölk (OFR/ST)",
         "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
+        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       }
@@ -36098,6 +36242,13 @@
     },
     "application_contacts": [
       {
+        "name": "Jon Dybeck",
+        "description": null,
+        "email": "jon.dybeck@liu.se",
+        "telephone": "+4613281194",
+        "contact_type": "Systemexpert"
+      },
+      {
         "name": "Andreas Johansson",
         "description": null,
         "email": "andreas.a.johansson@liu.se",
@@ -36110,13 +36261,6 @@
         "email": "anna.janis@liu.se",
         "telephone": "+4613285710",
         "contact_type": "Avdelningschef"
-      },
-      {
-        "name": "Jon Dybeck",
-        "description": null,
-        "email": "jon.dybeck@liu.se",
-        "telephone": "+4613281194",
-        "contact_type": "Systemexpert"
       },
       {
         "name": "Sebastian Thorarensen",
@@ -36415,18 +36559,18 @@
     },
     "application_contacts": [
       {
-        "name": "Malin Moen",
-        "description": null,
-        "email": "malin.moen@linkoping.se",
-        "telephone": "+4613205548",
-        "contact_type": "Enhetschef"
-      },
-      {
         "name": "Viktor Olofsson",
         "description": null,
         "email": "Viktor.Olofsson@linkoping.se",
         "telephone": "+4613294761",
         "contact_type": "HR-Konsult"
+      },
+      {
+        "name": "Malin Moen",
+        "description": null,
+        "email": "malin.moen@linkoping.se",
+        "telephone": "+4613205548",
+        "contact_type": "Enhetschef"
       }
     ],
     "publication_date": "2026-12-07T13:48:47",
@@ -37028,11 +37172,11 @@
     },
     "application_contacts": [
       {
-        "name": "Joel Hedlund",
+        "name": "Rossen Apostolov",
         "description": null,
-        "email": "joel.hedlund@liu.se",
-        "telephone": "+4613282423",
-        "contact_type": "NAISS Data Science director"
+        "email": "rossen@naiss.se",
+        "telephone": null,
+        "contact_type": "Director of the Swedish AI Factory"
       },
       {
         "name": "Nina Gennebäck",
@@ -37042,11 +37186,11 @@
         "contact_type": "Koordinator"
       },
       {
-        "name": "Rossen Apostolov",
+        "name": "Joel Hedlund",
         "description": null,
-        "email": "rossen@naiss.se",
-        "telephone": null,
-        "contact_type": "Director of the Swedish AI Factory"
+        "email": "joel.hedlund@liu.se",
+        "telephone": "+4613282423",
+        "contact_type": "NAISS Data Science director"
       }
     ],
     "publication_date": "2026-12-04T17:49:34",
@@ -37201,18 +37345,18 @@
         "contact_type": "Koordinator"
       },
       {
-        "name": "Joel Hedlund",
-        "description": null,
-        "email": "joel.hedlund@liu.se",
-        "telephone": "+4613282423",
-        "contact_type": "NAISS Data Science director"
-      },
-      {
         "name": "Rossen Apostolov",
         "description": null,
         "email": "rossen@naiss.se",
         "telephone": null,
         "contact_type": "Director of the Swedish AI Factory"
+      },
+      {
+        "name": "Joel Hedlund",
+        "description": null,
+        "email": "joel.hedlund@liu.se",
+        "telephone": "+4613282423",
+        "contact_type": "NAISS Data Science director"
       }
     ],
     "publication_date": "2026-12-04T17:35:52",
@@ -38273,9 +38417,9 @@
     },
     "application_contacts": [
       {
-        "name": "Olof Carlstein (SEKO)",
+        "name": "Nilla Mölk (OFR/ST)",
         "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
+        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -38287,18 +38431,18 @@
         "contact_type": null
       },
       {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Christoffer Helin",
         "description": null,
         "email": "christoffer.helin@kriminalvarden.se",
         "telephone": "0704922985",
         "contact_type": "Gruppchef"
+      },
+      {
+        "name": "Olof Carlstein (SEKO)",
+        "description": null,
+        "email": "Olof.Carlstein@Kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
       }
     ],
     "publication_date": "2026-12-03T15:19:21",
@@ -39828,186 +39972,6 @@
     "removed_date": null,
     "source_type": "VIA_ANNONSERA",
     "timestamp": 1796199660659
-  },
-  {
-    "relevance": 1,
-    "id": "31803804",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31803804",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2021000225/logotyper/logo.png",
-    "headline": "Systemförvaltare inriktning objektledare till HR-avdelningen",
-    "application_deadline": "2026-12-23T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Om Kriminalvården\nKriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln. Lyckas vi med det blir samhället tryggare och säkrare för alla. Vi är den myndighet som ansvarar för anstalter, frivård, häkten och klienttransporter.\nTjänsten är placerad på sektionen för digitalisering och förvaltning på HR-avdelningens enhet för planering och arbetsgivarutveckling. Sektionen består av förvaltningsledare, delförvaltningsledare, systemspecialister och HR-experter som ansvarar för att myndighetens HR-system säkerställer effektiva och säkra lösningar genom hela medarbetarresan, från rekrytering till avslut.\nArbetsbeskrivning\nI rollen som systemförvaltare leder och utvecklar du förvaltningen av myndighetens system för anställning och rekrytering. Tillsammans med specialister och experter samordnar du arbetet mellan HR, IT och leverantörer för att säkerställa att systemen möter verksamhetens behov och utvecklas över tid.\nDu driver förvaltningsarbetet genom att fånga upp och prioritera verksamhetens behov, leda systemförändringar utifrån lagstiftning och kollektivavtal samt säkerställa efterlevnad av informationssäkerhet. Du samarbetar även med projekt för att skapa långsiktigt hållbara lösningar och säkerställer att det finns ett fungerande användarstöd.\nKvalifikationer\nVi söker dig som är trygg i dig själv och hanterar utmaningar på ett professionellt sätt. Du är lyhörd och kommunikativ med god förmåga att skapa relationer och samarbeta med andra. Du har förmågan att engagera och samordna kollegor för att tillsammans nå gemensamma mål. Vi ser gärna att du har ett helhetsperspektiv i ditt arbete och kan se samband och lösningar utifrån verksamhetens behov. Därutöver arbetar du struktureratoch skapar ordning och reda för att leverera i tid och med goda resultat. \nFör att trivas och lyckas i ditt uppdrag är det viktigt att du delar Kriminalvårdens grundläggande värderingar om en human människosyn, respekt för individen och tron på att människan är utvecklingsbar. Du är även medveten om och har förståelse för hur bakgrund, kultur och grupptillhörighet påverkar dig själv och andra. Vidare förväntas du med ditt förhållningssätt bidra till att alla blir likvärdigt bemötta. Vi lägger stor vikt vid personlig lämplighet.\nVi söker dig som har:\n• Högskoleutbildning inom systemvetenskap, IT eller HR alternativt annan utbildning i kombination med arbetslivserfarenhet som Kriminalvården bedömer relevant\n• Flerårig erfarenhet av att förvalta och utveckla HR-system som exempelvis lönesystem, rekryteringssystem eller andra personaladministrativa system\n• Erfarenhet av arbete med HR- och löneprocesser samt förståelse för hur systemen stödjer och påverkar processer som lönesättning, lönebildning och anställningsformer\n• Vana av att översätta lagkrav och kollektivavtal till systemkonfigurationer\n• Kunskap om lagar, avtal och regler inom HR i offentlig sektor, exempelvis lagen om offentlig anställning, lagen om anställningsskydd, dataskyddsförordningen med flera\n• God kunskap om informationshantering i HR-sammanhang\n• Mycket god förmåga att kommunicera i tal och skrift på svenska\nDet är även meriterande med:\n• Projektledarutbildning, objektledarutbildning, ledarutbildning eller motsvarande dokumenterad erfarenhet av att samordna aktiviteter, driva förbättringar och leda utan formellt chefskap\n• Erfarenhet av att samarbeta med olika funktioner, exempelvis HR, IT och leverantörer för att driva förbättringar från idé till implementering\n• Erfarenhet av att införa nya HR-system eller större systemuppgraderingar\n• Erfarenhet av förändringsledning\n• Specialistkunskap inom personaladministrativa system som exempelvis Heroma, Varbi eller Refensa\n• Erfarenhet av arbete med agila arbetsmetoder och digitala verktyg\n• Kunskap om systemintegrationer \nÖvrigt\nKriminalvården har valt att ta bort det personliga brevet och ersatt det med urvalsfrågor som är relevanta för tjänsten. Svaren i urvalsfrågorna och CV ligger till grund för om du är kvalificerad att gå vidare i processen.\nFör att bli aktuell för anställning inom Kriminalvården krävs att du motsvarar högt ställda krav gällande lämplighet, omdöme, säkerhets- och sekretessmedvetande och att du följer gällande lagar. Det innebär att du står upp för demokratiska värderingar och den statliga värdegrund som gäller för Kriminalvårdens verksamhet.\nVissa befattningar är placerade i säkerhetsklass och då kommer en säkerhetsprövning med registerkontroll att genomföras innan beslut om anställning fattas. För vissa säkerhetsklassade tjänster krävs svenskt medborgarskap. Kriminalvården välkomnar sökande med olika bakgrund och erfarenheter. Läs mer om säkerhetsprövning här: https://www.kriminalvarden.se/jobba-hos-oss/rekryteringsprocessen/sakerhetsprovning-vid-rekrytering/\nBefattningen kan innebära krigsplacering vid Kriminalvården. Läs mer om krigsplacering här: https://www.kriminalvarden.se/jobba-hos-oss/rekryteringsprocessen/krigsplacering/\nIndividuell lönesättning tillämpas.\nProvanställning kan komma att tillämpas.\nKriminalvården strävar efter en jämn könsfördelning och ökad mångfald. \nFör att skicka in din ansökan, klicka på ansökningslänken i annonsen. Frågor om hur du ansöker och lägger in ditt CV ställer du direkt till Varbi. Frågor om specifika jobb besvaras av den kontaktperson som anges i annonsen. \nVi undanber oss vänligen men bestämt direktkontakt med bemannings- och rekryteringsföretag samt försäljare av rekryteringsannonser. Kriminalvården har upphandlade avtal.",
-      "text_formatted": "<p><p><strong>Om Kriminalvården</strong></p><p>Kriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln. Lyckas vi med det blir samhället tryggare och säkrare för alla. Vi är den myndighet som ansvarar för anstalter, frivård, häkten och klienttransporter.</p><p>Tjänsten är placerad på sektionen för digitalisering och förvaltning på HR-avdelningens enhet för planering och arbetsgivarutveckling. Sektionen består av förvaltningsledare, delförvaltningsledare, systemspecialister och HR-experter som ansvarar för att myndighetens HR-system säkerställer effektiva och säkra lösningar genom hela medarbetarresan, från rekrytering till avslut.</p><p><strong>Arbetsbeskrivning</strong></p><p>I rollen som systemförvaltare leder och utvecklar du förvaltningen av myndighetens system för anställning och rekrytering. Tillsammans med specialister och experter samordnar du arbetet mellan HR, IT och leverantörer för att säkerställa att systemen möter verksamhetens behov och utvecklas över tid.</p><p>Du driver förvaltningsarbetet genom att fånga upp och prioritera verksamhetens behov, leda systemförändringar utifrån lagstiftning och kollektivavtal samt säkerställa efterlevnad av informationssäkerhet. Du samarbetar även med projekt för att skapa långsiktigt hållbara lösningar och säkerställer att det finns ett fungerande användarstöd.</p><p><strong>Kvalifikationer</strong></p><p>Vi söker dig som är trygg i dig själv och hanterar utmaningar på ett professionellt sätt. Du är lyhörd och kommunikativ med god förmåga att skapa relationer och samarbeta med andra. Du har förmågan att engagera och samordna kollegor för att tillsammans nå gemensamma mål. Vi ser gärna att du har ett helhetsperspektiv i ditt arbete och kan se samband och lösningar utifrån verksamhetens behov. Därutöver arbetar du struktureratoch skapar ordning och reda för att leverera i tid och med goda resultat. </p><p>För att trivas och lyckas i ditt uppdrag är det viktigt att du delar Kriminalvårdens grundläggande värderingar om en human människosyn, respekt för individen och tron på att människan är utvecklingsbar. Du är även medveten om och har förståelse för hur bakgrund, kultur och grupptillhörighet påverkar dig själv och andra. Vidare förväntas du med ditt förhållningssätt bidra till att alla blir likvärdigt bemötta. Vi lägger stor vikt vid personlig lämplighet.</p><p><strong>Vi söker dig som har:</strong></p><p>• Högskoleutbildning inom systemvetenskap, IT eller HR alternativt annan utbildning i kombination med arbetslivserfarenhet som Kriminalvården bedömer relevant</p><p>• Flerårig erfarenhet av att förvalta och utveckla HR-system som exempelvis lönesystem, rekryteringssystem eller andra personaladministrativa system</p><p>• Erfarenhet av arbete med HR- och löneprocesser samt förståelse för hur systemen stödjer och påverkar processer som lönesättning, lönebildning och anställningsformer</p><p>• Vana av att översätta lagkrav och kollektivavtal till systemkonfigurationer</p><p>• Kunskap om lagar, avtal och regler inom HR i offentlig sektor, exempelvis lagen om offentlig anställning, lagen om anställningsskydd, dataskyddsförordningen med flera</p><p>• God kunskap om informationshantering i HR-sammanhang</p><p>• Mycket god förmåga att kommunicera i tal och skrift på svenska</p><p><strong>Det är även meriterande med:</strong></p><p>• Projektledarutbildning, objektledarutbildning, ledarutbildning eller motsvarande dokumenterad erfarenhet av att samordna aktiviteter, driva förbättringar och leda utan formellt chefskap</p><p>• Erfarenhet av att samarbeta med olika funktioner, exempelvis HR, IT och leverantörer för att driva förbättringar från idé till implementering</p><p>• Erfarenhet av att införa nya HR-system eller större systemuppgraderingar</p><p>• Erfarenhet av förändringsledning</p><p>• Specialistkunskap inom personaladministrativa system som exempelvis Heroma, Varbi eller Refensa</p><p>• Erfarenhet av arbete med agila arbetsmetoder och digitala verktyg</p><p>• Kunskap om systemintegrationer </p><p><strong>Övrigt</strong></p><p>Kriminalvården har valt att ta bort det personliga brevet och ersatt det med urvalsfrågor som är relevanta för tjänsten. Svaren i urvalsfrågorna och CV ligger till grund för om du är kvalificerad att gå vidare i processen.</p><p>För att bli aktuell för anställning inom Kriminalvården krävs att du motsvarar högt ställda krav gällande lämplighet, omdöme, säkerhets- och sekretessmedvetande och att du följer gällande lagar. Det innebär att du står upp för demokratiska värderingar och den statliga värdegrund som gäller för Kriminalvårdens verksamhet.</p><p>Vissa befattningar är placerade i säkerhetsklass och då kommer en säkerhetsprövning med registerkontroll att genomföras innan beslut om anställning fattas. För vissa säkerhetsklassade tjänster krävs svenskt medborgarskap. Kriminalvården välkomnar sökande med olika bakgrund och erfarenheter. Läs mer om säkerhetsprövning här: https://www.kriminalvarden.se/jobba-hos-oss/rekryteringsprocessen/sakerhetsprovning-vid-rekrytering/</p><p>Befattningen kan innebära krigsplacering vid Kriminalvården. Läs mer om krigsplacering här: https://www.kriminalvarden.se/jobba-hos-oss/rekryteringsprocessen/krigsplacering/</p><p>Individuell lönesättning tillämpas.</p><p>Provanställning kan komma att tillämpas.</p><p>Kriminalvården strävar efter en jämn könsfördelning och ökad mångfald. </p><p>För att skicka in din ansökan, klicka på ansökningslänken i annonsen. Frågor om hur du ansöker och lägger in ditt CV ställer du direkt till Varbi. Frågor om specifika jobb besvaras av den kontaktperson som anges i annonsen. </p><p>Vi undanber oss vänligen men bestämt direktkontakt med bemannings- och rekryteringsföretag samt försäljare av rekryteringsannonser. Kriminalvården har upphandlade avtal. </p></p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "http://kriminalvarden.varbi.com",
-      "organization_number": "2021000225",
-      "name": "Kriminalvården",
-      "workplace": "HR-avdelningen, Sektionen för digitalisering och förvaltning"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://kriminalvarden.varbi.com/se/what:job/jobID:996223/type:job/where:125/apply:1",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "nFJR_WkF_ir7",
-      "label": "Systemförvaltare",
-      "legacy_ams_taxonomy_id": "2919"
-    },
-    "occupation_group": {
-      "concept_id": "cBBa_ngH_fCx",
-      "label": "Systemförvaltare m.fl.",
-      "legacy_ams_taxonomy_id": "2515"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Norrköping",
-      "municipality_code": "0581",
-      "municipality_concept_id": "SYty_Yho_JAF",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": "Slottsgatan 78",
-      "postcode": "60180",
-      "city": "Norrköping",
-      "coordinates": [
-        16.1971381,
-        58.5981079
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Norrköping",
-        "municipality_code": "0581",
-        "municipality_concept_id": "SYty_Yho_JAF",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": "Slottsgatan 78",
-        "postcode": "60180",
-        "city": "Norrköping",
-        "coordinates": [
-          16.1971381,
-          58.5981079
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [
-        {
-          "weight": 5,
-          "concept_id": "nFJR_WkF_ir7",
-          "label": "Systemförvaltare",
-          "legacy_ams_taxonomy_id": "2919"
-        }
-      ],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Olof Carlstein (SEKO)",
-        "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Angelica Oxenby (SACO-S)",
-        "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Josefin Zangerl Carlberg",
-        "description": null,
-        "email": "Josefin.ZangerlCarlberg@kriminalvarden.se",
-        "telephone": "070-1544274",
-        "contact_type": "sektionschef"
-      },
-      {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      }
-    ],
-    "publication_date": "2026-12-02T09:14:50",
-    "last_publication_date": "2026-12-23T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796199290073
   },
   {
     "relevance": 1,
