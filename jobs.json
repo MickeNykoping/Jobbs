@@ -1216,18 +1216,18 @@
     },
     "application_contacts": [
       {
-        "name": "Michael  Caldevi",
-        "description": null,
-        "email": "Michael.Caldevi@sormlandvatten.se",
-        "telephone": null,
-        "contact_type": "Avdelningschef IT"
-      },
-      {
         "name": "Paulina Wiklund",
         "description": null,
         "email": "Paulina.Wiklund@sormlandvatten.se",
         "telephone": null,
         "contact_type": "HR-Koordinator"
+      },
+      {
+        "name": "Michael  Caldevi",
+        "description": null,
+        "email": "Michael.Caldevi@sormlandvatten.se",
+        "telephone": null,
+        "contact_type": "Avdelningschef IT"
       }
     ],
     "publication_date": "2026-12-21T16:08:45",
@@ -1671,18 +1671,18 @@
     },
     "application_contacts": [
       {
-        "name": "Johanna   Kullman Böö",
-        "description": null,
-        "email": "vision@nykoping.se",
-        "telephone": "+46155248665",
-        "contact_type": "Vision"
-      },
-      {
         "name": "Anders   Blom",
         "description": null,
         "email": "anders.blom@nykoping.se",
         "telephone": null,
         "contact_type": "Stabschef"
+      },
+      {
+        "name": "Johanna   Kullman Böö",
+        "description": null,
+        "email": "vision@nykoping.se",
+        "telephone": "+46155248665",
+        "contact_type": "Vision"
       }
     ],
     "publication_date": "2026-12-18T10:25:06",
@@ -4033,18 +4033,18 @@
     },
     "application_contacts": [
       {
-        "name": "Phoebe Kennedy",
-        "description": null,
-        "email": "phoebe.kennedy@eskilstuna.se",
-        "telephone": null,
-        "contact_type": "Rekryteringskonsult"
-      },
-      {
         "name": "Fredrik Andersson",
         "description": null,
         "email": "fredrik.andersson@kfast.se",
         "telephone": null,
         "contact_type": "Digitaliseringschef"
+      },
+      {
+        "name": "Phoebe Kennedy",
+        "description": null,
+        "email": "phoebe.kennedy@eskilstuna.se",
+        "telephone": null,
+        "contact_type": "Rekryteringskonsult"
       }
     ],
     "publication_date": "2026-12-11T12:08:36",
@@ -10636,13 +10636,6 @@
     },
     "application_contacts": [
       {
-        "name": "Olof Carlstein (SEKO)",
-        "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Dennis Mark Hammar",
         "description": null,
         "email": "dennis.markhammar@kriminalvarden.se",
@@ -10653,6 +10646,13 @@
         "name": "Angelica Oxenby (SACO-S)",
         "description": null,
         "email": "angelica.oxenby@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Olof Carlstein (SEKO)",
+        "description": null,
+        "email": "Olof.Carlstein@Kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -17212,20 +17212,6 @@
     },
     "application_contacts": [
       {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Angelica Oxenby (SACO-S)",
-        "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Olof Carlstein (SEKO)",
         "description": null,
         "email": "Olof.Carlstein@Kriminalvarden.se",
@@ -17238,6 +17224,20 @@
         "email": "Johan.Lembke@kriminalvarden.se",
         "telephone": "0765290855",
         "contact_type": "Sektionschef"
+      },
+      {
+        "name": "Nilla Mölk (OFR/ST)",
+        "description": null,
+        "email": "Nilla.Molk@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Angelica Oxenby (SACO-S)",
+        "description": null,
+        "email": "angelica.oxenby@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
       }
     ],
     "publication_date": "2026-12-21T00:01:19",
@@ -17385,16 +17385,9 @@
     },
     "application_contacts": [
       {
-        "name": "Nilla Mölk (OFR/ST)",
+        "name": "Olof Carlstein (SEKO)",
         "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Angelica Oxenby (SACO-S)",
-        "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
+        "email": "Olof.Carlstein@Kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -17406,9 +17399,16 @@
         "contact_type": "Gruppchef"
       },
       {
-        "name": "Olof Carlstein (SEKO)",
+        "name": "Nilla Mölk (OFR/ST)",
         "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
+        "email": "Nilla.Molk@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Angelica Oxenby (SACO-S)",
+        "description": null,
+        "email": "angelica.oxenby@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       }
@@ -21336,18 +21336,18 @@
         "contact_type": "HR-Konsult"
       },
       {
-        "name": "Frida Ekman",
-        "description": null,
-        "email": "frida.ekman@utb.linkoping.se",
-        "telephone": null,
-        "contact_type": "Enhetschef"
-      },
-      {
         "name": "Per Magnusson",
         "description": null,
         "email": "per.o.magnusson@linkoping.se",
         "telephone": "+4613205332",
         "contact_type": "Facklig företrädare SSR"
+      },
+      {
+        "name": "Frida Ekman",
+        "description": null,
+        "email": "frida.ekman@utb.linkoping.se",
+        "telephone": null,
+        "contact_type": "Enhetschef"
       }
     ],
     "publication_date": "2026-12-17T15:58:55",
@@ -22533,18 +22533,18 @@
     },
     "application_contacts": [
       {
-        "name": "Per Magnusson",
-        "description": null,
-        "email": "per.o.magnusson@linkoping.se",
-        "telephone": "+4613205332",
-        "contact_type": "Facklig företrädare SSR"
-      },
-      {
         "name": "Linn Johansson",
         "description": null,
         "email": "linn.johansson@linkoping.se",
         "telephone": "+4613262562",
         "contact_type": "Enhetschef"
+      },
+      {
+        "name": "Per Magnusson",
+        "description": null,
+        "email": "per.o.magnusson@linkoping.se",
+        "telephone": "+4613205332",
+        "contact_type": "Facklig företrädare SSR"
       }
     ],
     "publication_date": "2026-12-17T11:41:17",
@@ -24969,18 +24969,18 @@
     },
     "application_contacts": [
       {
-        "name": "Pernilla Melkersson",
-        "description": null,
-        "email": "pernilla.melkersson@lfv.se",
-        "telephone": null,
-        "contact_type": "HRBP Rekrytering"
-      },
-      {
         "name": "Christina Johansson",
         "description": null,
         "email": "christina.johansson@lfv.se",
         "telephone": "+46708268377",
         "contact_type": "Gruppchef COM NÄT"
+      },
+      {
+        "name": "Pernilla Melkersson",
+        "description": null,
+        "email": "pernilla.melkersson@lfv.se",
+        "telephone": null,
+        "contact_type": "HRBP Rekrytering"
       }
     ],
     "publication_date": "2026-12-16T10:55:10",
@@ -27667,13 +27667,6 @@
     },
     "application_contacts": [
       {
-        "name": "Mathias Bohman",
-        "description": null,
-        "email": "mathias.bohman@holmen.com",
-        "telephone": "+46730656686",
-        "contact_type": "Ordförande Sveriges Ingenjörer"
-      },
-      {
         "name": "Robert Widell",
         "description": null,
         "email": "robert.widell@holmen.com",
@@ -27681,11 +27674,11 @@
         "contact_type": "HR-Business Partner"
       },
       {
-        "name": "Julia Ehrnberg",
+        "name": "Mathias Bohman",
         "description": null,
-        "email": "julia.ehrnberg@holmen.com",
-        "telephone": "+46703128947",
-        "contact_type": "Sektionschef Underhåll Utveckling"
+        "email": "mathias.bohman@holmen.com",
+        "telephone": "+46730656686",
+        "contact_type": "Ordförande Sveriges Ingenjörer"
       },
       {
         "name": "Rikard Bartolic",
@@ -27693,6 +27686,13 @@
         "email": "rikard.bartolic@holmen.com",
         "telephone": "+4611236577",
         "contact_type": "Unionen"
+      },
+      {
+        "name": "Julia Ehrnberg",
+        "description": null,
+        "email": "julia.ehrnberg@holmen.com",
+        "telephone": "+46703128947",
+        "contact_type": "Sektionschef Underhåll Utveckling"
       }
     ],
     "publication_date": "2026-12-14T11:00:45",
@@ -28622,150 +28622,6 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1797008808846
-  },
-  {
-    "relevance": 1,
-    "id": "31844505",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31844505",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5567199962/logotyper/logo.png",
-    "headline": "Systemutvecklare inom CAD och PLM i Linköping",
-    "application_deadline": "2026-12-25T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Beskrivning\nVi söker en senior systemutvecklare med erfarenhet av CAD- och PLM-lösningar till ett tekniskt avancerat uppdrag inom systemutveckling och integration. I rollen får du arbeta med utveckling och vidareutveckling av funktionalitet i CAD-applikationer samt lösningar kopplade till servermiljöer och systemintegrationer.\nDu blir en del av en verksamhet med komplexa tekniska system där kvalitet, systemförståelse och förmågan att skapa effektiva och hållbara lösningar är centrala delar av arbetet.\nArbetsuppgifter\nI rollen kommer du att utveckla och vidareutveckla funktioner i CAD-applikationer. Du arbetar även med servermiljöer och integrationer via REST och SOAP för att säkerställa fungerande kommunikation mellan olika system.\nArbetet omfattar även automatisering och utveckling inom PLM/PDM-området. Du kommer att använda din erfarenhet av CAD- och PLM-plattformar för att bidra till effektiva tekniska lösningar och välfungerande systemmiljöer.\nKvalifikationer\nFör att vara aktuell för rollen behöver du uppfylla följande krav:\n\nDu har gedigen erfarenhet av systemutveckling.\n\n\nDu har erfarenhet av utveckling av funktioner i CAD-applikationer.\n\n\nDu har erfarenhet av arbete med servermiljöer.\n\n\nDu har erfarenhet av REST- och SOAP-integrationer.\n\n\nDu har erfarenhet av minst någon relevant CAD- eller PLM-plattform, exempelvis CATIA V5/ENOVIA, 3DEXPERIENCE eller NX/Teamcenter.\n\n\nDu har erfarenhet av automatisering och PLM/PDM.\n\n\nDu kan genomgå och bli godkänd i säkerhetsprövning.\n\nVillkor\nPlaceringsort: Linköping, Tannefors.\n\n\nUppdragsperiod: Cirka 1 år.\n\n\n\nFörlängning: Möjlighet till förlängning.\nOm du är redo att ta dig an en roll inom Senior systemutvecklare inom CAD och PLM och bidra med din kompetens och erfarenhet – tveka inte att skicka in din ansökan. Bifoga CV i din ansökan som tydligt visar att du har den kompetens och erfarenhet som efterfrågas för det aktuella arbetet. Vi rekryterar kontinuerligt och ser fram emot att höra från dig!\nNotera: Vi hanterar endast ansökningar som skickas in via vår karriärsida. Vänligen registrera din ansökan där för att säkerställa att den tas emot och behandlas korrekt.\nObservera även att bakgrundskontroll kan förekomma som en del av rekryteringsprocessen.",
-      "text_formatted": "<strong><strong>Beskrivning</strong></strong><p>Vi söker en senior systemutvecklare med erfarenhet av CAD- och PLM-lösningar till ett tekniskt avancerat uppdrag inom systemutveckling och integration. I rollen får du arbeta med utveckling och vidareutveckling av funktionalitet i CAD-applikationer samt lösningar kopplade till servermiljöer och systemintegrationer.</p><p>Du blir en del av en verksamhet med komplexa tekniska system där kvalitet, systemförståelse och förmågan att skapa effektiva och hållbara lösningar är centrala delar av arbetet.</p><strong><strong>Arbetsuppgifter</strong></strong><p>I rollen kommer du att utveckla och vidareutveckla funktioner i CAD-applikationer. Du arbetar även med servermiljöer och integrationer via REST och SOAP för att säkerställa fungerande kommunikation mellan olika system.</p><p>Arbetet omfattar även automatisering och utveckling inom PLM/PDM-området. Du kommer att använda din erfarenhet av CAD- och PLM-plattformar för att bidra till effektiva tekniska lösningar och välfungerande systemmiljöer.</p><strong><strong>Kvalifikationer</strong></strong><p>För att vara aktuell för rollen behöver du uppfylla följande krav:</p><ul><li><p>Du har gedigen erfarenhet av systemutveckling.</p></li></ul><ul><li><p>Du har erfarenhet av utveckling av funktioner i CAD-applikationer.</p></li></ul><ul><li><p>Du har erfarenhet av arbete med servermiljöer.</p></li></ul><ul><li><p>Du har erfarenhet av REST- och SOAP-integrationer.</p></li></ul><ul><li><p>Du har erfarenhet av minst någon relevant CAD- eller PLM-plattform, exempelvis CATIA V5/ENOVIA, 3DEXPERIENCE eller NX/Teamcenter.</p></li></ul><ul><li><p>Du har erfarenhet av automatisering och PLM/PDM.</p></li></ul><ul><li><p>Du kan genomgå och bli godkänd i säkerhetsprövning.</p></li></ul><strong><strong>Villkor</strong></strong><ul><li><p><strong>Placeringsort:</strong> Linköping, Tannefors.</p></li></ul><ul><li><p><strong>Uppdragsperiod:</strong> Cirka 1 år.</p></li></ul><p></p><p><strong>Förlängning:</strong> Möjlighet till förlängning.</p><p>Om du är redo att ta dig an en roll inom Senior systemutvecklare inom CAD och PLM och bidra med din kompetens och erfarenhet – tveka inte att skicka in din ansökan. Bifoga CV i din ansökan som tydligt visar att du har den kompetens och erfarenhet som efterfrågas för det aktuella arbetet. Vi rekryterar kontinuerligt och ser fram emot att höra från dig!</p><p><strong>Notera: Vi hanterar endast ansökningar som skickas in via vår karriärsida.</strong> <strong>Vänligen registrera din ansökan där för att säkerställa att den tas emot och behandlas korrekt.</strong></p><p><strong>Observera även att bakgrundskontroll kan förekomma som en del av rekryteringsprocessen.</strong> </p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "https://careers.qbemanning.se",
-      "organization_number": "5567199962",
-      "name": "Quattro Bemanning & Rekrytering AB",
-      "workplace": "Q Sverige "
-    },
-    "application_details": {
-      "information": null,
-      "reference": "teamtailor-8874641-2341142",
-      "email": null,
-      "via_af": false,
-      "url": "https://careers.qbemanning.se/jobs/8874641-systemutvecklare-inom-cad-och-plm-i-linkoping/applications/new?promotion=2341142-arbetsformedlingen",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "fg7B_yov_smw",
-      "label": "Systemutvecklare/Programmerare",
-      "legacy_ams_taxonomy_id": "2419"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": "Klostergatan 27A",
-      "postcode": "58223",
-      "city": "Linköping",
-      "coordinates": [
-        15.62288915,
-        58.41110563
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": "Klostergatan 27A",
-        "postcode": "58223",
-        "city": "Linköping",
-        "coordinates": [
-          15.62288915,
-          58.41110563
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-12-11T16:46:50",
-    "last_publication_date": "2026-12-25T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1797004010988
   },
   {
     "relevance": 1,
@@ -32299,13 +32155,6 @@
     },
     "application_contacts": [
       {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Angelica Oxenby (SACO-S)",
         "description": null,
         "email": "angelica.oxenby@kriminalvarden.se",
@@ -32323,6 +32172,13 @@
         "name": "Olof Carlstein (SEKO)",
         "description": null,
         "email": "Olof.Carlstein@Kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Nilla Mölk (OFR/ST)",
+        "description": null,
+        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       }
@@ -35940,24 +35796,17 @@
     },
     "application_contacts": [
       {
-        "name": "Jon Dybeck",
-        "description": null,
-        "email": "jon.dybeck@liu.se",
-        "telephone": "+4613281194",
-        "contact_type": "Systemexpert"
-      },
-      {
-        "name": "Andreas Johansson",
-        "description": null,
-        "email": "andreas.a.johansson@liu.se",
-        "telephone": "+4613285778",
-        "contact_type": "Teknisk chef"
-      },
-      {
         "name": "Sebastian Thorarensen",
         "description": null,
         "email": "sebastian.thorarensen@liu.se",
         "telephone": "+4613284787",
+        "contact_type": "Systemexpert"
+      },
+      {
+        "name": "Jon Dybeck",
+        "description": null,
+        "email": "jon.dybeck@liu.se",
+        "telephone": "+4613281194",
         "contact_type": "Systemexpert"
       },
       {
@@ -35966,6 +35815,13 @@
         "email": "anna.janis@liu.se",
         "telephone": "+4613285710",
         "contact_type": "Avdelningschef"
+      },
+      {
+        "name": "Andreas Johansson",
+        "description": null,
+        "email": "andreas.a.johansson@liu.se",
+        "telephone": "+4613285778",
+        "contact_type": "Teknisk chef"
       }
     ],
     "publication_date": "2026-12-07T14:27:33",
@@ -36257,18 +36113,18 @@
     },
     "application_contacts": [
       {
-        "name": "Malin Moen",
-        "description": null,
-        "email": "malin.moen@linkoping.se",
-        "telephone": "+4613205548",
-        "contact_type": "Enhetschef"
-      },
-      {
         "name": "Viktor Olofsson",
         "description": null,
         "email": "Viktor.Olofsson@linkoping.se",
         "telephone": "+4613294761",
         "contact_type": "HR-Konsult"
+      },
+      {
+        "name": "Malin Moen",
+        "description": null,
+        "email": "malin.moen@linkoping.se",
+        "telephone": "+4613205548",
+        "contact_type": "Enhetschef"
       }
     ],
     "publication_date": "2026-12-07T13:48:47",
@@ -36423,18 +36279,18 @@
         "contact_type": "Föreståndare för Svenska AI‑fabriken"
       },
       {
-        "name": "Nina Gennebäck",
-        "description": null,
-        "email": "nina.genneback@liu.se",
-        "telephone": null,
-        "contact_type": "Koordinator"
-      },
-      {
         "name": "Joel Hedlund",
         "description": null,
         "email": "joel.hedlund@liu.se",
         "telephone": "+4613282423",
         "contact_type": "NAISS Data Science director"
+      },
+      {
+        "name": "Nina Gennebäck",
+        "description": null,
+        "email": "nina.genneback@liu.se",
+        "telephone": null,
+        "contact_type": "Koordinator"
       }
     ],
     "publication_date": "2026-12-07T08:45:42",
@@ -36726,6 +36582,13 @@
     },
     "application_contacts": [
       {
+        "name": "Nina Gennebäck",
+        "description": null,
+        "email": "nina.genneback@liu.se",
+        "telephone": null,
+        "contact_type": "Koordinator"
+      },
+      {
         "name": "Rossen Apostolov",
         "description": null,
         "email": "rossen@naiss.se",
@@ -36738,13 +36601,6 @@
         "email": "joel.hedlund@liu.se",
         "telephone": "+4613282423",
         "contact_type": "NAISS Data Science director"
-      },
-      {
-        "name": "Nina Gennebäck",
-        "description": null,
-        "email": "nina.genneback@liu.se",
-        "telephone": null,
-        "contact_type": "Koordinator"
       }
     ],
     "publication_date": "2026-12-04T17:49:34",
@@ -36899,18 +36755,18 @@
         "contact_type": "Koordinator"
       },
       {
-        "name": "Joel Hedlund",
-        "description": null,
-        "email": "joel.hedlund@liu.se",
-        "telephone": "+4613282423",
-        "contact_type": "NAISS Data Science director"
-      },
-      {
         "name": "Rossen Apostolov",
         "description": null,
         "email": "rossen@naiss.se",
         "telephone": null,
         "contact_type": "Director of the Swedish AI Factory"
+      },
+      {
+        "name": "Joel Hedlund",
+        "description": null,
+        "email": "joel.hedlund@liu.se",
+        "telephone": "+4613282423",
+        "contact_type": "NAISS Data Science director"
       }
     ],
     "publication_date": "2026-12-04T17:35:52",
@@ -37496,18 +37352,18 @@
     },
     "application_contacts": [
       {
-        "name": "Marcus   Karlsson",
-        "description": null,
-        "email": "marcus.karlsson@mjolby.se",
-        "telephone": null,
-        "contact_type": "IT-driftchef"
-      },
-      {
         "name": "Vision,   Peder Lund",
         "description": null,
         "email": "peder.lund@mjolby.se",
         "telephone": "+46102346890",
         "contact_type": null
+      },
+      {
+        "name": "Marcus   Karlsson",
+        "description": null,
+        "email": "marcus.karlsson@mjolby.se",
+        "telephone": null,
+        "contact_type": "IT-driftchef"
       }
     ],
     "publication_date": "2026-12-04T01:35:14",
@@ -43322,178 +43178,6 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1797595445753
-  },
-  {
-    "relevance": 1,
-    "id": "31777832",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31777832",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5568787864/logotyper/logo.png",
-    "headline": "Want to steer the AI that builds our mobile apps?",
-    "application_deadline": "2026-12-25T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "TaxiCaller is on a mission to transform the transportation industry, providing our cloud services to taxi and bus companies around the world. \nWe grow at a good pace and we are profitable.\nWe are growing our mobile app development team in Linköping.\n\n\nThe role\nYou take ownership of our mobile apps and drive their development, from idea and design to code in production. \nWhen the apps need it, you also work in the systems behind them. All our development is built around AI, and we automate everything we can. You help drive that work.\nWe are looking for someone who\nhas extensive experience developing with AI and has built their own tools and MCP servers to speed up the work\nhas strong technical skills and a good sense for system design\nis strong in mathematics and physics\ntakes the time to understand customers’ needs and how their business works\nhas a sense for design and user experience\nis highly driven and sees projects through to the end\nwants to ship code that solves real problems for users\nhas built something extraordinary, at work or as a side project\n\n\n\nWhere you will work\nThe job is at our office in Linköping, Sweden, and the work happens there. We cannot help with work permits or relocation, so this position is only open to people who already live in Sweden and have the right to work here, and who live in Linköping or are willing to move there.\n\n\nAbout us\nWe build self-learning AI systems that plan traffic and routes. The system collects data such as traffic conditions and pick-up and drop-off times, and AI agents use it to improve the planning in a self-improving loop. We track tens of thousands of vehicles in real time, for customers in more than 70 countries in taxi, school transport, paratransit and other passenger transport.\nWe are based in Mjärdevi Science Park in Linköping.\nWe offer flexible working hours, an occupational pension and a wellness allowance.\nHave a look at our product pages to get a picture of what we do: www.taxicaller.com/intl/en/features.\n\n\nHow to apply\nSend your CV and a link to something you have built to software.jobs [at] taxicaller.com, with a few lines on how you went about it.",
-      "text_formatted": "<p>TaxiCaller is on a mission to transform the transportation industry, providing our cloud services to taxi and bus companies around the world. </p><p>We grow at a good pace and we are profitable.</p><p>We are growing our mobile app development team in Linköping.</p><p><br></p><p><strong>The role</strong></p><p>You take ownership of our mobile apps and drive their development, from idea and design to code in production. </p><p>When the apps need it, you also work in the systems behind them. All our development is built around AI, and we automate everything we can. You help drive that work.</p><p>We are looking for someone who</p><ul><li>has extensive experience developing with AI and has built their own tools and MCP servers to speed up the work</li><li>has strong technical skills and a good sense for system design</li><li>is strong in mathematics and physics</li><li>takes the time to understand customers’ needs and how their business works</li><li>has a sense for design and user experience</li><li>is highly driven and sees projects through to the end</li><li>wants to ship code that solves real problems for users</li><li>has built something extraordinary, at work or as a side project</li></ul><p><br></p><p><strong>Where you will work</strong></p><p>The job is at our office in Linköping, Sweden, and the work happens there. We cannot help with work permits or relocation, so this position is only open to people who already live in Sweden and have the right to work here, and who live in Linköping or are willing to move there.</p><p><br></p><p><strong>About us</strong></p><p>We build self-learning AI systems that plan traffic and routes. The system collects data such as traffic conditions and pick-up and drop-off times, and AI agents use it to improve the planning in a self-improving loop. We track tens of thousands of vehicles in real time, for customers in more than 70 countries in taxi, school transport, paratransit and other passenger transport.</p><p>We are based in Mjärdevi Science Park in Linköping.</p><p>We offer flexible working hours, an occupational pension and a wellness allowance.</p><p>Have a look at our product pages to get a picture of what we do: www.taxicaller.com/intl/en/features.</p><p><br></p><p><strong>How to apply</strong></p><p>Send your CV and a link to something you have built to software.jobs [at] taxicaller.com, with a few lines on how you went about it.</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "kpPX_CNN_gDU",
-      "label": "Tillsvidareanställning (inkl. eventuell provanställning)",
-      "legacy_ams_taxonomy_id": null
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "http://www.taxicaller.com",
-      "organization_number": "5568787864",
-      "name": "TaxiCaller Nordic AB",
-      "workplace": "Taxicaller Nordic AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "AI App",
-      "email": "software.jobs@taxicaller.com",
-      "via_af": false,
-      "url": null,
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "fg7B_yov_smw",
-      "label": "Systemutvecklare/Programmerare",
-      "legacy_ams_taxonomy_id": "2419"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": "Diskettgatan 11A",
-      "postcode": "58335",
-      "city": "Linköping",
-      "coordinates": [
-        15.621373,
-        58.41081
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": "Diskettgatan 11A",
-        "postcode": "58335",
-        "city": "Linköping",
-        "coordinates": [
-          15.621373,
-          58.41081
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [
-        {
-          "weight": null,
-          "concept_id": "SaTd_K5z_ex1",
-          "label": "Artificial Intelligence/Artificiell intelligens/AI",
-          "legacy_ams_taxonomy_id": "609332"
-        }
-      ],
-      "languages": [],
-      "work_experiences": [
-        {
-          "weight": 10,
-          "concept_id": "fg7B_yov_smw",
-          "label": "Systemutvecklare/Programmerare",
-          "legacy_ams_taxonomy_id": "2419"
-        }
-      ],
-      "education": [
-        {
-          "weight": 10,
-          "concept_id": "FHxz_HhN_3Mk",
-          "label": "Data",
-          "legacy_ams_taxonomy_id": "14"
-        }
-      ],
-      "education_level": [
-        {
-          "weight": 10,
-          "concept_id": "asZm_TEQ_Srk",
-          "label": "Eftergymnasial utbildning två år eller längre",
-          "legacy_ams_taxonomy_id": "6"
-        }
-      ]
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-11-25T14:33:45",
-    "last_publication_date": "2026-12-25T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_ANNONSERA",
-    "timestamp": 1795613625713
   },
   {
     "relevance": 1,
