@@ -1375,18 +1375,18 @@
     },
     "application_contacts": [
       {
-        "name": "Michael  Caldevi",
-        "description": null,
-        "email": "Michael.Caldevi@sormlandvatten.se",
-        "telephone": null,
-        "contact_type": "Avdelningschef IT"
-      },
-      {
         "name": "Paulina Wiklund",
         "description": null,
         "email": "Paulina.Wiklund@sormlandvatten.se",
         "telephone": null,
         "contact_type": "HR-Koordinator"
+      },
+      {
+        "name": "Michael  Caldevi",
+        "description": null,
+        "email": "Michael.Caldevi@sormlandvatten.se",
+        "telephone": null,
+        "contact_type": "Avdelningschef IT"
       }
     ],
     "publication_date": "2026-12-21T16:08:45",
@@ -1830,18 +1830,18 @@
     },
     "application_contacts": [
       {
-        "name": "Johanna   Kullman Böö",
-        "description": null,
-        "email": "vision@nykoping.se",
-        "telephone": "+46155248665",
-        "contact_type": "Vision"
-      },
-      {
         "name": "Anders   Blom",
         "description": null,
         "email": "anders.blom@nykoping.se",
         "telephone": null,
         "contact_type": "Stabschef"
+      },
+      {
+        "name": "Johanna   Kullman Böö",
+        "description": null,
+        "email": "vision@nykoping.se",
+        "telephone": "+46155248665",
+        "contact_type": "Vision"
       }
     ],
     "publication_date": "2026-12-18T10:25:06",
@@ -2482,158 +2482,6 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1797512451769
-  },
-  {
-    "relevance": 1,
-    "id": "31865179",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31865179",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2021002916/logotyper/logo.png",
-    "headline": "Amanuenser till Lab och Verkstäder",
-    "application_deadline": "2026-12-31T23:59:59",
-    "number_of_vacancies": 2,
-    "description": {
-      "text": "Mälardalens universitet (MDU) är Sveriges nyaste universitet. Med vår vision, att vara ett progressivt och samverkande universitet där vi tillsammans formar en hållbar framtid, vill vi göra verklig skillnad.Vill du vara med och bidra till vår utveckling?Tillsammans bidrar vi till en mer hållbar framtid genom kunskap och innovation. Vi anser att ny kunskap och nya perspektiv bäst skapas och uppnås i samverkan med andra - kollegor, studenter, näringsliv och offentlig sektor såväl nationellt som internationellt.Teknisk och hälsovetenskaplig fakultet har utbildning och forskning inom teknik, hälsa och informationsdesign med tydlig utgångspunkt i samhällsutmaningar. Vår forskning bedrivs i nära samverkan med externa aktörer, nationellt och internationellt, och bidrar till kunskapsutveckling och innovation. Genom våra samverkansplattformar samlar vi akademi, offentlig sektor och näringsliv för att gemensamt driva kunskapsutveckling och stärka forskningens och utbildningens relevans. Utbildningen på alla nivåer är forskningsanknuten och har tydlig koppling till samhällets och arbetslivets behov. Tillsammans bidrar vi till hållbar samhällsutveckling.Inom fakulteten finns tre institutioner där sammanlagt ca 500 personer arbetar.Institutionen för teknikvetenskap samlar stora delar av universitetets högskole- och civilingenjörsutbildningar inom energiteknik, maskinteknik, robotik, byggnadsteknik, miljöteknik och industriella system. Här bedrivs internationellt erkänd forskning med fokus på framtidens energi och industriella system. Samverkan med industri och samhälle står i centrum för att utveckla hållbara, resurseffektiva och konkurrenskraftiga lösningar för morgondagens samhälle.\nAnställningsinformation\n \nAnställningsform: Tidsbegränsad\n \nAnställningsperiod/tillträde: 2027-01-01\n \nOmfattning: Deltid, 7,5 %\n \nAntal anställningar: 2\n \nSista ansökningsdag: 2026-12-15\n \nStationeringsort: Eskilstuna\n \nInstitution/enhet/avdelning: Teknikvetenskap\nArbetsuppgifter\nStötta verksamhetsansvariga med i huvudsak underhåll av maskiner och lokaler i lab och verkstäder i Eskilstuna. Även planering, omstrukturering, och konstruktion samt eventuellt handledning av studenter.\nBehörighetskrav/Kvalifikationer\nBara den som är antagen till utbildning på grund eller avancerad nivå vid MDU kan anställas som amanuens. En anställning som amanuens regleras i Högskoleförordningen 5 kap § 8-12.\nFör denna tjänst behöver du uppfylla nedan krav:\nStudent på ett ingenjörsprogram vid ITV\nBehörig till berörda lab och verkstäder\nAvklarade kurser om minst 90 hp\nGod förmåga att uttrycka sig i tal och skrift på svenska\n\nVid en samlad bedömning av lämplighet läggs även vikt vid personliga förmågor. Alla anställda vid MDU förväntas samarbeta och bemöta kollegor och studenter med respekt, ta ansvar för verksamheten och de egna arbetsuppgifterna samt bidra till en god arbetsmiljö.\nSärskild vikt kommer läggas vid:\nTidigare erfarenhet av liknande uppdrag\nPedagogisk utbildning\nHögskolepoäng i produktion, elektronik\nOrganisatorisk förmåga\nSjälvgående\nInitiativtagande\nKommunikationsförmåga\n\nVi värdesätter de kvaliteter som en jämn ålders- och könsfördelning samt etnisk och kulturell mångfald tillför. \nAnsökan\nDu gör din ansökan genom att klicka på knappen ”Ansök” nedan.\nDu som sökande ansvarar för att ansökan är komplett i enlighet med annonsen och universitetet tillhanda senast sista ansökningsdag.\nVälkommen med din ansökan!\nFackliga representanter:\nSaco-S mailto:saco-s@mdu.se\n \nSusanne Meijer ST-OFR/S, tel: 021-10 14 89\nVi undanber oss all kontakt med försäljare av annonser. Vi har gjort våra strategiska val för denna rekrytering.",
-      "text_formatted": "Mälardalens universitet (MDU) är Sveriges nyaste universitet. Med vår vision, att vara ett progressivt och samverkande universitet där vi tillsammans formar en hållbar framtid, vill vi göra verklig skillnad.Vill du vara med och bidra till vår utveckling?Tillsammans bidrar vi till en mer hållbar framtid genom kunskap och innovation. Vi anser att ny kunskap och nya perspektiv bäst skapas och uppnås i samverkan med andra - kollegor, studenter, näringsliv och offentlig sektor såväl nationellt som internationellt.Teknisk och hälsovetenskaplig fakultet har utbildning och forskning inom teknik, hälsa och informationsdesign med tydlig utgångspunkt i samhällsutmaningar. Vår forskning bedrivs i nära samverkan med externa aktörer, nationellt och internationellt, och bidrar till kunskapsutveckling och innovation. Genom våra samverkansplattformar samlar vi akademi, offentlig sektor och näringsliv för att gemensamt driva kunskapsutveckling och stärka forskningens och utbildningens relevans. Utbildningen på alla nivåer är forskningsanknuten och har tydlig koppling till samhällets och arbetslivets behov. Tillsammans bidrar vi till hållbar samhällsutveckling.Inom fakulteten finns tre institutioner där sammanlagt ca 500 personer arbetar.Institutionen för teknikvetenskap samlar stora delar av universitetets högskole- och civilingenjörsutbildningar inom energiteknik, maskinteknik, robotik, byggnadsteknik, miljöteknik och industriella system. Här bedrivs internationellt erkänd forskning med fokus på framtidens energi och industriella system. Samverkan med industri och samhälle står i centrum för att utveckla hållbara, resurseffektiva och konkurrenskraftiga lösningar för morgondagens samhälle.<p><strong>Anställningsinformation</strong></p><p>&nbsp;</p><p>Anställningsform:&nbsp;Tidsbegränsad</p><p>&nbsp;</p><p>Anställningsperiod/tillträde: 2027-01-01</p><p>&nbsp;</p><p>Omfattning:&nbsp;Deltid, 7,5 %</p><p>&nbsp;</p><p>Antal anställningar: 2</p><p>&nbsp;</p><p>Sista ansökningsdag: 2026-12-15</p><p>&nbsp;</p><p>Stationeringsort: Eskilstuna</p><p>&nbsp;</p><p>Institution/enhet/avdelning: Teknikvetenskap</p><p><strong>Arbetsuppgifter</strong></p><p>Stötta verksamhetsansvariga med i huvudsak underhåll av maskiner och lokaler i lab och verkstäder i Eskilstuna. Även planering, omstrukturering, och konstruktion samt eventuellt handledning av studenter.</p><p><strong>Behörighetskrav/Kvalifikationer</strong></p><p>Bara den som är antagen till utbildning på grund eller avancerad nivå vid MDU kan anställas som amanuens. En anställning som amanuens regleras i Högskoleförordningen 5 kap § 8-12.</p><p>För denna tjänst behöver du uppfylla nedan krav:</p><ul><li>Student på ett ingenjörsprogram vid ITV</li><li>Behörig till berörda lab och verkstäder</li><li>Avklarade kurser om minst 90 hp</li><li>God förmåga att uttrycka sig i tal och skrift på svenska</li></ul><p>Vid en samlad bedömning av lämplighet läggs även vikt vid personliga förmågor. Alla anställda vid MDU förväntas samarbeta och bemöta kollegor och studenter med respekt, ta ansvar för verksamheten och de egna arbetsuppgifterna samt bidra till en god arbetsmiljö.</p><p>Särskild vikt kommer läggas vid:</p><ul><li>Tidigare erfarenhet av liknande uppdrag</li><li>Pedagogisk utbildning</li><li>Högskolepoäng i produktion, elektronik</li><li>Organisatorisk förmåga</li><li>Självgående</li><li>Initiativtagande</li><li>Kommunikationsförmåga</li></ul><p>Vi värdesätter de kvaliteter som en jämn ålders- och könsfördelning samt etnisk och kulturell mångfald tillför.&nbsp;</p><p><strong>Ansökan</strong></p><p>Du gör din ansökan genom att klicka på knappen ”Ansök” nedan.</p><p>Du som sökande ansvarar för att ansökan är komplett i enlighet med annonsen och universitetet tillhanda senast&nbsp;sista ansökningsdag.</p><p>Välkommen med din ansökan!</p><p>Fackliga representanter:</p><p>Saco-S&nbsp;mailto:saco-s@mdu.se</p><p>&nbsp;</p><p>Susanne Meijer ST-OFR/S, tel: 021-10 14 89</p><p>Vi undanber oss all kontakt med försäljare av annonser. Vi har gjort våra strategiska val för denna rekrytering.</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "qQUd_4qe_NDT",
-      "label": "6 månader eller längre",
-      "legacy_ams_taxonomy_id": "2"
-    },
-    "working_hours_type": {
-      "concept_id": "947z_JGS_Uk2",
-      "label": "Deltid",
-      "legacy_ams_taxonomy_id": "2"
-    },
-    "scope_of_work": {
-      "min": 0,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "https://mdu.se",
-      "organization_number": "2021002916",
-      "name": "MÄLARDALENS UNIVERSITET",
-      "workplace": "Mälardalens universitet"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "2026/3026",
-      "email": null,
-      "via_af": false,
-      "url": "https://web103.reachmee.com/ext/I018/1151/main?site=6&validator=b794921ef43b510ae6e5f2dee2761c1b&lang=SE&rmpage=job&rmjob=4082&utm_medium=talentech_publishing&utm_source=jobtip",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "2iBk_N8d_Gm4",
-      "label": "Forskarassistent",
-      "legacy_ams_taxonomy_id": "7465"
-    },
-    "occupation_group": {
-      "concept_id": "P7eS_nP8_3dy",
-      "label": "Forskarassistenter m.fl.",
-      "legacy_ams_taxonomy_id": "2313"
-    },
-    "occupation_field": {
-      "concept_id": "MVqp_eS8_kDZ",
-      "label": "Pedagogik",
-      "legacy_ams_taxonomy_id": "15"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Eskilstuna",
-      "municipality_code": "0484",
-      "municipality_concept_id": "kMxr_NiX_YrU",
-      "region": "Södermanlands län",
-      "region_code": "04",
-      "region_concept_id": "s93u_BEb_sx2",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": "Box 325",
-      "postcode": "63105",
-      "city": "Eskilstuna",
-      "coordinates": [
-        16.5004091,
-        59.3782387
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Eskilstuna",
-        "municipality_code": "0484",
-        "municipality_concept_id": "kMxr_NiX_YrU",
-        "region": "Södermanlands län",
-        "region_code": "04",
-        "region_concept_id": "s93u_BEb_sx2",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": "Box 325",
-        "postcode": "63105",
-        "city": "Eskilstuna",
-        "coordinates": [
-          16.5004091,
-          59.3782387
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Fredrik Ekstrand",
-        "description": null,
-        "email": "fredrik.ekstrand@mdu.se",
-        "telephone": "+4621101573",
-        "contact_type": "Biträdande prefekt"
-      }
-    ],
-    "publication_date": "2026-12-17T12:25:11",
-    "last_publication_date": "2026-12-31T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1797506711783
   },
   {
     "relevance": 1,
@@ -4040,18 +3888,18 @@
     },
     "application_contacts": [
       {
-        "name": "Fredrik Andersson",
-        "description": null,
-        "email": "fredrik.andersson@kfast.se",
-        "telephone": null,
-        "contact_type": "Digitaliseringschef"
-      },
-      {
         "name": "Phoebe Kennedy",
         "description": null,
         "email": "phoebe.kennedy@eskilstuna.se",
         "telephone": null,
         "contact_type": "Rekryteringskonsult"
+      },
+      {
+        "name": "Fredrik Andersson",
+        "description": null,
+        "email": "fredrik.andersson@kfast.se",
+        "telephone": null,
+        "contact_type": "Digitaliseringschef"
       }
     ],
     "publication_date": "2026-12-11T12:08:36",
@@ -4358,18 +4206,18 @@
     },
     "application_contacts": [
       {
-        "name": "Phoebe Kennedy",
-        "description": null,
-        "email": "phoebe.kennedy@eskilstuna.se",
-        "telephone": null,
-        "contact_type": "Rekryteringskonsult"
-      },
-      {
         "name": "Fredrik Andersson",
         "description": null,
         "email": "fredrik.andersson@kfast.se",
         "telephone": null,
         "contact_type": "Digitaliseringschef"
+      },
+      {
+        "name": "Phoebe Kennedy",
+        "description": null,
+        "email": "phoebe.kennedy@eskilstuna.se",
+        "telephone": null,
+        "contact_type": "Rekryteringskonsult"
       }
     ],
     "publication_date": "2026-12-11T11:51:48",
@@ -6025,150 +5873,6 @@
   },
   {
     "relevance": 1,
-    "id": "31795629",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31795629",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
-    "headline": "Förvaltningsproduktledare IT till Region Sörmland IT",
-    "application_deadline": "2027-01-03T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "2321000032",
-      "name": "REGION SÖRMLAND",
-      "workplace": "Region Sörmland"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "RDD-26-023",
-      "email": null,
-      "via_af": false,
-      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27835&RefNo=RDD-26-023",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "nFJR_WkF_ir7",
-      "label": "Systemförvaltare",
-      "legacy_ams_taxonomy_id": "2919"
-    },
-    "occupation_group": {
-      "concept_id": "cBBa_ngH_fCx",
-      "label": "Systemförvaltare m.fl.",
-      "legacy_ams_taxonomy_id": "2515"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": null,
-      "label": null
-    },
-    "workplace_address": {
-      "municipality": "Eskilstuna",
-      "municipality_code": "0484",
-      "municipality_concept_id": "kMxr_NiX_YrU",
-      "region": "Södermanlands län",
-      "region_code": "04",
-      "region_concept_id": "s93u_BEb_sx2",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "61188",
-      "city": "Nyköping",
-      "coordinates": [
-        16.509804,
-        59.37125
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Eskilstuna",
-        "municipality_code": "0484",
-        "municipality_concept_id": "kMxr_NiX_YrU",
-        "region": "Södermanlands län",
-        "region_code": "04",
-        "region_concept_id": "s93u_BEb_sx2",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "61188",
-        "city": "Nyköping",
-        "coordinates": [
-          16.509804,
-          59.37125
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-11-30T15:38:46",
-    "last_publication_date": "2027-01-03T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796049526745
-  },
-  {
-    "relevance": 1,
     "id": "31795606",
     "external_id": null,
     "original_id": null,
@@ -6310,6 +6014,150 @@
     "removed_date": null,
     "source_type": "VIA_JOBPOSTING",
     "timestamp": 1796049526336
+  },
+  {
+    "relevance": 1,
+    "id": "31795629",
+    "external_id": null,
+    "original_id": null,
+    "label": [],
+    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31795629",
+    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2321000032/logotyper/logo.png",
+    "headline": "Förvaltningsproduktledare IT till Region Sörmland IT",
+    "application_deadline": "2027-01-03T23:59:59",
+    "number_of_vacancies": 1,
+    "description": {
+      "text": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "text_formatted": "Eskilstuna, Nyköping eller Katrineholm\r\n\r\nOm oss\r\nRegion Sörmland IT är inne i en spännande utveckling och nu söker vi dig som vill vara med och utveckla vår verksamhet för framtiden. Vi är ca 150 medarbetare och ansvarar för leverans av IT-tjänster inom Region Sörmland, förutom leverans av IT-tjänster arbetar vi med att utveckla för framtida behov och digitaliseringsfrågor.\r\n\r\nVerksamheten digitalisering och förvaltning består av fem enheter; digitalt verksamhetsstöd vård, digitalt verksamhetsstöd, utveckling & grunddata, arkitektur samt projekt.\r\nVerksamhetens uppdrag är att leverera ett långsiktigt värde via effektiva digitala lösningar till Region Sörmlands olika verksamhetsområden, varav enheten digitalt verksamhetsstöd vård har sitt fokus på Region Sörmlands hälso- och sjukvård. Enheten samverkar med hälso- och sjukvården för att föreslå nya digitala lösningar samtidigt som man säkerställer att befintliga fungerar enligt överenskommelse. Vi är stolta över vår verksamhet som tillför ett stort värde till många viktiga samhällsfunktioner. Vårt arbetsgivarvarumärke är viktigt för oss och vi arbetar löpande med att vara en attraktiv arbetsgivare. Det är lika viktigt för oss att leda digitalisering och teknisk utveckling, som att ge möjlighet till utveckling för både dagens och morgondagens chefer och medarbetare.\r\n\r\nSåväl förvaltningsobjektet vård och hälsa som enheten och regionen genomgår en förändringsresa. Vi har infört ett nytt vårdinformationsstöd med stor påverkan på regionens slutanvändare och verksamheter men även på förvaltningsarbetet då det innebär nya arbetssätt. Region Sörmland IT och vår verksamhets uppdrag har reviderats till att få ett tydligare ansvar för digitalisering i regionen vilket även det innebär nya arbetssätt. Vi söker nu en driven arbetsledare i rollen som förvaltningsproduktledare IT som kommer vara en nyckelspelare i detta arbete.\r\n\r\nDina arbetsuppgifter\r\nObjekt vård och hälsa omfattar totalt ca 300 IT-komponenter, fördelat på 11 förvaltningsprodukter och du leder arbetet för IT-resurser inom sex av dessa förvaltningsprodukter, såväl vidmakthållande och utveckling av regionens digitala lösningar.\r\n\r\nDu ansvarar för den IT-relaterade delen av förvaltningen och arbetar närmast med IT-specialister och verksamhetsnära roller inom en förvaltningsgrupp. I rollen förväntas du säkerställa proaktivt arbetssätt kopplat till nyutveckling och digitalisering.\r\n\r\nArbetsuppgifter:\r\r\n• Arbetsleda förvaltnings- och nyutvecklingsuppdrag\r\n• Representera förvaltningen i såväl regionala som externa forum.\r\n• Prioritera, planera, följa upp samt rapportera arbetet inom dina förvaltningsprodukter inom fastställd förvaltningsplan\r\n• Bidra i utveckling av arbetssätt inom förvaltningen\r\n• Bidra till samverkan mellan förvaltningsprodukterna/inom objektet.\r\n\r\n\r\n\r\nVi söker dig som\r\nDu har erfarenhet från arbete med it- och informationssäkerhet samt med it-stöd som medarbetarna använder i sitt dagliga arbete. Du har högskoleutbildning inom lämpligt område eller annan relevant utbildning/arbetslivserfarenhet som vi bedömer likvärdig och du har också haft en arbetsledande roll inom förvaltningsarbete, det är meriterande om du har haft en sådan roll inom hälso- och sjukvården. Vi ser även att du har erfarenhet av arbetat med upphandlingar, leverantörsstyrning samt leverantörsuppföljning.\r\n\r\nVi lägger stor vikt vid personliga egenskaper och ser att styrkor i detta uppdrag är förmåga att arbetsleda, driva processer framåt och få saker att hända. Du är strukturerad och självgående och tar ansvar för dina uppgifter. Vi ser att du bör ha god förmåga att anpassa dig till nya förutsättningar och utforskar alternativa lösningar. Samarbete faller sig naturligt för dig och du är positiv, skapar engagemang och delaktighet hos andra. Du har en god kommunikativ förmåga och uttrycker dig väl på svenska i både tal och skrift. Du söker aktivt nya kunskaper och delar gärna med dig till dina kollegor.\r\n\r\nAnställningsform\r\nTillsvidareanställning med tillträde enligt överenskommelse.\r\n\r\nInformation om tjänsten lämnas av\r\nEnhetschef digitalt verksamhetsstöd vård, Linda Nordlund, 0155-24 72 09.\r\nFackliga företrädare söks via kontaktcenter, 0155-24 50 00.\r\n\r\n\r\nVälkommen med din ansökan, inklusive CV, senast 2027-01-03\r\nIntervjuer kan komma att ske löpande.\r\n\r\n\r\nSe våra förmåner (http://regionsormland.se/jobb-och-utbildning/vara-formaner/)\r\n\r\nFölj oss gärna på Facebook (http://facebook.com/regionsormlandJobbahososs/) och Instagram (http://www.instagram.com/region_sormland_jobbahososs/)\r\n\r\nVi har i vissa fall skyldighet att kontrollera om en person förekommer i misstanke- och eller belastningsregistret. Det kan ske på två sätt, endera begär regionen ut uppgiften själv eller också uppmanas du att begära ut utdrag för att kunna visa upp innan anställning. Vi begär i undantagsfall att du visar upp registerutdrag även vid tillsättning av andra tjänster än de som avses ovan. Blir du aktuell för anställning kommer du att informeras om vad som gäller för den tjänst du sökt.\r\n  \r\nDu som har skyddade personuppgifter bör vara aktsam med vilken information som du delar i din ansökan. Ta kontakt med den kontaktperson som finns angiven i annonsen innan du skickar in din ansökan.\r\n\r\nVi gör aktiva val vid exponering och rekryteringsstöd och undanber oss därför direktkontakt av bemannings- och rekryteringsföretag.",
+      "company_information": null,
+      "needs": null,
+      "requirements": null,
+      "conditions": null
+    },
+    "employment_type": {
+      "concept_id": "PFZr_Syz_cUq",
+      "label": "Vanlig anställning",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_type": {
+      "concept_id": "oG8G_9cW_nRf",
+      "label": "Fast månads- vecko- eller timlön",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "salary_description": null,
+    "duration": {
+      "concept_id": "a7uU_j21_mkL",
+      "label": "Tills vidare",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "working_hours_type": {
+      "concept_id": "6YE1_gAC_R2G",
+      "label": "Heltid",
+      "legacy_ams_taxonomy_id": "1"
+    },
+    "scope_of_work": {
+      "min": 100,
+      "max": 100
+    },
+    "access": null,
+    "employer": {
+      "phone_number": null,
+      "email": null,
+      "url": null,
+      "organization_number": "2321000032",
+      "name": "REGION SÖRMLAND",
+      "workplace": "Region Sörmland"
+    },
+    "application_details": {
+      "information": null,
+      "reference": "RDD-26-023",
+      "email": null,
+      "via_af": false,
+      "url": "https://sormland.powerinit.com/Modules/Recruitments/Public/?JobPositionId=27835&RefNo=RDD-26-023",
+      "other": null
+    },
+    "experience_required": true,
+    "access_to_own_car": false,
+    "driving_license_required": false,
+    "driving_license": null,
+    "occupation": {
+      "concept_id": "nFJR_WkF_ir7",
+      "label": "Systemförvaltare",
+      "legacy_ams_taxonomy_id": "2919"
+    },
+    "occupation_group": {
+      "concept_id": "cBBa_ngH_fCx",
+      "label": "Systemförvaltare m.fl.",
+      "legacy_ams_taxonomy_id": "2515"
+    },
+    "occupation_field": {
+      "concept_id": "apaJ_2ja_LuF",
+      "label": "Data/IT",
+      "legacy_ams_taxonomy_id": "3"
+    },
+    "workplace_model": {
+      "concept_id": null,
+      "label": null
+    },
+    "workplace_address": {
+      "municipality": "Eskilstuna",
+      "municipality_code": "0484",
+      "municipality_concept_id": "kMxr_NiX_YrU",
+      "region": "Södermanlands län",
+      "region_code": "04",
+      "region_concept_id": "s93u_BEb_sx2",
+      "country": "Sverige",
+      "country_code": "199",
+      "country_concept_id": "i46j_HmG_v64",
+      "street_address": null,
+      "postcode": "61188",
+      "city": "Nyköping",
+      "coordinates": [
+        16.509804,
+        59.37125
+      ]
+    },
+    "workplace_addresses": [
+      {
+        "municipality": "Eskilstuna",
+        "municipality_code": "0484",
+        "municipality_concept_id": "kMxr_NiX_YrU",
+        "region": "Södermanlands län",
+        "region_code": "04",
+        "region_concept_id": "s93u_BEb_sx2",
+        "country": "Sverige",
+        "country_code": "199",
+        "country_concept_id": "i46j_HmG_v64",
+        "street_address": null,
+        "postcode": "61188",
+        "city": "Nyköping",
+        "coordinates": [
+          16.509804,
+          59.37125
+        ]
+      }
+    ],
+    "must_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "nice_to_have": {
+      "skills": [],
+      "languages": [],
+      "work_experiences": [],
+      "education": [],
+      "education_level": []
+    },
+    "application_contacts": [],
+    "publication_date": "2026-11-30T15:38:46",
+    "last_publication_date": "2027-01-03T23:59:59",
+    "removed": false,
+    "removed_date": null,
+    "source_type": "VIA_JOBPOSTING",
+    "timestamp": 1796049526745
   },
   {
     "relevance": 1,
@@ -12684,23 +12532,9 @@
     },
     "application_contacts": [
       {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Olof Carlstein (SEKO)",
         "description": null,
         "email": "Olof.Carlstein@Kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Angelica Oxenby (SACO-S)",
-        "description": null,
-        "email": "angelica.oxenby@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -12710,6 +12544,20 @@
         "email": "dennis.markhammar@kriminalvarden.se",
         "telephone": "0114741309",
         "contact_type": "Gruppchef"
+      },
+      {
+        "name": "Nilla Mölk (OFR/ST)",
+        "description": null,
+        "email": "Nilla.Molk@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Angelica Oxenby (SACO-S)",
+        "description": null,
+        "email": "angelica.oxenby@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
       }
     ],
     "publication_date": "2026-12-22T13:37:44",
@@ -19267,6 +19115,13 @@
         "contact_type": null
       },
       {
+        "name": "Johan Lembke",
+        "description": null,
+        "email": "Johan.Lembke@kriminalvarden.se",
+        "telephone": "0765290855",
+        "contact_type": "Sektionschef"
+      },
+      {
         "name": "Nilla Mölk (OFR/ST)",
         "description": null,
         "email": "Nilla.Molk@kriminalvarden.se",
@@ -19279,13 +19134,6 @@
         "email": "Olof.Carlstein@Kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
-      },
-      {
-        "name": "Johan Lembke",
-        "description": null,
-        "email": "Johan.Lembke@kriminalvarden.se",
-        "telephone": "0765290855",
-        "contact_type": "Sektionschef"
       }
     ],
     "publication_date": "2026-12-21T00:01:19",
@@ -19433,6 +19281,13 @@
     },
     "application_contacts": [
       {
+        "name": "Nilla Mölk (OFR/ST)",
+        "description": null,
+        "email": "Nilla.Molk@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
         "name": "Simon Krait",
         "description": null,
         "email": "simon.krait@kriminalvarden.se",
@@ -19443,13 +19298,6 @@
         "name": "Olof Carlstein (SEKO)",
         "description": null,
         "email": "Olof.Carlstein@Kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
-        "name": "Nilla Mölk (OFR/ST)",
-        "description": null,
-        "email": "Nilla.Molk@kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       },
@@ -23377,13 +23225,6 @@
     },
     "application_contacts": [
       {
-        "name": "Per Magnusson",
-        "description": null,
-        "email": "per.o.magnusson@linkoping.se",
-        "telephone": "+4613205332",
-        "contact_type": "Facklig företrädare SSR"
-      },
-      {
         "name": "Viktor Olofsson",
         "description": null,
         "email": "Viktor.Olofsson@linkoping.se",
@@ -23396,6 +23237,13 @@
         "email": "frida.ekman@utb.linkoping.se",
         "telephone": null,
         "contact_type": "Enhetschef"
+      },
+      {
+        "name": "Per Magnusson",
+        "description": null,
+        "email": "per.o.magnusson@linkoping.se",
+        "telephone": "+4613205332",
+        "contact_type": "Facklig företrädare SSR"
       }
     ],
     "publication_date": "2026-12-17T15:58:55",
@@ -24581,18 +24429,18 @@
     },
     "application_contacts": [
       {
-        "name": "Per Magnusson",
-        "description": null,
-        "email": "per.o.magnusson@linkoping.se",
-        "telephone": "+4613205332",
-        "contact_type": "Facklig företrädare SSR"
-      },
-      {
         "name": "Linn Johansson",
         "description": null,
         "email": "linn.johansson@linkoping.se",
         "telephone": "+4613262562",
         "contact_type": "Enhetschef"
+      },
+      {
+        "name": "Per Magnusson",
+        "description": null,
+        "email": "per.o.magnusson@linkoping.se",
+        "telephone": "+4613205332",
+        "contact_type": "Facklig företrädare SSR"
       }
     ],
     "publication_date": "2026-12-17T11:41:17",
@@ -26873,18 +26721,18 @@
     },
     "application_contacts": [
       {
-        "name": "Pernilla Melkersson",
-        "description": null,
-        "email": "pernilla.melkersson@lfv.se",
-        "telephone": null,
-        "contact_type": "HRBP Rekrytering"
-      },
-      {
         "name": "Christina Johansson",
         "description": null,
         "email": "christina.johansson@lfv.se",
         "telephone": "+46708268377",
         "contact_type": "Gruppchef COM NÄT"
+      },
+      {
+        "name": "Pernilla Melkersson",
+        "description": null,
+        "email": "pernilla.melkersson@lfv.se",
+        "telephone": null,
+        "contact_type": "HRBP Rekrytering"
       }
     ],
     "publication_date": "2026-12-16T10:55:10",
@@ -29571,13 +29419,6 @@
     },
     "application_contacts": [
       {
-        "name": "Robert Widell",
-        "description": null,
-        "email": "robert.widell@holmen.com",
-        "telephone": null,
-        "contact_type": "HR-Business Partner"
-      },
-      {
         "name": "Julia Ehrnberg",
         "description": null,
         "email": "julia.ehrnberg@holmen.com",
@@ -29585,18 +29426,25 @@
         "contact_type": "Sektionschef Underhåll Utveckling"
       },
       {
-        "name": "Mathias Bohman",
-        "description": null,
-        "email": "mathias.bohman@holmen.com",
-        "telephone": "+46730656686",
-        "contact_type": "Ordförande Sveriges Ingenjörer"
-      },
-      {
         "name": "Rikard Bartolic",
         "description": null,
         "email": "rikard.bartolic@holmen.com",
         "telephone": "+4611236577",
         "contact_type": "Unionen"
+      },
+      {
+        "name": "Robert Widell",
+        "description": null,
+        "email": "robert.widell@holmen.com",
+        "telephone": null,
+        "contact_type": "HR-Business Partner"
+      },
+      {
+        "name": "Mathias Bohman",
+        "description": null,
+        "email": "mathias.bohman@holmen.com",
+        "telephone": "+46730656686",
+        "contact_type": "Ordförande Sveriges Ingenjörer"
       }
     ],
     "publication_date": "2026-12-14T11:00:45",
@@ -31702,157 +31550,6 @@
   },
   {
     "relevance": 1,
-    "id": "31839043",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31839043",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/5566066048/logotyper/logo.png",
-    "headline": "Industrial Cyber Security Expert",
-    "application_deadline": "2026-12-31T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "A Snapshot of Your Day\nAs an Industrial Cybersecurity Expert for Manufacturing, you will play a key role in strengthening and maintaining the cybersecurity posture of our manufacturing sites. You will be part of Digital Manufacturing & Operations Nordics (DMO NOR) and work in close collaboration with the business, manufacturing and production. You will translate cybersecurity requirements into practical, risk-based solutions that support safe, resilient and efficient production.\nYour work will range from strategic coordination and cybersecurity governance to operational support for production systems, machine investments, suppliers, vulnerabilities and incidents. You will contribute during the architecture and design phases of production equipment, systems and solutions, and support the implementation of cybersecurity controls aligned with ISO 27001, IEC 62443 and applicable business continuity requirements.\nHow You’ll Make an Impact\nWork together with the business to identify, prioritize and implement cybersecurity requirements based on operational needs, production risks and business impact.\nParticipate in the architecture, design and lifecycle management of production equipment, systems and solutions to ensure cybersecurity is addressed from an early stage.\nSupport machine investments and manufacturing projects by reviewing technical specifications, project checklists and supplier requirements, ensuring relevant OT cybersecurity requirements are included.\nSupport the qualification and selection of cyber-secure suppliers, and collaborate with the business, procurement and project teams in third-party risk management activities.\nSupport vulnerability management, system hardening and incident handling for manufacturing IT and OT environments.\nContribute to business continuity, disaster recovery and operational resilience, including business impact analyses, recovery planning, backup strategies and cyber exercises.\nInitiate and coordinate risk assessments for factory-relevant OT equipment and support the business when production systems, networks or critical services are changed, maintained or upgraded.\nCoordinate local cybersecurity communication, awareness and training activities with the business, including information for manufacturing personnel, trainees and cybersecurity ambassadors.\nAct as a bridge between the business, manufacturing and IT by translating technical cybersecurity requirements into practical processes, documentation and ways of working.\nParticipate in relevant local, regional and global industrial cybersecurity communities to share information, harmonize ways of working and bring relevant knowledge back to the business.\nSupport IT/OT segregation, secure machine connectivity, authorization concepts and other strategic OT cybersecurity initiatives in collaboration with business and technical stakeholders.\n\n \nWhat You Bring\nStrong knowledge of manufacturing infrastructure and practical experience with IT and OT security technologies, architectures and concepts.\nExperience in industrial cybersecurity, including vulnerability management, incident handling, system hardening and network security.\nKnowledge of risk-based cybersecurity methods, including threat and risk assessments for production systems and OT equipment.\nGood understanding of international and national cybersecurity standards and regulations, particularly ISO 27001 and IEC 62443.\nExperience applying cybersecurity requirements during the design, procurement, implementation and lifecycle management of production equipment and systems.\nUnderstanding of business continuity, disaster recovery, backup management and resilience requirements in a manufacturing environment.\nAbility to translate technical risks and regulatory requirements into clear, relevant and practical actions for the business.\nStrong communication and stakeholder-management skills, with the ability to collaborate across manufacturing, engineering, production, IT, OT, procurement, suppliers and management.\nA structured, pragmatic and service-oriented approach, combined with the ability to balance cybersecurity requirements with production availability and business priorities.\nProfessional proficiency in English. Swedish language skills are considered an advantage for local communication, training and coordination.\n\nAbout the Team\nYou will be part of DMO NOR and collaborate closely with the business and relevant manufacturing functions. The role supports cybersecurity both operationally and strategically for all sites where DMO NOR is responsible for the IT/OT delivery, ensuring that cybersecurity initiatives are anchored in actual production needs and business priorities.\nYou will also collaborate with other Industrial Cybersecurity Experts and relevant cybersecurity communities to develop common processes, exchange experience and address shared challenges across manufacturing environments.\nOur Gas Services division offers Low-emission power generation through service and decarbonization. Zero or low emission power generation and all gas turbines under one roof, steam turbines and generators. Decarbonization opportunities through service offerings, modernization, and digitalization of the fleet.\nWe can offer you employment benefits such as: reduction of working hours, advance vacation, health care allowance and an eventual possibility to a flexible working place.\nWho is Omterra?\nAt Omterra, we are more than just an energy technology company. With ~100,000 dedicated employees in more than 90 countries, we develop the energy systems of the future, ensuring that the growing energy demand of the global community is met reliably and sustainably. The technologies created in our research departments and factories drive the energy transition and provide the base for one sixth of the world's electricity generation. \nOur global team is committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. We uphold a 150-year legacy of innovation that encourages our search for people who will support",
-      "text_formatted": "<p ><strong>A Snapshot of Your Day</strong></p><p ><strong>As an Industrial Cybersecurity Expert for Manufacturing, </strong>you will play a key role in strengthening and maintaining the cybersecurity posture of our manufacturing sites. You will be part of Digital Manufacturing & Operations Nordics (DMO NOR) and work in close collaboration with the business, manufacturing and production. You will translate cybersecurity requirements into practical, risk-based solutions that support safe, resilient and efficient production.</p><p >Your work will range from strategic coordination and cybersecurity governance to operational support for production systems, machine investments, suppliers, vulnerabilities and incidents. You will contribute during the architecture and design phases of production equipment, systems and solutions, and support the implementation of cybersecurity controls aligned with ISO 27001, IEC 62443 and applicable business continuity requirements.</p><p ><strong>How You’ll Make an Impact</strong></p><ul ><li>Work together with the business to identify, prioritize and implement cybersecurity requirements based on operational needs, production risks and business impact.</li><li>Participate in the architecture, design and lifecycle management of production equipment, systems and solutions to ensure cybersecurity is addressed from an early stage.</li><li>Support machine investments and manufacturing projects by reviewing technical specifications, project checklists and supplier requirements, ensuring relevant OT cybersecurity requirements are included.</li><li>Support the qualification and selection of cyber-secure suppliers, and collaborate with the business, procurement and project teams in third-party risk management activities.</li><li>Support vulnerability management, system hardening and incident handling for manufacturing IT and OT environments.</li><li>Contribute to business continuity, disaster recovery and operational resilience, including business impact analyses, recovery planning, backup strategies and cyber exercises.</li><li>Initiate and coordinate risk assessments for factory-relevant OT equipment and support the business when production systems, networks or critical services are changed, maintained or upgraded.</li><li>Coordinate local cybersecurity communication, awareness and training activities with the business, including information for manufacturing personnel, trainees and cybersecurity ambassadors.</li><li>Act as a bridge between the business, manufacturing and IT by translating technical cybersecurity requirements into practical processes, documentation and ways of working.</li><li>Participate in relevant local, regional and global industrial cybersecurity communities to share information, harmonize ways of working and bring relevant knowledge back to the business.</li><li>Support IT/OT segregation, secure machine connectivity, authorization concepts and other strategic OT cybersecurity initiatives in collaboration with business and technical stakeholders.</li></ul><p > </p><p ><strong>What You Bring</strong></p><ul ><li>Strong knowledge of manufacturing infrastructure and practical experience with IT and OT security technologies, architectures and concepts.</li><li>Experience in industrial cybersecurity, including vulnerability management, incident handling, system hardening and network security.</li><li>Knowledge of risk-based cybersecurity methods, including threat and risk assessments for production systems and OT equipment.</li><li>Good understanding of international and national cybersecurity standards and regulations, particularly ISO 27001 and IEC 62443.</li><li>Experience applying cybersecurity requirements during the design, procurement, implementation and lifecycle management of production equipment and systems.</li><li>Understanding of business continuity, disaster recovery, backup management and resilience requirements in a manufacturing environment.</li><li>Ability to translate technical risks and regulatory requirements into clear, relevant and practical actions for the business.</li><li>Strong communication and stakeholder-management skills, with the ability to collaborate across manufacturing, engineering, production, IT, OT, procurement, suppliers and management.</li><li>A structured, pragmatic and service-oriented approach, combined with the ability to balance cybersecurity requirements with production availability and business priorities.</li><li>Professional proficiency in English. Swedish language skills are considered an advantage for local communication, training and coordination.</li></ul><p ><strong>About the Team</strong></p><p >You will be part of DMO NOR and collaborate closely with the business and relevant manufacturing functions. The role supports cybersecurity both operationally and strategically for all sites where DMO NOR is responsible for the IT/OT delivery, ensuring that cybersecurity initiatives are anchored in actual production needs and business priorities.</p><p >You will also collaborate with other Industrial Cybersecurity Experts and relevant cybersecurity communities to develop common processes, exchange experience and address shared challenges across manufacturing environments.</p><p >Our <strong>Gas Services division</strong> offers Low-emission power generation through service and decarbonization. Zero or low emission power generation and all gas turbines under one roof, steam turbines and generators. Decarbonization opportunities through service offerings, modernization, and digitalization of the fleet.</p><p >We can offer you employment benefits such as: reduction of working hours, advance vacation, health care allowance and an eventual possibility to a flexible working place.</p><p ><strong>Who is Omterra?</strong></p><p >At Omterra, we are more than just an energy technology company. With ~100,000 dedicated employees in more than 90 countries, we develop the energy systems of the future, ensuring that the growing energy demand of the global community is met reliably and sustainably. The technologies created in our research departments and factories drive the energy transition and provide the base for one sixth of the world's electricity generation. </p><p >Our global team is committed to making sustainable, reliable, and affordable energy a reality by pushing the boundaries of what is possible. We uphold a 150-year legacy of innovation that encourages our search for people who will support",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "5566066048",
-      "name": "Omterra AB",
-      "workplace": "Finspaang"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "308471",
-      "email": null,
-      "via_af": false,
-      "url": "https://ars2.equest.com/?response_id=eebbeff65bcfc5ebb9a89164078ca1b1",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "VegM_wQc_A2T",
-      "label": "IT-säkerhetschef",
-      "legacy_ams_taxonomy_id": "2717"
-    },
-    "occupation_group": {
-      "concept_id": "BAeH_eg8_T2d",
-      "label": "IT-säkerhetsspecialister",
-      "legacy_ams_taxonomy_id": "2516"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Finspång",
-      "municipality_code": "0562",
-      "municipality_concept_id": "dMFe_J6W_iJv",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "61283",
-      "city": "Finspaang",
-      "coordinates": [
-        16.1971381,
-        58.5981079
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Finspång",
-        "municipality_code": "0562",
-        "municipality_concept_id": "dMFe_J6W_iJv",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "61283",
-        "city": "Finspaang",
-        "coordinates": [
-          16.1971381,
-          58.5981079
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [
-        {
-          "weight": 10,
-          "concept_id": "VegM_wQc_A2T",
-          "label": "IT-säkerhetschef",
-          "legacy_ams_taxonomy_id": "2717"
-        }
-      ],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-12-10T19:56:22",
-    "last_publication_date": "2026-12-31T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796928982031
-  },
-  {
-    "relevance": 1,
     "id": "31838555",
     "external_id": null,
     "original_id": null,
@@ -32588,13 +32285,6 @@
     },
     "application_contacts": [
       {
-        "name": "Olof Carlstein (SEKO)",
-        "description": null,
-        "email": "Olof.Carlstein@Kriminalvarden.se",
-        "telephone": "077-2280800",
-        "contact_type": null
-      },
-      {
         "name": "Ida Franzén",
         "description": null,
         "email": "ida.franzen@kriminalvarden.se",
@@ -32612,6 +32302,13 @@
         "name": "Nilla Mölk (OFR/ST)",
         "description": null,
         "email": "Nilla.Molk@kriminalvarden.se",
+        "telephone": "077-2280800",
+        "contact_type": null
+      },
+      {
+        "name": "Olof Carlstein (SEKO)",
+        "description": null,
+        "email": "Olof.Carlstein@Kriminalvarden.se",
         "telephone": "077-2280800",
         "contact_type": null
       }
@@ -35033,308 +34730,6 @@
   },
   {
     "relevance": 1,
-    "id": "31823949",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31823949",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2021000076/logotyper/logo.png",
-    "headline": "Teknisk testare till efterlysningssystem i Norrköping",
-    "application_deadline": "2026-12-31T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "Arbetsplatsbeskrivning\nInom Polismyndighetens IT-avdelning utvecklar vi system som är avgörande för både nationell och internationell brottsförebyggande verksamhet.\nNu söker vi en teknisk testare till gruppen Efterlysningssystem i Norrköping. Du hör till ett stabilt team och kommer att arbeta i en agil miljö präglad av nyutveckling kombinerad med livscykelhantering av en mogen produkt.\nÄr du redo för en större uppgift? Vi söker nu en teknisk testare till It-avdelningen i Norrköping. Genom ditt arbete är du med och bidrar till ett säkrare samhälle!\nIT-avdelningen består för närvarande av ca 1500 anställda som ansvarar för all IT som används av myndighetens 42 000 anställda. Vårt kontor är beläget nära resecentrum i Norrköping och det finns möjlighet att arbeta hemifrån 2 dagar i veckan.\nHos oss kommer du tillsammans med engagerade och trevliga kollegor utvecklas och få erfarenheter för livet, samtidigt som ditt arbete bidrar till att öka tryggheten och minska brottsligheten i Sverige.\nArbetsbeskrivning\nDu kommer att jobba i ett positivt och engagerat team som hugger i där det behövs. Teamet jobbar med system för efterlysningar och har stort mandat i att utveckla produkten. Löpande utvecklas nya features utifrån verksamhetens önskemål och teamet ser till att hålla den tekniska skulden nere.\n\n\nSom teknisk testare hör du till utvecklingsteamet och har ansvar för testautomatisering. Du kommer även arbeta med att ta fram testscenarion och manuella tester. Det förekommer ibland tester tillsammans med andra myndigheter och även tester av internationell karaktär. Närheten till verksamheten är viktig för oss och så får vi god förståelse för hur polisen arbetar och vilka behov som finns. Du kommer därför erbjudas möjlighet till studiebesök och verksamhetspraktik i den operativa polisverksamheten.\n\n\nSom anställd på Norrköpingskontoret får du både fördelarna av att arbeta på ett litet och familjärt kontor där alla kan påverka samtidigt som du är viktig del av en av Sveriges största och mest spännande myndigheter.\nKvalifikationer\nDetta är en möjlighet för dig som har: \n- Relevant akademisk utbildning inom testning, testledning och testautomatisering. Alternativt att du   har motsvarande förvärvad erfarenhet (som Polismyndigheten bedömer som likvärdig) \n- Minst 2 års erfarenhet inom teknisk testning\n- Erfarenhet av testautomatisering, gärna Cypress\n- God förmåga att uttrycka dig i tal och skrift på svenska och engelska\n- Svenskt medborgarskap\nVi ser det som meriterande om du också:\n-Har erfarenhet av framtagande av testplaner och testdata\n-Har använt Al inom testutveckling\n-Har använt Cucumber eller liknande verktyg\n-Har erfarenhet av JIRA eller motsvarande verktyg för agil utveckling\n-Arbetat med att utveckla tester mellan olika myndigheter\n-Har erfarenhet av rollen som Scrum master\nPersonliga egenskaper\nVi söker dig som har en personlig drivkraft och är orädd för att ta dig an komplexa arbetsuppgifter. Det är viktigt för oss att du är en lagspelare som har lätt för att samarbeta och att du är kommunikativ eftersom vi jobbar mot gemensamma mål. Du är tekniskt skicklig, prestigelös, analytisk och har god problemlösningsförmåga.\nHos oss bidrar du till en kultur präglad av öppet samarbete och kunskapsdelning, där vi ständigt strävar efter att förbättra våra system och processer. Som person är du en naturlig lagspelare som samtidigt tar egna initiativ och har förmågan att arbeta självständigt när situationen kräver det.\n\n\nSök mer info kring rollen samt hur du ansöker på: https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/business-analyst-inom-krav-och-test-till-efterlysningssystem-i-norrkoping/",
-      "text_formatted": "<p><strong>Arbetsplatsbeskrivning</strong></p><p>Inom Polismyndighetens IT-avdelning utvecklar vi system som är avgörande för både nationell och internationell brottsförebyggande verksamhet.</p><p>Nu söker vi en teknisk testare till gruppen Efterlysningssystem i Norrköping. Du hör till ett stabilt team och kommer att arbeta i en agil miljö präglad av nyutveckling kombinerad med livscykelhantering av en mogen produkt.</p><p>Är du redo för en större uppgift? Vi söker nu en teknisk testare till It-avdelningen i Norrköping. Genom ditt arbete är du med och bidrar till ett säkrare samhälle!</p><p>IT-avdelningen består för närvarande av ca 1500 anställda som ansvarar för all IT som används av myndighetens 42 000 anställda. Vårt kontor är beläget nära resecentrum i Norrköping och det finns möjlighet att arbeta hemifrån 2 dagar i veckan.</p><p>Hos oss kommer du tillsammans med engagerade och trevliga kollegor utvecklas och få erfarenheter för livet, samtidigt som ditt arbete bidrar till att öka tryggheten och minska brottsligheten i Sverige.</p><p><strong>Arbetsbeskrivning</strong></p><p>Du kommer att jobba i ett positivt och engagerat team som hugger i där det behövs. Teamet jobbar med system för efterlysningar och har stort mandat i att utveckla produkten. Löpande utvecklas nya features utifrån verksamhetens önskemål och teamet ser till att hålla den tekniska skulden nere.</p><p><br></p><p>Som teknisk testare hör du till utvecklingsteamet och har ansvar för testautomatisering. Du kommer även arbeta med att ta fram testscenarion och manuella tester. Det förekommer ibland tester tillsammans med andra myndigheter och även tester av internationell karaktär. Närheten till verksamheten är viktig för oss och så får vi god förståelse för hur polisen arbetar och vilka behov som finns. Du kommer därför erbjudas möjlighet till studiebesök och verksamhetspraktik i den operativa polisverksamheten.</p><p><br></p><p>Som anställd på Norrköpingskontoret får du både fördelarna av att arbeta på ett litet och familjärt kontor där alla kan påverka samtidigt som du är viktig del av en av Sveriges största och mest spännande myndigheter.</p><p><strong>Kvalifikationer</strong></p><p><em>Detta är en möjlighet för dig som har: </em></p><p>- Relevant akademisk utbildning inom testning, testledning och testautomatisering. Alternativt att du   har motsvarande förvärvad erfarenhet (som Polismyndigheten bedömer som likvärdig) </p><p>- Minst 2 års erfarenhet inom teknisk testning</p><p>- Erfarenhet av testautomatisering, gärna Cypress</p><p>- God förmåga att uttrycka dig i tal och skrift på svenska och engelska</p><p>- Svenskt medborgarskap</p><p><em>Vi ser det som meriterande om du också:</em></p><p>-Har erfarenhet av framtagande av testplaner och testdata</p><p>-Har använt Al inom testutveckling</p><p>-Har använt Cucumber eller liknande verktyg</p><p>-Har erfarenhet av JIRA eller motsvarande verktyg för agil utveckling</p><p>-Arbetat med att utveckla tester mellan olika myndigheter</p><p>-Har erfarenhet av rollen som Scrum master</p><p><strong>Personliga egenskaper</strong></p><p>Vi söker dig som har en personlig drivkraft och är orädd för att ta dig an komplexa arbetsuppgifter. Det är viktigt för oss att du är en lagspelare som har lätt för att samarbeta och att du är kommunikativ eftersom vi jobbar mot gemensamma mål. Du är tekniskt skicklig, prestigelös, analytisk och har god problemlösningsförmåga.</p><p>Hos oss bidrar du till en kultur präglad av öppet samarbete och kunskapsdelning, där vi ständigt strävar efter att förbättra våra system och processer. Som person är du en naturlig lagspelare som samtidigt tar egna initiativ och har förmågan att arbeta självständigt när situationen kräver det.</p><p><br></p><p><em>Sök mer info kring rollen samt hur du ansöker på:</em> https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/business-analyst-inom-krav-och-test-till-efterlysningssystem-i-norrkoping/</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "kpPX_CNN_gDU",
-      "label": "Tillsvidareanställning (inkl. eventuell provanställning)",
-      "legacy_ams_taxonomy_id": null
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "2021000076",
-      "name": "Polismyndigheten",
-      "workplace": "Polismyndigheten - Norrköping - Idro"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/teknisk-testare-till-efterlysningssystem-i-norrkoping/",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "843H_Mp1_EVL",
-      "label": "Mjukvarutestare",
-      "legacy_ams_taxonomy_id": "7752"
-    },
-    "occupation_group": {
-      "concept_id": "D9SL_mtn_vGM",
-      "label": "Systemtestare och testledare",
-      "legacy_ams_taxonomy_id": "2514"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "Vbpe_rGe_vCW",
-      "label": "Hybridarbete"
-    },
-    "workplace_address": {
-      "municipality": "Norrköping",
-      "municipality_code": "0581",
-      "municipality_concept_id": "SYty_Yho_JAF",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": null,
-      "city": null,
-      "coordinates": [
-        null,
-        null
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Norrköping",
-        "municipality_code": "0581",
-        "municipality_concept_id": "SYty_Yho_JAF",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": null,
-        "city": null,
-        "coordinates": [
-          null,
-          null
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [
-        {
-          "weight": 10,
-          "concept_id": "843H_Mp1_EVL",
-          "label": "Mjukvarutestare",
-          "legacy_ams_taxonomy_id": "7752"
-        }
-      ],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-12-07T15:38:15",
-    "last_publication_date": "2026-12-31T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_ANNONSERA",
-    "timestamp": 1796654295657
-  },
-  {
-    "relevance": 1,
-    "id": "31823849",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31823849",
-    "logo_url": "https://arbetsformedlingen.se/rest/employer-logo-api/api/v1/organisation/2021000076/logotyper/logo.png",
-    "headline": "Business analyst inom krav och test till efterlysningssystem i Norrköping",
-    "application_deadline": "2026-12-31T23:59:59",
-    "number_of_vacancies": 2,
-    "description": {
-      "text": "Inom Polismyndighetens IT-avdelning utvecklar vi system som är avgörande för både nationell och internationell brottsförebyggande verksamhet.\nNu söker vi en kombinerad kravanalytiker och testare (business analyst) till gruppen Efterlysningssystem i Norrköping. I denna roll jobbar du nära verksamheten med deras önskemål, och säkerställer i testfasen att den lösning de kravställt mot utvecklingsteamet fungerar som tänkt.\nDu hör till ett stabilt team och kommer att arbeta i en agil miljö präglad av nyutveckling kombinerad med livscykelhantering av en mogen produkt.\nÄr du redo för en större uppgift?\nVi söker nu en Business analyst (kravanalytiker/testare) till It-avdelningen i Norrköping. Genom ditt arbete är du med och bidrar till ett säkrare samhälle!\nIT-avdelningen består för närvarande av ca 1500 anställda som ansvarar för all IT som används av myndighetens 42 000 anställda. Vårt kontor är beläget nära resecentrum i Norrköping och det finns möjlighet att arbeta hemifrån 2 dagar i veckan.\nHos oss kommer du tillsammans med engagerade och trevliga kollegor utvecklas och få erfarenheter för livet, samtidigt som ditt arbete bidrar till att öka tryggheten och minska brottsligheten i Sverige.\nArbetsbeskrivning\nDu kommer att jobba i ett positivt och engagerat team som hugger i där det behövs. Teamet jobbar med system för efterlysningar och har stort mandat i att utveckla produkten. Löpande utvecklas nya features utifrån verksamhetens önskemål och teamet ser till att hålla den tekniska skulden nere.\nSom business analyst (kravanalytiker/testare) hör du till utvecklingsteamet. Vi arbetar så agilt som möjligt vilket ger stora möjligheter för alla i teamet att vara med och påverka arbetssätt och hur det vardagliga arbetet går till. Närheten till verksamheten är viktig för oss och så får vi god förståelse för hur polisen arbetar och vilka behov som finns. Du kommer därför erbjudas möjlighet till verksamhetsbesök i den operativa polisverksamheten.\nSom anställd på Norrköpingskontoret får du både fördelarna av att arbeta på ett litet och familjärt kontor där alla kan påverka samtidigt som du är viktig del av en av Sveriges största och mest spännande myndigheter.\nKvalifikationer\nDetta är en möjlighet för dig som har:\n- Relevant akademisk utbildning inom It, alternativt annan relevant utbildning eller erfarenhet som arbetsgivaren bedömer likvärdig. \n- Arbetat med manuell testning- minst 2 års erf av manuell testning\n- Erfarenhet och vana av att leda workshops, för behovsinsamling och kravarbete\n- God förmåga att uttrycka dig i tal och skrift på svenska och engelska\n- Svenskt medborgarskap\nVi ser det som meriterande om du också:\n- Har använt Al inom testutveckling\n- Flerårig erfarenhet av arbete som kravanalytiker, gärna i komplexa miljöer med många olika kravställare inom IT\n- Har erfarenhet som systemutvecklare, lösningsarkitekt, teknisk testare eller liknande roll\n- Har erfarenhet av informationsmodellering och analys av verksamhetsprocesser\n- Har erfarenhet av JIRA eller motsvarande verktyg för agil utveckling\n- Arbetat med att utveckla tester mellan olika myndigheter\n- Har erfarenhet av att skriva user-stories och acceptanskriterier\n- Har erfarenhet av rollen som Scrum master\nPersonliga egenskaper\nVi söker dig som har en personlig drivkraft och är orädd för att ta dig an komplexa arbetsuppgifter. Det är viktigt för oss att du är en lagspelare som har lätt för att samarbeta och att du är kommunikativ eftersom vi jobbar agilt mot gemensamma mål. Det är en fördel om du har lätt för att förstå teknik, att du är prestigelös, analytisk och har god problemlösningsförmåga.\nHos oss bidrar du till en kultur präglad av öppet samarbete och kunskapsdelning, där vi ständigt strävar efter att förbättra våra system och processer. Som person är du en naturlig lagspelare som samtidigt tar egna initiativ och har förmågan att arbeta självständigt när situationen kräver det.\nSök mer info kring rollen samt hur du ansöker på: https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/business-analyst-inom-krav-och-test-till-efterlysningssystem-i-norrkoping/",
-      "text_formatted": "<p>Inom Polismyndighetens IT-avdelning utvecklar vi system som är avgörande för både nationell och internationell brottsförebyggande verksamhet.</p><p>Nu söker vi en kombinerad kravanalytiker och testare (business analyst) till gruppen Efterlysningssystem i Norrköping. I denna roll jobbar du nära verksamheten med deras önskemål, och säkerställer i testfasen att den lösning de kravställt mot utvecklingsteamet fungerar som tänkt.</p><p>Du hör till ett stabilt team och kommer att arbeta i en agil miljö präglad av nyutveckling kombinerad med livscykelhantering av en mogen produkt.</p><p><em>Är du redo för en större uppgift?</em></p><p>Vi söker nu en Business analyst (kravanalytiker/testare) till It-avdelningen i Norrköping. Genom ditt arbete är du med och bidrar till ett säkrare samhälle!</p><p>IT-avdelningen består för närvarande av ca 1500 anställda som ansvarar för all IT som används av myndighetens 42 000 anställda. Vårt kontor är beläget nära resecentrum i Norrköping och det finns möjlighet att arbeta hemifrån 2 dagar i veckan.</p><p>Hos oss kommer du tillsammans med engagerade och trevliga kollegor utvecklas och få erfarenheter för livet, samtidigt som ditt arbete bidrar till att öka tryggheten och minska brottsligheten i Sverige.</p><p><strong>Arbetsbeskrivning</strong></p><p>Du kommer att jobba i ett positivt och engagerat team som hugger i där det behövs. Teamet jobbar med system för efterlysningar och har stort mandat i att utveckla produkten. Löpande utvecklas nya features utifrån verksamhetens önskemål och teamet ser till att hålla den tekniska skulden nere.</p><p>Som business analyst (kravanalytiker/testare) hör du till utvecklingsteamet. Vi arbetar så agilt som möjligt vilket ger stora möjligheter för alla i teamet att vara med och påverka arbetssätt och hur det vardagliga arbetet går till. Närheten till verksamheten är viktig för oss och så får vi god förståelse för hur polisen arbetar och vilka behov som finns. Du kommer därför erbjudas möjlighet till verksamhetsbesök i den operativa polisverksamheten.</p><p>Som anställd på Norrköpingskontoret får du både fördelarna av att arbeta på ett litet och familjärt kontor där alla kan påverka samtidigt som du är viktig del av en av Sveriges största och mest spännande myndigheter.</p><p><strong>Kvalifikationer</strong></p><p><em>Detta är en möjlighet för dig som har:</em></p><p>- Relevant akademisk utbildning inom It, alternativt annan relevant utbildning eller erfarenhet som arbetsgivaren bedömer likvärdig. </p><p>- Arbetat med manuell testning- minst 2 års erf av manuell testning</p><p>- Erfarenhet och vana av att leda workshops, för behovsinsamling och kravarbete</p><p>- God förmåga att uttrycka dig i tal och skrift på svenska och engelska</p><p>- Svenskt medborgarskap</p><p><em>Vi ser det som meriterande om du också:</em></p><p>- Har använt Al inom testutveckling</p><p>- Flerårig erfarenhet av arbete som kravanalytiker, gärna i komplexa miljöer med många olika kravställare inom IT</p><p>- Har erfarenhet som systemutvecklare, lösningsarkitekt, teknisk testare eller liknande roll</p><p>- Har erfarenhet av informationsmodellering och analys av verksamhetsprocesser</p><p>- Har erfarenhet av JIRA eller motsvarande verktyg för agil utveckling</p><p>- Arbetat med att utveckla tester mellan olika myndigheter</p><p>- Har erfarenhet av att skriva user-stories och acceptanskriterier</p><p>- Har erfarenhet av rollen som Scrum master</p><p><strong>Personliga egenskaper</strong></p><p>Vi söker dig som har en personlig drivkraft och är orädd för att ta dig an komplexa arbetsuppgifter. Det är viktigt för oss att du är en lagspelare som har lätt för att samarbeta och att du är kommunikativ eftersom vi jobbar agilt mot gemensamma mål. Det är en fördel om du har lätt för att förstå teknik, att du är prestigelös, analytisk och har god problemlösningsförmåga.</p><p>Hos oss bidrar du till en kultur präglad av öppet samarbete och kunskapsdelning, där vi ständigt strävar efter att förbättra våra system och processer. Som person är du en naturlig lagspelare som samtidigt tar egna initiativ och har förmågan att arbeta självständigt när situationen kräver det.</p><p>Sök mer info kring rollen samt hur du ansöker på: https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/business-analyst-inom-krav-och-test-till-efterlysningssystem-i-norrkoping/</p><p><br></p><p><br></p><p><br></p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "kpPX_CNN_gDU",
-      "label": "Tillsvidareanställning (inkl. eventuell provanställning)",
-      "legacy_ams_taxonomy_id": null
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "a7uU_j21_mkL",
-      "label": "Tills vidare",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": null,
-      "organization_number": "2021000076",
-      "name": "Polismyndigheten",
-      "workplace": "Polismyndigheten - Norrköping - Idro"
-    },
-    "application_details": {
-      "information": null,
-      "reference": null,
-      "email": null,
-      "via_af": false,
-      "url": "https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/december/business-analyst-inom-krav-och-test-till-efterlysningssystem-i-norrkoping/",
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "Gjz2_EJT_HGL",
-      "label": "Kravanalytiker",
-      "legacy_ams_taxonomy_id": "7621"
-    },
-    "occupation_group": {
-      "concept_id": "UXKZ_3zZ_ipB",
-      "label": "Systemanalytiker och IT-arkitekter m.fl.",
-      "legacy_ams_taxonomy_id": "2511"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "Vbpe_rGe_vCW",
-      "label": "Hybridarbete"
-    },
-    "workplace_address": {
-      "municipality": "Norrköping",
-      "municipality_code": "0581",
-      "municipality_concept_id": "SYty_Yho_JAF",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": "Korsgatan 2 ",
-      "postcode": "60363",
-      "city": "Norrköping",
-      "coordinates": [
-        16.165158129796033,
-        58.58141461796236
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Norrköping",
-        "municipality_code": "0581",
-        "municipality_concept_id": "SYty_Yho_JAF",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": "Korsgatan 2 ",
-        "postcode": "60363",
-        "city": "Norrköping",
-        "coordinates": [
-          16.165158129796033,
-          58.58141461796236
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [
-        {
-          "weight": 10,
-          "concept_id": "Gjz2_EJT_HGL",
-          "label": "Kravanalytiker",
-          "legacy_ams_taxonomy_id": "7621"
-        }
-      ],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [],
-    "publication_date": "2026-12-07T15:31:35",
-    "last_publication_date": "2026-12-31T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_ANNONSERA",
-    "timestamp": 1796653895661
-  },
-  {
-    "relevance": 1,
     "id": "31823327",
     "external_id": null,
     "original_id": null,
@@ -35759,11 +35154,11 @@
     },
     "application_contacts": [
       {
-        "name": "Jon Dybeck",
+        "name": "Andreas Johansson",
         "description": null,
-        "email": "jon.dybeck@liu.se",
-        "telephone": "+4613281194",
-        "contact_type": "Systemexpert"
+        "email": "andreas.a.johansson@liu.se",
+        "telephone": "+4613285778",
+        "contact_type": "Teknisk chef"
       },
       {
         "name": "Anna Jänis",
@@ -35780,11 +35175,11 @@
         "contact_type": "Systemexpert"
       },
       {
-        "name": "Andreas Johansson",
+        "name": "Jon Dybeck",
         "description": null,
-        "email": "andreas.a.johansson@liu.se",
-        "telephone": "+4613285778",
-        "contact_type": "Teknisk chef"
+        "email": "jon.dybeck@liu.se",
+        "telephone": "+4613281194",
+        "contact_type": "Systemexpert"
       }
     ],
     "publication_date": "2026-12-07T14:27:33",
@@ -36076,18 +35471,18 @@
     },
     "application_contacts": [
       {
-        "name": "Malin Moen",
-        "description": null,
-        "email": "malin.moen@linkoping.se",
-        "telephone": "+4613205548",
-        "contact_type": "Enhetschef"
-      },
-      {
         "name": "Viktor Olofsson",
         "description": null,
         "email": "Viktor.Olofsson@linkoping.se",
         "telephone": "+4613294761",
         "contact_type": "HR-Konsult"
+      },
+      {
+        "name": "Malin Moen",
+        "description": null,
+        "email": "malin.moen@linkoping.se",
+        "telephone": "+4613205548",
+        "contact_type": "Enhetschef"
       }
     ],
     "publication_date": "2026-12-07T13:48:47",
@@ -36711,11 +36106,11 @@
     },
     "application_contacts": [
       {
-        "name": "Joel Hedlund",
+        "name": "Nina Gennebäck",
         "description": null,
-        "email": "joel.hedlund@liu.se",
-        "telephone": "+4613282423",
-        "contact_type": "NAISS Data Science director"
+        "email": "nina.genneback@liu.se",
+        "telephone": null,
+        "contact_type": "Koordinator"
       },
       {
         "name": "Rossen Apostolov",
@@ -36725,11 +36120,11 @@
         "contact_type": "Director of the Swedish AI Factory"
       },
       {
-        "name": "Nina Gennebäck",
+        "name": "Joel Hedlund",
         "description": null,
-        "email": "nina.genneback@liu.se",
-        "telephone": null,
-        "contact_type": "Koordinator"
+        "email": "joel.hedlund@liu.se",
+        "telephone": "+4613282423",
+        "contact_type": "NAISS Data Science director"
       }
     ],
     "publication_date": "2026-12-04T17:35:52",
@@ -37315,18 +36710,18 @@
     },
     "application_contacts": [
       {
-        "name": "Vision,   Peder Lund",
-        "description": null,
-        "email": "peder.lund@mjolby.se",
-        "telephone": "+46102346890",
-        "contact_type": null
-      },
-      {
         "name": "Marcus   Karlsson",
         "description": null,
         "email": "marcus.karlsson@mjolby.se",
         "telephone": null,
         "contact_type": "IT-driftchef"
+      },
+      {
+        "name": "Vision,   Peder Lund",
+        "description": null,
+        "email": "peder.lund@mjolby.se",
+        "telephone": "+46102346890",
+        "contact_type": null
       }
     ],
     "publication_date": "2026-12-04T01:35:14",
@@ -37770,18 +37165,18 @@
     },
     "application_contacts": [
       {
-        "name": "Karin Rådholm",
-        "description": null,
-        "email": "karin.radholm@liu.se",
-        "telephone": "+4613281756",
-        "contact_type": "Biträdande professor"
-      },
-      {
         "name": "Fredrik Almquist",
         "description": null,
         "email": "fredrik.almquist@liu.se",
         "telephone": "+4613286904",
         "contact_type": "HR-partner"
+      },
+      {
+        "name": "Karin Rådholm",
+        "description": null,
+        "email": "karin.radholm@liu.se",
+        "telephone": "+4613281756",
+        "contact_type": "Biträdande professor"
       }
     ],
     "publication_date": "2026-12-03T10:37:29",
@@ -38856,310 +38251,6 @@
     "removed_date": null,
     "source_type": "VIA_ANNONSERA",
     "timestamp": 1796199660659
-  },
-  {
-    "relevance": 1,
-    "id": "31802690",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31802690",
-    "logo_url": null,
-    "headline": "Senior Teamledare / Scrum Master – Utvecklingssimulatorer",
-    "application_deadline": "2026-12-31T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "NDP AB söker nu en senior Teamledare / Scrum Master till ett uppdrag hos vår kund inom försvars- och flygindustrin i Linköping. Uppdraget startar 2027-02-01 och löper till 2027-12-31 med möjlighet till förlängning.\nArbetsuppgifter\nLeda och koordinera teamets dagliga arbete som Scrum Master.\nPlanera, följa upp och skapa förutsättningar för effektiva utvecklingsprocesser.\nSamordna arbetet och samarbetet med andra utvecklingsteam och intressenter.\nStötta och coacha teammedlemmar samt bidra till teamets långsiktiga utveckling.\nDelta aktivt i mjukvaruutveckling med C/C++ och/eller Python.\nArbeta med simulatorernas övergripande design, funktionalitet och integration.\nBidra till problemlösning och tekniska vägval i komplexa systemmiljöer.\nSamarbeta med andra utvecklingsprojekt för att säkerställa fungerande helhetslösningar.\nBidra till förbättringar av arbetssätt, metoder och tekniska lösningar.\n\nVi söker dig som har\nErfarenhet av att arbeta som Scrum Master, teamledare eller i en annan ledande roll. Ingenjörsutbildning eller motsvarande erfarenhet. Flera års erfarenhet av mjukvaruutveckling. Goda kunskaper i C/C++ och/eller Python. God förmåga att samarbeta och kommunicera med olika intressenter. Goda kunskaper i svenska och engelska, både i tal och skrift. Svenskt medborgarskap och godkänd säkerhetsprövning.\nMeriterande\nErfarenhet av integration, verifiering eller utveckling av komplexa tekniska system. Erfarenhet av simulatorutveckling eller systemsimulering. Intresse för och erfarenhet av metodutveckling och teamutveckling.\nÖvrigt\nUppdraget utförs på plats i Linköping. Uppdraget startar 2027-02-01 och löper till 2027-12-31 med möjlighet till förlängning. Säkerhetsprövning krävs.\nOBS: För att underlätta urvalet, skriv gärna i ansökan\nNuvarande ort där du bor, och om du kan pendla eller flytta\nAntal års relevant arbetserfarenhet\nTidigaste startdatum / uppsägningstid\n\nOm ditt CV\nArbetsgivare använder idag maskinavläsning som första urval. För att ge dig bästa möjliga chans kan NDP AB komma att anpassa och förtydliga ditt CV mot uppdraget – utifrån det du själv berättat för oss, vi lägger aldrig till något som inte stämmer. Genom att söka godkänner du att vi behandlar och bearbetar ditt CV för detta ändamål enligt dataskyddsförordningen (GDPR).\nSkicka CV och några rader om dig till info@ndpconsult.se. Vi går igenom ansökningar löpande.\nMed vänliga hälsningar\nMarcus Wannerfeldt\nNDP AB – rekrytering och konsulter inom teknik och industri\ninfo@ndpconsult.se · ndpconsult.se\nRef. 17419",
-      "text_formatted": "<p>NDP AB söker nu en senior Teamledare / Scrum Master till ett uppdrag hos vår kund inom försvars- och flygindustrin i Linköping. Uppdraget startar 2027-02-01 och löper till 2027-12-31 med möjlighet till förlängning.</p><p><strong>Arbetsuppgifter</strong></p><ul><li>Leda och koordinera teamets dagliga arbete som Scrum Master.</li><li>Planera, följa upp och skapa förutsättningar för effektiva utvecklingsprocesser.</li><li>Samordna arbetet och samarbetet med andra utvecklingsteam och intressenter.</li><li>Stötta och coacha teammedlemmar samt bidra till teamets långsiktiga utveckling.</li><li>Delta aktivt i mjukvaruutveckling med C/C++ och/eller Python.</li><li>Arbeta med simulatorernas övergripande design, funktionalitet och integration.</li><li>Bidra till problemlösning och tekniska vägval i komplexa systemmiljöer.</li><li>Samarbeta med andra utvecklingsprojekt för att säkerställa fungerande helhetslösningar.</li><li>Bidra till förbättringar av arbetssätt, metoder och tekniska lösningar.</li></ul><p><strong>Vi söker dig som har</strong></p><p>Erfarenhet av att arbeta som Scrum Master, teamledare eller i en annan ledande roll. Ingenjörsutbildning eller motsvarande erfarenhet. Flera års erfarenhet av mjukvaruutveckling. Goda kunskaper i C/C++ och/eller Python. God förmåga att samarbeta och kommunicera med olika intressenter. Goda kunskaper i svenska och engelska, både i tal och skrift. Svenskt medborgarskap och godkänd säkerhetsprövning.</p><p><strong>Meriterande</strong></p><p>Erfarenhet av integration, verifiering eller utveckling av komplexa tekniska system. Erfarenhet av simulatorutveckling eller systemsimulering. Intresse för och erfarenhet av metodutveckling och teamutveckling.</p><p><strong>Övrigt</strong></p><p>Uppdraget utförs på plats i Linköping. Uppdraget startar 2027-02-01 och löper till 2027-12-31 med möjlighet till förlängning. Säkerhetsprövning krävs.</p><p><strong>OBS: För att underlätta urvalet, skriv gärna i ansökan</strong></p><ul><li>Nuvarande ort där du bor, och om du kan pendla eller flytta</li><li>Antal års relevant arbetserfarenhet</li><li>Tidigaste startdatum / uppsägningstid</li></ul><p><strong>Om ditt CV</strong></p><p>Arbetsgivare använder idag maskinavläsning som första urval. För att ge dig bästa möjliga chans kan NDP AB komma att anpassa och förtydliga ditt CV mot uppdraget – utifrån det du själv berättat för oss, vi lägger aldrig till något som inte stämmer. Genom att söka godkänner du att vi behandlar och bearbetar ditt CV för detta ändamål enligt dataskyddsförordningen (GDPR).</p><p>Skicka CV och några rader om dig till info@ndpconsult.se. Vi går igenom ansökningar löpande.</p><p><strong>Med vänliga hälsningar</strong></p><p><strong>Marcus Wannerfeldt</strong></p><p><strong>NDP AB – rekrytering och konsulter inom teknik och industri</strong></p><p>info@ndpconsult.se · ndpconsult.se</p><p>Ref. 17419</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "qQUd_4qe_NDT",
-      "label": "6 månader eller längre",
-      "legacy_ams_taxonomy_id": "2"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "https://ndpconsult.se",
-      "organization_number": "5593594830",
-      "name": "NDP IT AB",
-      "workplace": "NDP AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "17419",
-      "email": "info@ndpconsult.se",
-      "via_af": false,
-      "url": null,
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "z5AM_ayf_WcL",
-      "label": "Projektledare, IT",
-      "legacy_ams_taxonomy_id": "5388"
-    },
-    "occupation_group": {
-      "concept_id": "DJh5_yyF_hEM",
-      "label": "Mjukvaru- och systemutvecklare m.fl.",
-      "legacy_ams_taxonomy_id": "2512"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "58224",
-      "city": "Linköping",
-      "coordinates": [
-        15.624061345947846,
-        58.41095864445481
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "58224",
-        "city": "Linköping",
-        "coordinates": [
-          15.624061345947846,
-          58.41095864445481
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Marcus Wannerfeldt",
-        "description": null,
-        "email": "info@ndpconsult.se",
-        "telephone": null,
-        "contact_type": null
-      }
-    ],
-    "publication_date": "2026-12-01T17:37:14",
-    "last_publication_date": "2026-12-31T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796143034079
-  },
-  {
-    "relevance": 1,
-    "id": "31802620",
-    "external_id": null,
-    "original_id": null,
-    "label": [],
-    "webpage_url": "https://arbetsformedlingen.se/platsbanken/annonser/31802620",
-    "logo_url": null,
-    "headline": "Linuxsystemadministratör till virtualiserad plattform för simulatorer",
-    "application_deadline": "2026-12-31T23:59:59",
-    "number_of_vacancies": 1,
-    "description": {
-      "text": "NDP AB söker nu en Linuxsystemadministratör till ett uppdrag hos vår kund inom försvarsindustrin i Linköping. Uppdraget startar efter godkänd registerkontroll på nivå RK2 och har ett långsiktigt behov.\nArbetsuppgifter\nDesigna, automatisera, driftsätta och vidareutveckla en virtualiserad plattform. Installera, konfigurera och förvalta Red Hat Enterprise Linux, RHEL. Automatisera och hantera konfiguration med Ansible. Drifta och utveckla virtualiserade miljöer baserade på QEMU/KVM. Arbeta med OpenShift och containerplattformar. Integrera Linux- och Windowsmiljöer, exempelvis genom Active Directory och fildelning. Felsöka och optimera prestanda samt hantera nätverk, brandväggar och SELinux. Utföra löpande förvaltning och utveckling i nära samarbete med utvecklingsteam och plattformsarkitekter.\nVi söker dig som har\nErfarenhet av Linuxadministration. Erfarenhet av automatisering, virtualisering och felsökning. Förmåga att samarbeta med utvecklingsteam och plattformsarkitekter. Fokus på stabilitet och säkerhet. Svenskt medborgarskap och godkänd registerkontroll på nivå RK2.\nMeriterande\nÖvrigt\nUppdraget är 100 procent på plats i Linköping utan undantag. Omfattningen är helst 100 procent men kan diskuteras. Långsiktigt behov.\nOBS: För att underlätta urvalet, skriv gärna i ansökan\nNuvarande ort där du bor, och om du kan pendla eller flytta\nAntal års relevant arbetserfarenhet\nTidigaste startdatum / uppsägningstid\n\nOm ditt CV\nArbetsgivare använder idag maskinavläsning som första urval. För att ge dig bästa möjliga chans kan NDP AB komma att anpassa och förtydliga ditt CV mot uppdraget – utifrån det du själv berättat för oss, vi lägger aldrig till något som inte stämmer. Genom att söka godkänner du att vi behandlar och bearbetar ditt CV för detta ändamål enligt dataskyddsförordningen (GDPR).\nSkicka CV och några rader om dig till info@ndpconsult.se. Vi går igenom ansökningar löpande.\nMed vänliga hälsningar\nMarcus Wannerfeldt\nNDP AB – rekrytering och konsulter inom teknik och industri\ninfo@ndpconsult.se · ndpconsult.se\nRef. 17438",
-      "text_formatted": "<p>NDP AB söker nu en Linuxsystemadministratör till ett uppdrag hos vår kund inom försvarsindustrin i Linköping. Uppdraget startar efter godkänd registerkontroll på nivå RK2 och har ett långsiktigt behov.</p><p><strong>Arbetsuppgifter</strong></p><p>Designa, automatisera, driftsätta och vidareutveckla en virtualiserad plattform. Installera, konfigurera och förvalta Red Hat Enterprise Linux, RHEL. Automatisera och hantera konfiguration med Ansible. Drifta och utveckla virtualiserade miljöer baserade på QEMU/KVM. Arbeta med OpenShift och containerplattformar. Integrera Linux- och Windowsmiljöer, exempelvis genom Active Directory och fildelning. Felsöka och optimera prestanda samt hantera nätverk, brandväggar och SELinux. Utföra löpande förvaltning och utveckling i nära samarbete med utvecklingsteam och plattformsarkitekter.</p><p><strong>Vi söker dig som har</strong></p><p>Erfarenhet av Linuxadministration. Erfarenhet av automatisering, virtualisering och felsökning. Förmåga att samarbeta med utvecklingsteam och plattformsarkitekter. Fokus på stabilitet och säkerhet. Svenskt medborgarskap och godkänd registerkontroll på nivå RK2.</p><p>Meriterande</p><p><strong>Övrigt</strong></p><p>Uppdraget är 100 procent på plats i Linköping utan undantag. Omfattningen är helst 100 procent men kan diskuteras. Långsiktigt behov.</p><p><strong>OBS: För att underlätta urvalet, skriv gärna i ansökan</strong></p><ul><li>Nuvarande ort där du bor, och om du kan pendla eller flytta</li><li>Antal års relevant arbetserfarenhet</li><li>Tidigaste startdatum / uppsägningstid</li></ul><p><strong>Om ditt CV</strong></p><p>Arbetsgivare använder idag maskinavläsning som första urval. För att ge dig bästa möjliga chans kan NDP AB komma att anpassa och förtydliga ditt CV mot uppdraget – utifrån det du själv berättat för oss, vi lägger aldrig till något som inte stämmer. Genom att söka godkänner du att vi behandlar och bearbetar ditt CV för detta ändamål enligt dataskyddsförordningen (GDPR).</p><p>Skicka CV och några rader om dig till info@ndpconsult.se. Vi går igenom ansökningar löpande.</p><p><strong>Med vänliga hälsningar</strong></p><p><strong>Marcus Wannerfeldt</strong></p><p><strong>NDP AB – rekrytering och konsulter inom teknik och industri</strong></p><p>info@ndpconsult.se · ndpconsult.se</p><p>Ref. 17438</p>",
-      "company_information": null,
-      "needs": null,
-      "requirements": null,
-      "conditions": null
-    },
-    "employment_type": {
-      "concept_id": "PFZr_Syz_cUq",
-      "label": "Vanlig anställning",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_type": {
-      "concept_id": "oG8G_9cW_nRf",
-      "label": "Fast månads- vecko- eller timlön",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "salary_description": null,
-    "duration": {
-      "concept_id": "qQUd_4qe_NDT",
-      "label": "6 månader eller längre",
-      "legacy_ams_taxonomy_id": "2"
-    },
-    "working_hours_type": {
-      "concept_id": "6YE1_gAC_R2G",
-      "label": "Heltid",
-      "legacy_ams_taxonomy_id": "1"
-    },
-    "scope_of_work": {
-      "min": 100,
-      "max": 100
-    },
-    "access": null,
-    "employer": {
-      "phone_number": null,
-      "email": null,
-      "url": "https://ndpconsult.se",
-      "organization_number": "5593594830",
-      "name": "NDP IT AB",
-      "workplace": "NDP AB"
-    },
-    "application_details": {
-      "information": null,
-      "reference": "17438",
-      "email": "info@ndpconsult.se",
-      "via_af": false,
-      "url": null,
-      "other": null
-    },
-    "experience_required": true,
-    "access_to_own_car": false,
-    "driving_license_required": false,
-    "driving_license": null,
-    "occupation": {
-      "concept_id": "Lxas_8K9_W1o",
-      "label": "Systemadministratör",
-      "legacy_ams_taxonomy_id": "2918"
-    },
-    "occupation_group": {
-      "concept_id": "MYAz_x9m_2LJ",
-      "label": "Systemadministratörer",
-      "legacy_ams_taxonomy_id": "3513"
-    },
-    "occupation_field": {
-      "concept_id": "apaJ_2ja_LuF",
-      "label": "Data/IT",
-      "legacy_ams_taxonomy_id": "3"
-    },
-    "workplace_model": {
-      "concept_id": "ZxwM_gtz_n61",
-      "label": "Arbete på plats"
-    },
-    "workplace_address": {
-      "municipality": "Linköping",
-      "municipality_code": "0580",
-      "municipality_concept_id": "bm2x_1mr_Qhx",
-      "region": "Östergötlands län",
-      "region_code": "05",
-      "region_concept_id": "oLT3_Q9p_3nn",
-      "country": "Sverige",
-      "country_code": "199",
-      "country_concept_id": "i46j_HmG_v64",
-      "street_address": null,
-      "postcode": "58224",
-      "city": "Linköping",
-      "coordinates": [
-        15.624061345947846,
-        58.41095864445481
-      ]
-    },
-    "workplace_addresses": [
-      {
-        "municipality": "Linköping",
-        "municipality_code": "0580",
-        "municipality_concept_id": "bm2x_1mr_Qhx",
-        "region": "Östergötlands län",
-        "region_code": "05",
-        "region_concept_id": "oLT3_Q9p_3nn",
-        "country": "Sverige",
-        "country_code": "199",
-        "country_concept_id": "i46j_HmG_v64",
-        "street_address": null,
-        "postcode": "58224",
-        "city": "Linköping",
-        "coordinates": [
-          15.624061345947846,
-          58.41095864445481
-        ]
-      }
-    ],
-    "must_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "nice_to_have": {
-      "skills": [],
-      "languages": [],
-      "work_experiences": [],
-      "education": [],
-      "education_level": []
-    },
-    "application_contacts": [
-      {
-        "name": "Marcus Wannerfeldt",
-        "description": null,
-        "email": "info@ndpconsult.se",
-        "telephone": null,
-        "contact_type": null
-      }
-    ],
-    "publication_date": "2026-12-01T17:08:31",
-    "last_publication_date": "2026-12-31T23:59:59",
-    "removed": false,
-    "removed_date": null,
-    "source_type": "VIA_JOBPOSTING",
-    "timestamp": 1796141311706
   },
   {
     "relevance": 1,
